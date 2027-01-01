@@ -1,0 +1,602 @@
+[
+  {
+    "word": "bank",
+    "context": "We sat on the grassy bank watching the river flow below.",
+    "sense": "land beside a river",
+    "gold": "decide"
+  },
+  {
+    "word": "bat",
+    "context": "A bat flew out of the cave at dusk, flapping its wings.",
+    "sense": "flying mammal",
+    "gold": "decide"
+  },
+  {
+    "word": "crane",
+    "context": "The crane waded through the marsh on long, thin legs.",
+    "sense": "tall wading bird",
+    "gold": "decide"
+  },
+  {
+    "word": "light",
+    "context": "The empty cardboard box was light enough to lift with one hand.",
+    "sense": "low in weight",
+    "gold": "decide"
+  },
+  {
+    "word": "match",
+    "context": "They talked briefly about the match.",
+    "sense": "contest between teams or players",
+    "gold": "hold"
+  },
+  {
+    "word": "bark",
+    "context": "The rough bark protected the trunk of the oak tree.",
+    "sense": "outer covering of a tree",
+    "gold": "decide"
+  },
+  {
+    "word": "wave",
+    "context": "A large wave crashed onto the beach and soaked our shoes.",
+    "sense": "moving ridge of water in the sea",
+    "gold": "decide"
+  },
+  {
+    "word": "palm",
+    "context": "The palm tree swayed above the beach in the warm breeze.",
+    "sense": "tropical tree with large divided leaves",
+    "gold": "decide"
+  },
+  {
+    "word": "ring",
+    "context": "She wore a gold ring on her finger.",
+    "sense": "circular band worn as jewellery",
+    "gold": "decide"
+  },
+  {
+    "word": "rock",
+    "context": "We climbed onto a large rock beside the mountain path.",
+    "sense": "large piece of stone",
+    "gold": "decide"
+  },
+  {
+    "word": "jam",
+    "context": "He spread strawberry jam on his toast.",
+    "sense": "sweet fruit preserve",
+    "gold": "decide"
+  },
+  {
+    "word": "pitch",
+    "context": "The footballers warmed up on the pitch before the game.",
+    "sense": "sports playing field",
+    "gold": "decide"
+  },
+  {
+    "word": "seal",
+    "context": "The seal swam through the cold water and climbed onto the ice.",
+    "sense": "sea mammal with flippers",
+    "gold": "decide"
+  },
+  {
+    "word": "club",
+    "context": "She joined the chess club and met its members every Friday.",
+    "sense": "organised group with a shared interest",
+    "gold": "decide"
+  },
+  {
+    "word": "bow",
+    "context": "She tied the ribbon into a neat bow on the gift box.",
+    "sense": "knot with two loops",
+    "gold": "decide"
+  },
+  {
+    "word": "lead",
+    "context": "The old water pipes were made of lead.",
+    "sense": "heavy grey metal",
+    "gold": "decide"
+  },
+  {
+    "word": "tear",
+    "context": "There was a small tear in the sleeve of his jacket.",
+    "sense": "rip in material",
+    "gold": "decide"
+  },
+  {
+    "word": "spring",
+    "context": "The mattress spring squeaked whenever he sat down.",
+    "sense": "season after winter",
+    "gold": "hold"
+  },
+  {
+    "word": "date",
+    "context": "She ate a sweet date with her tea.",
+    "sense": "sweet brown fruit of a palm tree",
+    "gold": "decide"
+  },
+  {
+    "word": "fair",
+    "context": "The judge made a fair decision after hearing both sides.",
+    "sense": "just and reasonable",
+    "gold": "decide"
+  },
+  {
+    "word": "duck",
+    "context": "The duck quacked as it swam across the pond.",
+    "sense": "waterbird with a broad flat bill",
+    "gold": "decide"
+  },
+  {
+    "word": "watch",
+    "context": "We went to the park to watch birds through binoculars.",
+    "sense": "look at attentively",
+    "gold": "decide"
+  },
+  {
+    "word": "letter",
+    "context": "The word begins with the letter B.",
+    "sense": "character of the alphabet",
+    "gold": "decide"
+  },
+  {
+    "word": "mole",
+    "context": "She pointed toward the mole.",
+    "sense": "small burrowing mammal",
+    "gold": "hold"
+  },
+  {
+    "word": "pupil",
+    "context": "The pupil of her eye narrowed in the bright light.",
+    "sense": "opening in the centre of the eye",
+    "gold": "decide"
+  },
+  {
+    "word": "yard",
+    "context": "The children played in the yard behind the house.",
+    "sense": "ground around a house",
+    "gold": "decide"
+  },
+  {
+    "word": "novel",
+    "context": "She read a long novel about a sea voyage.",
+    "sense": "long fictional story in book form",
+    "gold": "decide"
+  },
+  {
+    "word": "mint",
+    "context": "Fresh mint leaves gave the tea a cool flavour.",
+    "sense": "aromatic herb",
+    "gold": "decide"
+  },
+  {
+    "word": "rose",
+    "context": "A red rose bloomed beside the garden fence.",
+    "sense": "flower with layered petals and thorns",
+    "gold": "decide"
+  },
+  {
+    "word": "can",
+    "context": "He opened a can of beans for dinner.",
+    "sense": "metal container for food or drink",
+    "gold": "decide"
+  },
+  {
+    "word": "park",
+    "context": "Families picnicked in the park beside the lake.",
+    "sense": "public green space for recreation",
+    "gold": "decide"
+  },
+  {
+    "word": "foot",
+    "context": "She hurt her foot while running barefoot on the stones.",
+    "sense": "body part at the end of the leg",
+    "gold": "decide"
+  },
+  {
+    "word": "head",
+    "context": "The head of the department approved the new plan.",
+    "sense": "person in charge",
+    "gold": "decide"
+  },
+  {
+    "word": "arm",
+    "context": "He raised his arm to wave at the train.",
+    "sense": "upper limb from shoulder to hand",
+    "gold": "decide"
+  },
+  {
+    "word": "leg",
+    "context": "One leg of the table wobbled on the uneven floor.",
+    "sense": "supporting part of a table",
+    "gold": "decide"
+  },
+  {
+    "word": "key",
+    "context": "She turned the key in the front-door lock.",
+    "sense": "metal tool for operating a lock",
+    "gold": "decide"
+  },
+  {
+    "word": "note",
+    "context": "The singer held a high note at the end of the song.",
+    "sense": "musical sound of a particular pitch",
+    "gold": "decide"
+  },
+  {
+    "word": "pen",
+    "context": "He signed the form with a blue pen.",
+    "sense": "instrument for writing with ink",
+    "gold": "decide"
+  },
+  {
+    "word": "bear",
+    "context": "She could not bear the loud noise any longer.",
+    "sense": "large heavy mammal",
+    "gold": "hold"
+  },
+  {
+    "word": "train",
+    "context": "The train arrived at the station ten minutes late.",
+    "sense": "railway vehicle carrying passengers",
+    "gold": "decide"
+  },
+  {
+    "word": "tie",
+    "context": "He wore a striped tie around his neck with his suit.",
+    "sense": "narrow strip of cloth worn around the neck",
+    "gold": "decide"
+  },
+  {
+    "word": "glass",
+    "context": "She filled a glass with cold water and drank it.",
+    "sense": "drinking vessel",
+    "gold": "decide"
+  },
+  {
+    "word": "plate",
+    "context": "He put the cooked rice onto a clean plate.",
+    "sense": "flat dish for serving food",
+    "gold": "decide"
+  },
+  {
+    "word": "current",
+    "context": "An electric current flowed through the wire to the lamp.",
+    "sense": "flow of electricity",
+    "gold": "decide"
+  },
+  {
+    "word": "charge",
+    "context": "The delivery charge was five pounds.",
+    "sense": "amount of money asked for a service",
+    "gold": "decide"
+  },
+  {
+    "word": "fine",
+    "context": "He paid a fine for parking in a restricted area.",
+    "sense": "money paid as a penalty",
+    "gold": "decide"
+  },
+  {
+    "word": "sentence",
+    "context": "The sentence ended with a full stop.",
+    "sense": "grammatical unit expressing a complete thought",
+    "gold": "decide"
+  },
+  {
+    "word": "subject",
+    "context": "History was her favourite subject at school.",
+    "sense": "area of study",
+    "gold": "decide"
+  },
+  {
+    "word": "point",
+    "context": "The sharp point of the needle pricked her finger.",
+    "sense": "sharp tapered end",
+    "gold": "decide"
+  },
+  {
+    "word": "port",
+    "context": "The port was mentioned in the letter.",
+    "sense": "harbour where ships dock",
+    "gold": "hold"
+  },
+  {
+    "word": "bridge",
+    "context": "Cars crossed the bridge over the wide river.",
+    "sense": "structure carrying a road over an obstacle",
+    "gold": "decide"
+  },
+  {
+    "word": "market",
+    "context": "Stalls at the market sold vegetables, bread, and flowers.",
+    "sense": "place where goods are bought and sold",
+    "gold": "decide"
+  },
+  {
+    "word": "state",
+    "context": "The state of the old building was poor after years of neglect.",
+    "sense": "condition of something",
+    "gold": "decide"
+  },
+  {
+    "word": "line",
+    "context": "We stood in line at the ticket counter for twenty minutes.",
+    "sense": "queue of people",
+    "gold": "decide"
+  },
+  {
+    "word": "rule",
+    "context": "The rule forbids smoking inside the building.",
+    "sense": "regulation governing behaviour",
+    "gold": "decide"
+  },
+  {
+    "word": "cast",
+    "context": "The cast of the play received loud applause from the audience.",
+    "sense": "actors in a play or film",
+    "gold": "decide"
+  },
+  {
+    "word": "organ",
+    "context": "The heart is an organ that pumps blood around the body.",
+    "sense": "body part with a particular function",
+    "gold": "decide"
+  },
+  {
+    "word": "cell",
+    "context": "Under the microscope, each cell had a visible nucleus.",
+    "sense": "smallest structural unit of a living organism",
+    "gold": "decide"
+  },
+  {
+    "word": "coach",
+    "context": "The coach trained the athletes before the championship.",
+    "sense": "person who trains a sports team or athlete",
+    "gold": "decide"
+  },
+  {
+    "word": "fan",
+    "context": "The electric fan blew cool air across the room.",
+    "sense": "device with rotating blades that moves air",
+    "gold": "decide"
+  },
+  {
+    "word": "trip",
+    "context": "Our trip to the coast lasted three days.",
+    "sense": "journey to a place",
+    "gold": "decide"
+  },
+  {
+    "word": "trunk",
+    "context": "He packed his clothes in a trunk for the journey.",
+    "sense": "elephant's long nose",
+    "gold": "hold"
+  },
+  {
+    "word": "fall",
+    "context": "We watched a dry leaf fall slowly to the ground.",
+    "sense": "move downward",
+    "gold": "decide"
+  },
+  {
+    "word": "drop",
+    "context": "A drop of rain landed on her cheek.",
+    "sense": "small rounded amount of liquid",
+    "gold": "decide"
+  },
+  {
+    "word": "present",
+    "context": "She wrapped the present in bright paper for his birthday.",
+    "sense": "gift",
+    "gold": "decide"
+  },
+  {
+    "word": "address",
+    "context": "Write your home address on the envelope.",
+    "sense": "details of where someone lives",
+    "gold": "decide"
+  },
+  {
+    "word": "mine",
+    "context": "Workers extracted coal from deep inside the mine.",
+    "sense": "excavation for extracting minerals",
+    "gold": "decide"
+  },
+  {
+    "word": "kind",
+    "context": "This kind of apple is sweet and crisp.",
+    "sense": "type or category",
+    "gold": "decide"
+  },
+  {
+    "word": "sort",
+    "context": "What sort of fabric is this dress made from?",
+    "sense": "type or category",
+    "gold": "decide"
+  },
+  {
+    "word": "row",
+    "context": "We sat in the front row of seats at the theatre.",
+    "sense": "line of seats",
+    "gold": "decide"
+  },
+  {
+    "word": "set",
+    "context": "He asked about the set.",
+    "sense": "group of matching objects",
+    "gold": "hold"
+  },
+  {
+    "word": "book",
+    "context": "Please book a table at the restaurant for Friday evening.",
+    "sense": "reserve in advance",
+    "gold": "decide"
+  },
+  {
+    "word": "table",
+    "context": "We ate dinner at the wooden table in the kitchen.",
+    "sense": "furniture with a flat top and legs",
+    "gold": "decide"
+  },
+  {
+    "word": "chair",
+    "context": "She sat on a chair beside the window.",
+    "sense": "seat with a back for one person",
+    "gold": "decide"
+  },
+  {
+    "word": "mouse",
+    "context": "The mouse nibbled a piece of cheese in the corner.",
+    "sense": "small rodent with a long tail",
+    "gold": "decide"
+  },
+  {
+    "word": "keyboard",
+    "context": "He typed the email on his computer keyboard.",
+    "sense": "set of keys for entering data into a computer",
+    "gold": "decide"
+  },
+  {
+    "word": "screen",
+    "context": "The film appeared on the large screen at the front of the cinema.",
+    "sense": "flat surface where images are displayed",
+    "gold": "decide"
+  },
+  {
+    "word": "file",
+    "context": "The file on her desk contained the signed contracts.",
+    "sense": "folder or collection of documents",
+    "gold": "decide"
+  },
+  {
+    "word": "window",
+    "context": "She opened the window to let fresh air into the room.",
+    "sense": "opening in a wall fitted with glass",
+    "gold": "decide"
+  },
+  {
+    "word": "door",
+    "context": "He opened the door and stepped into the hallway.",
+    "sense": "movable panel closing an entrance",
+    "gold": "decide"
+  },
+  {
+    "word": "floor",
+    "context": "They walked across the wooden floor in bare feet.",
+    "sense": "surface of a room that is walked on",
+    "gold": "decide"
+  },
+  {
+    "word": "ceiling",
+    "context": "A lamp hung from the ceiling above the dining table.",
+    "sense": "upper interior surface of a room",
+    "gold": "decide"
+  },
+  {
+    "word": "story",
+    "context": "Grandmother told the children a story before bed.",
+    "sense": "tale of real or imaginary events",
+    "gold": "decide"
+  },
+  {
+    "word": "chapter",
+    "context": "She finished the final chapter of the book last night.",
+    "sense": "main division of a book",
+    "gold": "decide"
+  },
+  {
+    "word": "left",
+    "context": "He left the room before the meeting ended.",
+    "sense": "opposite direction from right",
+    "gold": "hold"
+  },
+  {
+    "word": "right",
+    "context": "Her answer to the question was right.",
+    "sense": "correct",
+    "gold": "decide"
+  },
+  {
+    "word": "second",
+    "context": "He finished in second place in the race.",
+    "sense": "ordinal number after first",
+    "gold": "decide"
+  },
+  {
+    "word": "minute",
+    "context": "Wait one minute, which is sixty seconds.",
+    "sense": "unit of time equal to sixty seconds",
+    "gold": "decide"
+  },
+  {
+    "word": "heat",
+    "context": "The heat from the fire warmed the whole room.",
+    "sense": "warmth or high temperature",
+    "gold": "decide"
+  },
+  {
+    "word": "angle",
+    "context": "The angle between the two walls measured ninety degrees.",
+    "sense": "space between two intersecting lines",
+    "gold": "decide"
+  },
+  {
+    "word": "circle",
+    "context": "She drew a circle with a compass on the paper.",
+    "sense": "round shape with a curved boundary",
+    "gold": "decide"
+  },
+  {
+    "word": "square",
+    "context": "A square has four equal sides and four right angles.",
+    "sense": "shape with four equal sides",
+    "gold": "decide"
+  },
+  {
+    "word": "triangle",
+    "context": "The triangle drawn on the board had three sides.",
+    "sense": "shape with three sides",
+    "gold": "decide"
+  },
+  {
+    "word": "scale",
+    "context": "She weighed the flour on the kitchen scale.",
+    "sense": "instrument for weighing",
+    "gold": "decide"
+  },
+  {
+    "word": "degree",
+    "context": "They discussed the degree for a moment.",
+    "sense": "university qualification",
+    "gold": "hold"
+  },
+  {
+    "word": "energy",
+    "context": "Food gives the body energy to run and play.",
+    "sense": "power to do activity or work",
+    "gold": "decide"
+  },
+  {
+    "word": "mass",
+    "context": "The mass of the object was measured in kilograms.",
+    "sense": "quantity of matter in an object",
+    "gold": "decide"
+  },
+  {
+    "word": "force",
+    "context": "In physics, a force can push or pull an object.",
+    "sense": "push or pull acting on an object",
+    "gold": "decide"
+  },
+  {
+    "word": "volume",
+    "context": "Please turn up the volume on the radio.",
+    "sense": "amount of space something occupies",
+    "gold": "hold"
+  },
+  {
+    "word": "power",
+    "context": "The power supply to the house was cut during the storm.",
+    "sense": "electricity supply",
+    "gold": "decide"
+  }
+]

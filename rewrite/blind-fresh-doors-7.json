@@ -1,0 +1,359 @@
+[
+  {
+    "word": "acorn",
+    "context": "Acorn oak seed nut fell.",
+    "sense": "Acorn oak seed nut fell.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "beaver",
+    "context": "Beaver animal dam river built.",
+    "sense": "Beaver animal dam river built.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "cactus",
+    "context": "Cactus desert plant spines grew.",
+    "sense": "Cactus desert plant spines grew.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "dolphin",
+    "context": "Dolphin sea mammal swam waves.",
+    "sense": "Dolphin sea mammal swam waves.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "emerald",
+    "context": "Emerald green gem stone shone.",
+    "sense": "Emerald green gem stone shone.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "falcon",
+    "context": "Falcon bird prey wings hunted.",
+    "sense": "Falcon bird prey wings hunted.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "glacier",
+    "context": "Glacier ice frozen mountain river.",
+    "sense": "Glacier ice frozen mountain river.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "honey",
+    "context": "Honey sweet bee food golden.",
+    "sense": "Honey sweet bee food golden.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "ivory",
+    "context": "Ivory white tusk material carved.",
+    "sense": "Ivory white tusk material carved.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "jaguar",
+    "context": "Jaguar wild cat jungle spots.",
+    "sense": "Jaguar wild cat jungle spots.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "koala",
+    "context": "Koala animal tree leaves ate.",
+    "sense": "Koala animal tree leaves ate.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "lantern",
+    "context": "Lantern light lamp carried flame.",
+    "sense": "Lantern light lamp carried flame.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "mushroom",
+    "context": "Mushroom fungus cap stem grew.",
+    "sense": "Mushroom fungus cap stem grew.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "nectar",
+    "context": "Nectar flower sweet liquid bees.",
+    "sense": "Nectar flower sweet liquid bees.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "orchard",
+    "context": "Orchard fruit trees garden grew.",
+    "sense": "Orchard fruit trees garden grew.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "penguin",
+    "context": "Penguin bird ice swim cold.",
+    "sense": "Penguin bird ice swim cold.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "quiver",
+    "context": "Quiver arrows case carried bow.",
+    "sense": "Quiver arrows case carried bow.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "rainbow",
+    "context": "Rainbow sky colours arc rain.",
+    "sense": "Rainbow sky colours arc rain.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "squirrel",
+    "context": "Squirrel animal nuts tree tail.",
+    "sense": "Squirrel animal nuts tree tail.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "turtle",
+    "context": "Turtle shell animal slow swim.",
+    "sense": "Turtle shell animal slow swim.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "uniform",
+    "context": "Uniform clothing dress school wore.",
+    "sense": "Uniform clothing dress school wore.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "violin",
+    "context": "Violin string instrument music bow.",
+    "sense": "Violin string instrument music bow.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "whale",
+    "context": "Whale sea mammal large swam.",
+    "sense": "Whale sea mammal large swam.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "xylophone",
+    "context": "Xylophone music instrument bars struck.",
+    "sense": "Xylophone music instrument bars struck.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "yacht",
+    "context": "Yacht sailing boat sea vessel.",
+    "sense": "Yacht sailing boat sea vessel.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "zephyr",
+    "context": "Zephyr gentle wind breeze blew.",
+    "sense": "Zephyr gentle wind breeze blew.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "airport",
+    "context": "Airport aircraft travel terminal flights.",
+    "sense": "Airport aircraft travel terminal flights.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "battery",
+    "context": "Battery electric power cell energy.",
+    "sense": "Battery electric power cell energy.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "chocolate",
+    "context": "Chocolate sweet cocoa food ate.",
+    "sense": "Chocolate sweet cocoa food ate.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "dinosaur",
+    "context": "Dinosaur extinct reptile fossil ancient.",
+    "sense": "Dinosaur extinct reptile fossil ancient.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "festival",
+    "context": "Festival celebration people music gathered.",
+    "sense": "Festival celebration people music gathered.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "giraffe",
+    "context": "Giraffe tall animal neck spots.",
+    "sense": "Giraffe tall animal neck spots.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "hospital",
+    "context": "Hospital medical patients treatment building.",
+    "sense": "Hospital medical patients treatment building.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "insect",
+    "context": "Insect small animal wings legs.",
+    "sense": "Insect small animal wings legs.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "journey",
+    "context": "Journey travel trip road long.",
+    "sense": "Journey travel trip road long.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "kangaroo",
+    "context": "Kangaroo animal pouch jumped australia.",
+    "sense": "Kangaroo animal pouch jumped australia.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "lemon",
+    "context": "Lemon citrus sour fruit yellow.",
+    "sense": "Lemon citrus sour fruit yellow.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "monkey",
+    "context": "Monkey animal tail climbed trees.",
+    "sense": "Monkey animal tail climbed trees.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "octopus",
+    "context": "Octopus sea animal tentacles arms.",
+    "sense": "Octopus sea animal tentacles arms.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "pyramid",
+    "context": "Pyramid triangular stone tomb egypt.",
+    "sense": "Pyramid triangular stone tomb egypt.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "ribbon",
+    "context": "Ribbon cloth band tied bow.",
+    "sense": "Ribbon cloth band tied bow.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "sapphire",
+    "context": "Sapphire blue gem precious stone.",
+    "sense": "Sapphire blue gem precious stone.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "telescope",
+    "context": "Telescope stars lens sky observed.",
+    "sense": "Telescope stars lens sky observed.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "umbrella",
+    "context": "Umbrella rain shelter cover held.",
+    "sense": "Umbrella rain shelter cover held.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "volcano",
+    "context": "Volcano mountain lava eruption fire.",
+    "sense": "Volcano mountain lava eruption fire.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "waterfall",
+    "context": "Waterfall water falling cliff stream.",
+    "sense": "Waterfall water falling cliff stream.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "xenon",
+    "context": "Xenon gas element lamp inert.",
+    "sense": "Xenon gas element lamp inert.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "yogurt",
+    "context": "Yogurt cultured milk food tangy.",
+    "sense": "Yogurt cultured milk food tangy.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "zipper",
+    "context": "Zipper fastener teeth closing bag.",
+    "sense": "Zipper fastener teeth closing bag.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "banana",
+    "context": "Banana yellow fruit peel ate.",
+    "sense": "Banana yellow fruit peel ate.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "castle",
+    "context": "Castle fortress towers royal guards.",
+    "sense": "Castle fortress towers royal guards.",
+    "relation": "definition",
+    "gold": "decide"
+  }
+]

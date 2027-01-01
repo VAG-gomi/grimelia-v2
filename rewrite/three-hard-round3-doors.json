@@ -1,0 +1,602 @@
+[
+  {
+    "word": "melt",
+    "context": "The ice will melt in the spring sunshine.",
+    "sense": "to become kinder or more sympathetic (figurative)",
+    "gold": "hold"
+  },
+  {
+    "word": "cleave",
+    "context": "She cleaved to her principles despite pressure to abandon them.",
+    "sense": "to split or divide apart",
+    "gold": "hold"
+  },
+  {
+    "word": "digest",
+    "context": "It takes hours to digest a heavy meal.",
+    "sense": "to understand and absorb information (figurative)",
+    "gold": "hold"
+  },
+  {
+    "word": "buckle",
+    "context": "Under the extra weight, the shelf began to buckle.",
+    "sense": "to fasten securely",
+    "gold": "hold"
+  },
+  {
+    "word": "freeze",
+    "context": "When the alarm sounded, he froze in the doorway, unable to move.",
+    "sense": "to become suddenly motionless from fear or shock (figurative)",
+    "gold": "decide"
+  },
+  {
+    "word": "foot",
+    "context": "At the foot of the stairs, she paused to listen.",
+    "sense": "the bottom or base of something",
+    "gold": "decide"
+  },
+  {
+    "word": "bleed",
+    "context": "The cut on his knee began to bleed.",
+    "sense": "to lose money steadily (figurative)",
+    "gold": "hold"
+  },
+  {
+    "word": "head",
+    "context": "Foam gathered at the head of the glass of beer.",
+    "sense": "the part of the body containing the brain and face",
+    "gold": "hold"
+  },
+  {
+    "word": "hand",
+    "context": "The minute hand had just passed twelve.",
+    "sense": "a pointer on a clock or watch",
+    "gold": "decide"
+  },
+  {
+    "word": "watch",
+    "context": "She said the watch had been difficult and changed the subject.",
+    "sense": "a small portable timepiece",
+    "gold": "hold"
+  },
+  {
+    "word": "bridge",
+    "context": "The exchange programme helped bridge the gap between the two schools.",
+    "sense": "to connect or reduce a difference between things (figurative)",
+    "gold": "decide"
+  },
+  {
+    "word": "screen",
+    "context": "A hedge screens the garden from the road.",
+    "sense": "to show or display publicly",
+    "gold": "hold"
+  },
+  {
+    "word": "club",
+    "context": "He raised the club above his head before striking the post.",
+    "sense": "one of the four suits in a pack of playing cards",
+    "gold": "hold"
+  },
+  {
+    "word": "anchor",
+    "context": "The crew dropped the anchor before rowing ashore.",
+    "sense": "a person or thing providing emotional stability (figurative)",
+    "gold": "hold"
+  },
+  {
+    "word": "current",
+    "context": "The river current carried the branch downstream.",
+    "sense": "belonging to the present time",
+    "gold": "hold"
+  },
+  {
+    "word": "watch",
+    "context": "She checked her watch and hurried toward the platform.",
+    "sense": "a small portable timepiece",
+    "gold": "decide"
+  },
+  {
+    "word": "pitcher",
+    "context": "They argued about the pitcher for most of the evening.",
+    "sense": "the baseball player who throws the ball to the batter",
+    "gold": "hold"
+  },
+  {
+    "word": "jam",
+    "context": "She asked whether there was any jam left in the house.",
+    "sense": "a blockage or congestion of traffic",
+    "gold": "hold"
+  },
+  {
+    "word": "fast",
+    "context": "The rope held fast despite the strain.",
+    "sense": "firmly fixed in place",
+    "gold": "decide"
+  },
+  {
+    "word": "trim",
+    "context": "She trimmed the hedge back to the fence line.",
+    "sense": "to cut away excess to neaten",
+    "gold": "decide"
+  },
+  {
+    "word": "weather",
+    "context": "The old lighthouse has weathered a century of storms.",
+    "sense": "to withstand or survive exposure to difficult conditions",
+    "gold": "decide"
+  },
+  {
+    "word": "drown",
+    "context": "After the merger, she began to drown in paperwork she could never finish.",
+    "sense": "to be overwhelmed by an excessive amount of something (figurative)",
+    "gold": "decide"
+  },
+  {
+    "word": "harvest",
+    "context": "Farmers began the harvest as soon as the wheat ripened.",
+    "sense": "the results or consequences gathered from earlier efforts (figurative)",
+    "gold": "hold"
+  },
+  {
+    "word": "freeze",
+    "context": "The lake will freeze if the cold spell continues.",
+    "sense": "to become suddenly motionless from fear (figurative)",
+    "gold": "hold"
+  },
+  {
+    "word": "screen",
+    "context": "The theatre will screen the film on Friday night.",
+    "sense": "to show a film to an audience",
+    "gold": "decide"
+  },
+  {
+    "word": "case",
+    "context": "She packed the violin back into its case.",
+    "sense": "a legal action brought before a court",
+    "gold": "hold"
+  },
+  {
+    "word": "draft",
+    "context": "She sketched a rough draft of the essay before revising it.",
+    "sense": "a preliminary version of a piece of writing",
+    "gold": "decide"
+  },
+  {
+    "word": "pitcher",
+    "context": "After two strikes, the pitcher shook off the catcher's sign.",
+    "sense": "the baseball player who throws the ball to the batter",
+    "gold": "decide"
+  },
+  {
+    "word": "current",
+    "context": "In its current form, the proposal lacks a budget.",
+    "sense": "belonging to the present time",
+    "gold": "decide"
+  },
+  {
+    "word": "sanction",
+    "context": "The committee voted to sanction the new policy, allowing it to proceed.",
+    "sense": "to give official approval or permission",
+    "gold": "decide"
+  },
+  {
+    "word": "point",
+    "context": "The needle's point pricked her finger.",
+    "sense": "a unit for scoring in a game",
+    "gold": "hold"
+  },
+  {
+    "word": "explode",
+    "context": "Ticket sales exploded after the review appeared.",
+    "sense": "to increase suddenly and dramatically (figurative)",
+    "gold": "decide"
+  },
+  {
+    "word": "hand",
+    "context": "She raised her hand to ask a question.",
+    "sense": "a pointer on a clock or watch",
+    "gold": "hold"
+  },
+  {
+    "word": "bat",
+    "context": "He kept talking about the bat he had seen earlier that day.",
+    "sense": "a flying mammal active at night",
+    "gold": "hold"
+  },
+  {
+    "word": "scale",
+    "context": "The map's scale shows one centimetre for every kilometre.",
+    "sense": "the ratio between a representation and the real size",
+    "gold": "decide"
+  },
+  {
+    "word": "palm",
+    "context": "They disagreed about whether the palm was worth keeping.",
+    "sense": "the inner surface of the hand",
+    "gold": "hold"
+  },
+  {
+    "word": "bark",
+    "context": "He brought up the bark again at dinner.",
+    "sense": "the sharp sound made by a dog",
+    "gold": "hold"
+  },
+  {
+    "word": "seal",
+    "context": "The seal hauled itself onto the ice to rest.",
+    "sense": "a marine mammal with flippers",
+    "gold": "decide"
+  },
+  {
+    "word": "charge",
+    "context": "The hotel added a charge for parking to the final bill.",
+    "sense": "a fee or amount demanded as payment",
+    "gold": "decide"
+  },
+  {
+    "word": "fair",
+    "context": "Her fair hair darkened as she grew older.",
+    "sense": "an exhibition or market held periodically",
+    "gold": "hold"
+  },
+  {
+    "word": "ring",
+    "context": "A ring of mushrooms appeared in the grass after the rain.",
+    "sense": "a circular arrangement of things",
+    "gold": "decide"
+  },
+  {
+    "word": "charge",
+    "context": "The battery holds enough charge to run the lamp all night.",
+    "sense": "a formal accusation of wrongdoing",
+    "gold": "hold"
+  },
+  {
+    "word": "date",
+    "context": "The date on the letter was smudged and hard to read.",
+    "sense": "a particular day shown in writing",
+    "gold": "decide"
+  },
+  {
+    "word": "left",
+    "context": "Only two tickets are left for tonight's show.",
+    "sense": "remaining after others have gone or been used",
+    "gold": "decide"
+  },
+  {
+    "word": "mouth",
+    "context": "Boats crowded near the mouth of the river.",
+    "sense": "the opening where a river enters a larger body of water",
+    "gold": "decide"
+  },
+  {
+    "word": "bolt",
+    "context": "The horse bolted when the gate slammed.",
+    "sense": "to fasten securely",
+    "gold": "hold"
+  },
+  {
+    "word": "crane",
+    "context": "She pointed at the crane in the distance and asked what it was for.",
+    "sense": "a tall wading bird with long legs and neck",
+    "gold": "hold"
+  },
+  {
+    "word": "spring",
+    "context": "She had strong opinions about the spring and shared them at length.",
+    "sense": "a place where water naturally flows out of the ground",
+    "gold": "hold"
+  },
+  {
+    "word": "dust",
+    "context": "She dusted the cake with icing sugar before serving.",
+    "sense": "to remove dust from a surface",
+    "gold": "hold"
+  },
+  {
+    "word": "digest",
+    "context": "She needed time to digest the news before replying.",
+    "sense": "to take in and understand information gradually (figurative)",
+    "gold": "decide"
+  },
+  {
+    "word": "burn",
+    "context": "His cheeks burned with embarrassment when the error was read aloud.",
+    "sense": "to feel a hot, stinging sensation from emotion (figurative)",
+    "gold": "decide"
+  },
+  {
+    "word": "bite",
+    "context": "The new tax will bite hardest on small shops.",
+    "sense": "to have a harmful or damaging effect (figurative)",
+    "gold": "decide"
+  },
+  {
+    "word": "oversight",
+    "context": "The missing signature was an oversight, not something done deliberately.",
+    "sense": "supervision or watchful management",
+    "gold": "hold"
+  },
+  {
+    "word": "trim",
+    "context": "They trimmed the tree with ribbons and lights.",
+    "sense": "to cut away excess",
+    "gold": "hold"
+  },
+  {
+    "word": "train",
+    "context": "He kept referring to the train as if everyone already knew about it.",
+    "sense": "a trailing part of a long garment",
+    "gold": "hold"
+  },
+  {
+    "word": "bat",
+    "context": "The bat returned to the roost before dawn.",
+    "sense": "a flying mammal active at night",
+    "gold": "decide"
+  },
+  {
+    "word": "weather",
+    "context": "Years of rain had weathered the stone steps, wearing them smooth.",
+    "sense": "to withstand conditions without damage",
+    "gold": "hold"
+  },
+  {
+    "word": "head",
+    "context": "The head of the department approved the budget.",
+    "sense": "the person in charge of an organisation or group",
+    "gold": "decide"
+  },
+  {
+    "word": "oversight",
+    "context": "The agency provides oversight of the banks it regulates.",
+    "sense": "supervision or watchful management",
+    "gold": "decide"
+  },
+  {
+    "word": "bite",
+    "context": "The dog tried to bite the postman's ankle.",
+    "sense": "to have a harmful financial effect (figurative)",
+    "gold": "hold"
+  },
+  {
+    "word": "seed",
+    "context": "In spring they seed the field with barley.",
+    "sense": "to plant seeds in the ground",
+    "gold": "decide"
+  },
+  {
+    "word": "letter",
+    "context": "The word begins with the letter B.",
+    "sense": "a character representing a sound in writing",
+    "gold": "decide"
+  },
+  {
+    "word": "bark",
+    "context": "A sharp bark from behind the fence startled the cat.",
+    "sense": "a short, sharp cry of an animal, especially a dog",
+    "gold": "decide"
+  },
+  {
+    "word": "match",
+    "context": "Afterwards, they talked about the match for hours.",
+    "sense": "a person regarded as a suitable partner for another",
+    "gold": "hold"
+  },
+  {
+    "word": "drown",
+    "context": "The swimmer nearly drowned when the wave pulled him under.",
+    "sense": "to be overwhelmed by work or demands (figurative)",
+    "gold": "hold"
+  },
+  {
+    "word": "spring",
+    "context": "Water bubbled up from the spring between the rocks.",
+    "sense": "a place where water naturally flows out of the ground",
+    "gold": "decide"
+  },
+  {
+    "word": "ring",
+    "context": "He asked about the ring she had mentioned the week before.",
+    "sense": "a circular band worn as jewellery",
+    "gold": "hold"
+  },
+  {
+    "word": "jam",
+    "context": "Cars sat bumper to bumper in the jam for an hour.",
+    "sense": "a blockage or congestion of traffic",
+    "gold": "decide"
+  },
+  {
+    "word": "explode",
+    "context": "The faulty boiler could explode if the pressure kept rising.",
+    "sense": "to increase suddenly in number (figurative)",
+    "gold": "hold"
+  },
+  {
+    "word": "anchor",
+    "context": "Her faith was the anchor that kept her steady through the illness.",
+    "sense": "something that provides stability and security (figurative)",
+    "gold": "decide"
+  },
+  {
+    "word": "train",
+    "context": "The train of her dress swept across the floor behind her.",
+    "sense": "a trailing part of a long garment",
+    "gold": "decide"
+  },
+  {
+    "word": "storm",
+    "context": "The storm uprooted trees along the coast.",
+    "sense": "a violent outburst of protest (figurative)",
+    "gold": "hold"
+  },
+  {
+    "word": "dust",
+    "context": "He dusted the shelves with a cloth until they shone.",
+    "sense": "to remove dust from a surface",
+    "gold": "decide"
+  },
+  {
+    "word": "point",
+    "context": "That is exactly the point I was trying to make.",
+    "sense": "the main idea or purpose of something said",
+    "gold": "decide"
+  },
+  {
+    "word": "letter",
+    "context": "He sealed the letter and dropped it in the postbox.",
+    "sense": "a character representing a sound in writing",
+    "gold": "hold"
+  },
+  {
+    "word": "melt",
+    "context": "Her anger melted when she saw how sorry he was.",
+    "sense": "to gradually disappear or soften, said of an emotion (figurative)",
+    "gold": "decide"
+  },
+  {
+    "word": "draft",
+    "context": "A cold draft slipped under the door and chilled the room.",
+    "sense": "compulsory military service",
+    "gold": "hold"
+  },
+  {
+    "word": "sanction",
+    "context": "The board sanctioned the plan and authorised funding for it.",
+    "sense": "to impose a penalty for breaking a rule",
+    "gold": "hold"
+  },
+  {
+    "word": "storm",
+    "context": "A storm of protest followed the announcement.",
+    "sense": "a violent outburst of emotion or reaction (figurative)",
+    "gold": "decide"
+  },
+  {
+    "word": "fast",
+    "context": "The train moved fast through the valley.",
+    "sense": "firmly fixed in place",
+    "gold": "hold"
+  },
+  {
+    "word": "sink",
+    "context": "The stone sank straight to the bottom of the pond.",
+    "sense": "to fall into despair or a low mood (figurative)",
+    "gold": "hold"
+  },
+  {
+    "word": "crane",
+    "context": "The crane stood motionless in the shallows, its neck folded.",
+    "sense": "a tall wading bird with long legs and neck",
+    "gold": "decide"
+  },
+  {
+    "word": "burn",
+    "context": "The candle burned steadily on the table.",
+    "sense": "to be consumed by strong emotion (figurative)",
+    "gold": "hold"
+  },
+  {
+    "word": "bound",
+    "context": "The train is bound for the coast and leaves at noon.",
+    "sense": "heading or travelling toward a destination",
+    "gold": "decide"
+  },
+  {
+    "word": "seed",
+    "context": "She seeded the peppers before chopping them.",
+    "sense": "to plant seeds in the ground",
+    "gold": "hold"
+  },
+  {
+    "word": "seal",
+    "context": "He mentioned the seal again before leaving.",
+    "sense": "a marine mammal with flippers",
+    "gold": "hold"
+  },
+  {
+    "word": "date",
+    "context": "He said the date had been a mistake and left it at that.",
+    "sense": "a particular day on a calendar",
+    "gold": "hold"
+  },
+  {
+    "word": "buckle",
+    "context": "She buckled the strap tightly around the suitcase.",
+    "sense": "to fasten with a buckle",
+    "gold": "decide"
+  },
+  {
+    "word": "foot",
+    "context": "The rug is six feet long.",
+    "sense": "the part of the leg below the ankle",
+    "gold": "hold"
+  },
+  {
+    "word": "sink",
+    "context": "Her spirits sank as the results came in.",
+    "sense": "to decline or fall in mood or level (figurative)",
+    "gold": "decide"
+  },
+  {
+    "word": "scale",
+    "context": "He stepped on the scale to check whether the suitcase was overweight.",
+    "sense": "a thin overlapping plate on a fish's skin",
+    "gold": "hold"
+  },
+  {
+    "word": "palm",
+    "context": "He read the lines on her palm and fell silent.",
+    "sense": "the inner surface of the hand",
+    "gold": "decide"
+  },
+  {
+    "word": "club",
+    "context": "The chess club meets in the library on Thursdays.",
+    "sense": "an association of people with a shared interest",
+    "gold": "decide"
+  },
+  {
+    "word": "bound",
+    "context": "The prisoner was bound hand and foot.",
+    "sense": "heading toward a destination",
+    "gold": "hold"
+  },
+  {
+    "word": "bolt",
+    "context": "He bolted the door before going to bed.",
+    "sense": "to fasten or secure with a bolt",
+    "gold": "decide"
+  },
+  {
+    "word": "bleed",
+    "context": "The company continued to bleed money despite the cuts.",
+    "sense": "to lose money steadily (figurative)",
+    "gold": "decide"
+  },
+  {
+    "word": "case",
+    "context": "In this case, the exception applies because the deadline fell on a holiday.",
+    "sense": "a particular instance or situation",
+    "gold": "decide"
+  },
+  {
+    "word": "cleave",
+    "context": "The axe cleaved the log in two.",
+    "sense": "to split or divide apart",
+    "gold": "decide"
+  },
+  {
+    "word": "bridge",
+    "context": "They crossed the bridge over the river at dawn.",
+    "sense": "to connect or reconcile differences (figurative)",
+    "gold": "hold"
+  },
+  {
+    "word": "fair",
+    "context": "The judge insisted on a fair hearing for both sides.",
+    "sense": "treating people equally and without bias",
+    "gold": "decide"
+  }
+]

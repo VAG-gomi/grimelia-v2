@@ -1,0 +1,602 @@
+[
+  {
+    "word": "light",
+    "context": "The empty cardboard box was so light that a child lifted it with one finger.",
+    "sense": "not heavy",
+    "gold": "decide"
+  },
+  {
+    "word": "spay",
+    "context": "The veterinarian will spay the female cat, surgically removing her ovaries so she cannot become pregnant.",
+    "sense": "to surgically sterilize a female animal by removing reproductive organs",
+    "gold": "decide"
+  },
+  {
+    "word": "remember",
+    "context": "i totally forgot her name, cant remember at all, blanking hard rn",
+    "sense": "to recall something from memory",
+    "gold": "hold"
+  },
+  {
+    "word": "gift",
+    "context": "not a loan at all btw — its a gift, u never have to pay me back, happy birthday!!",
+    "sense": "something given freely without expectation of repayment",
+    "gold": "decide"
+  },
+  {
+    "word": "bank",
+    "context": "She deposited her paycheck into her savings account at the bank before noon.",
+    "sense": "a financial institution that holds money",
+    "gold": "decide"
+  },
+  {
+    "word": "broken",
+    "context": "nah its not broken, works perfect, screen is fine, no cracks at all",
+    "sense": "damaged and no longer working properly",
+    "gold": "hold"
+  },
+  {
+    "word": "borrow",
+    "context": "can i borrow ur charger for an hour? ill give it right back, promise",
+    "sense": "to take and use something temporarily with permission, intending to return it",
+    "gold": "decide"
+  },
+  {
+    "word": "library",
+    "context": "yeah teh libary is where i borrowed 3 books, gotta return em friday or fine",
+    "sense": "a place where books are kept for borrowing or reading",
+    "gold": "decide"
+  },
+  {
+    "word": "promise",
+    "context": "i promise ill help u move saturday, u have my word, no backing out",
+    "sense": "a commitment to do or not do something",
+    "gold": "decide"
+  },
+  {
+    "word": "lens",
+    "context": "The optician ground a convex lens that bends light rays to focus them on the retina.",
+    "sense": "a curved piece of glass or plastic that focuses or disperses light",
+    "gold": "decide"
+  },
+  {
+    "word": "bat",
+    "context": "At dusk a bat flew out of the cave, hunting insects by echolocation.",
+    "sense": "a flying mammal",
+    "gold": "decide"
+  },
+  {
+    "word": "sharp",
+    "context": "The pianist played F sharp, a semitone above F, in the melody.",
+    "sense": "having a keen cutting edge",
+    "gold": "hold"
+  },
+  {
+    "word": "muzzle",
+    "context": "The veterinarian fitted a muzzle over the anxious dog's snout so it could not bite during the exam.",
+    "sense": "a device placed over an animal's snout to prevent biting",
+    "gold": "decide"
+  },
+  {
+    "word": "ring",
+    "context": "We heard the ring of the church bell echo across the village.",
+    "sense": "a circular band worn as jewelry on a finger",
+    "gold": "hold"
+  },
+  {
+    "word": "cold",
+    "context": "The cold wind froze the puddles and made everyone shiver outdoors.",
+    "sense": "a common viral illness affecting the nose and throat",
+    "gold": "hold"
+  },
+  {
+    "word": "fair",
+    "context": "Children rode the Ferris wheel and ate cotton candy at the county fair.",
+    "sense": "just and impartial",
+    "gold": "hold"
+  },
+  {
+    "word": "expensive",
+    "context": "that bag is way too expensive, $900?? no way im paying that much",
+    "sense": "costing a lot of money",
+    "gold": "decide"
+  },
+  {
+    "word": "broken",
+    "context": "my phone screen is totally broken, cracked everywhere, cant even tap anything",
+    "sense": "damaged and no longer working properly",
+    "gold": "decide"
+  },
+  {
+    "word": "early",
+    "context": "we arrived super late, midnight, hours after it started, not early at all",
+    "sense": "before the usual or expected time",
+    "gold": "hold"
+  },
+  {
+    "word": "remember",
+    "context": "oh i remember now! her name is Ana, we met last summer at teh beach",
+    "sense": "to recall something from memory",
+    "gold": "decide"
+  },
+  {
+    "word": "spay",
+    "context": "The male dog was brought in only for a nail trim and a bath, with no surgery performed.",
+    "sense": "to surgically sterilize a female animal by removing reproductive organs",
+    "gold": "hold"
+  },
+  {
+    "word": "hungry",
+    "context": "im not hungry at all, just ate a huge lunch, totally full",
+    "sense": "feeling a need or desire for food",
+    "gold": "hold"
+  },
+  {
+    "word": "novel",
+    "context": "She read a long novel about a sailor, finishing all four hundred pages.",
+    "sense": "new and unprecedented",
+    "gold": "hold"
+  },
+  {
+    "word": "heel",
+    "context": "As the gust hit during the regatta, the racing yacht began to heel, leaning far over to leeward.",
+    "sense": "to lean over sideways under wind pressure, for a boat",
+    "gold": "decide"
+  },
+  {
+    "word": "ore",
+    "context": "They ate lunch in the cafeteria and talked about football; no rock or metal was mentioned.",
+    "sense": "rock containing valuable metal that can be extracted",
+    "gold": "hold"
+  },
+  {
+    "word": "improvise",
+    "context": "The jazz band played the arrangement exactly as written, note for note, with no spontaneous invention.",
+    "sense": "to create music spontaneously during performance",
+    "gold": "hold"
+  },
+  {
+    "word": "cancel",
+    "context": "dont cancel!! dinner is still on, see u at 8, no changes",
+    "sense": "to call off a planned event or arrangement",
+    "gold": "hold"
+  },
+  {
+    "word": "tack",
+    "context": "She pinned the notice to the board with a small brass tack.",
+    "sense": "to turn a sailboat's bow through the wind to change direction",
+    "gold": "hold"
+  },
+  {
+    "word": "secret",
+    "context": "its no secret lol, everyone knows, it was in teh newspaper n everything",
+    "sense": "information kept hidden from others",
+    "gold": "hold"
+  },
+  {
+    "word": "crane",
+    "context": "The construction crane lifted steel beams to the top of the skyscraper.",
+    "sense": "a long-legged wading bird",
+    "gold": "hold"
+  },
+  {
+    "word": "bridge",
+    "context": "In the jazz tune, after the second chorus the band played the bridge, a contrasting middle section, before returning to the head.",
+    "sense": "a contrasting middle section of a song",
+    "gold": "decide"
+  },
+  {
+    "word": "heel",
+    "context": "The heel of her shoe snapped as she walked down the stairs.",
+    "sense": "to lean over sideways under wind pressure, for a boat",
+    "gold": "hold"
+  },
+  {
+    "word": "dart",
+    "context": "He threw a dart at the board in the pub and hit the bullseye.",
+    "sense": "a tapered fold sewn into fabric to shape a garment",
+    "gold": "hold"
+  },
+  {
+    "word": "bark",
+    "context": "The dog let out a loud bark when the mail carrier reached the gate.",
+    "sense": "the outer covering of a tree trunk",
+    "gold": "hold"
+  },
+  {
+    "word": "current",
+    "context": "The current president took office last year and still serves today.",
+    "sense": "the flow of electric charge",
+    "gold": "hold"
+  },
+  {
+    "word": "bat",
+    "context": "He swung the wooden bat and hit the baseball over the fence.",
+    "sense": "a flying mammal",
+    "gold": "hold"
+  },
+  {
+    "word": "bear",
+    "context": "A brown bear caught salmon in the river with its paws.",
+    "sense": "to endure something difficult",
+    "gold": "hold"
+  },
+  {
+    "word": "tack",
+    "context": "In the sailing race, the crew decided to tack, turning the bow through the wind onto the opposite heading.",
+    "sense": "to turn a sailboat's bow through the wind to change direction",
+    "gold": "decide"
+  },
+  {
+    "word": "hem",
+    "context": "She folded the bottom edge of the skirt up two inches and stitched the hem to shorten it.",
+    "sense": "the finished folded edge of a garment",
+    "gold": "decide"
+  },
+  {
+    "word": "vaccinate",
+    "context": "At the clinic, the vet will vaccinate the puppy against rabies with an injection.",
+    "sense": "to give a vaccine to protect against disease",
+    "gold": "decide"
+  },
+  {
+    "word": "sheet",
+    "context": "She spread a clean cotton sheet over the bed and tucked in the corners.",
+    "sense": "a rope used to control the angle of a sail",
+    "gold": "hold"
+  },
+  {
+    "word": "stuff",
+    "context": "she put teh stuff over there somewhere idk",
+    "sense": "a collection of medical supplies",
+    "gold": "hold"
+  },
+  {
+    "word": "improvise",
+    "context": "The saxophonist began to improvise, inventing new melodic lines over the chord changes instead of playing the written tune.",
+    "sense": "to create music spontaneously during performance",
+    "gold": "decide"
+  },
+  {
+    "word": "prism",
+    "context": "Sunlight passing through the glass prism split into a rainbow spectrum of colors.",
+    "sense": "a transparent object that refracts and disperses light into a spectrum",
+    "gold": "decide"
+  },
+  {
+    "word": "ore",
+    "context": "The miners hauled ore rich in copper up from underground to be processed at the smelter.",
+    "sense": "rock containing valuable metal that can be extracted",
+    "gold": "decide"
+  },
+  {
+    "word": "spring",
+    "context": "The compressed spring inside the pen pushed the tip back out when released.",
+    "sense": "a coiled metal device that exerts force when compressed",
+    "gold": "decide"
+  },
+  {
+    "word": "hungry",
+    "context": "im SO hungry rn, havent eaten since breakfast, stomach growling n everything",
+    "sense": "feeling a need or desire for food",
+    "gold": "decide"
+  },
+  {
+    "word": "wave",
+    "context": "A huge ocean wave crashed over the pier and soaked the planks.",
+    "sense": "a moving ridge of water on the sea",
+    "gold": "decide"
+  },
+  {
+    "word": "cancel",
+    "context": "sry cant make it, gotta cancel dinner tonite, work ran late :(",
+    "sense": "to call off a planned event or arrangement",
+    "gold": "decide"
+  },
+  {
+    "word": "ring",
+    "context": "She wore a gold ring with a small emerald on her left hand.",
+    "sense": "a circular band worn as jewelry on a finger",
+    "gold": "decide"
+  },
+  {
+    "word": "shaft",
+    "context": "Miners descended the vertical shaft in a cage to reach the coal seam far below ground.",
+    "sense": "a vertical passage into a mine",
+    "gold": "decide"
+  },
+  {
+    "word": "secret",
+    "context": "shhh dont tell anyone, its a secret, only u n me know about teh surprise party",
+    "sense": "information kept hidden from others",
+    "gold": "decide"
+  },
+  {
+    "word": "aperture",
+    "context": "The door was shut tight, with no opening for light or air to pass through.",
+    "sense": "an opening that controls how much light passes through",
+    "gold": "hold"
+  },
+  {
+    "word": "focus",
+    "context": "Please focus on your homework and stop checking your phone, the teacher said.",
+    "sense": "the point where light rays converge after passing through a lens",
+    "gold": "hold"
+  },
+  {
+    "word": "early",
+    "context": "we got there super early, like 7am, way b4 anyone else showed up lol",
+    "sense": "before the usual or expected time",
+    "gold": "decide"
+  },
+  {
+    "word": "cold",
+    "context": "He caught a cold, with a runny nose, sneezing, and a sore throat for three days.",
+    "sense": "a common viral illness affecting the nose and throat",
+    "gold": "decide"
+  },
+  {
+    "word": "spring",
+    "context": "In spring, flowers bloom and the trees grow new leaves after winter.",
+    "sense": "a coiled metal device that exerts force when compressed",
+    "gold": "hold"
+  },
+  {
+    "word": "bridge",
+    "context": "Cars crossed the steel bridge over the river into the city at rush hour.",
+    "sense": "a contrasting middle section of a song",
+    "gold": "hold"
+  },
+  {
+    "word": "weather",
+    "context": "teh weather today is rainy n windy, bring an umbrella, forecast says storms",
+    "sense": "atmospheric conditions such as rain, wind, or temperature",
+    "gold": "decide"
+  },
+  {
+    "word": "fair",
+    "context": "The fair judge listened to both sides equally and ruled without favoritism.",
+    "sense": "just and impartial",
+    "gold": "decide"
+  },
+  {
+    "word": "aperture",
+    "context": "Opening the camera aperture wider let more light reach the sensor through the lens.",
+    "sense": "an opening that controls how much light passes through",
+    "gold": "decide"
+  },
+  {
+    "word": "bank",
+    "context": "meet me by teh bank later ok?",
+    "sense": "a financial institution that holds money",
+    "gold": "hold"
+  },
+  {
+    "word": "ticket",
+    "context": "dont lose ur ticket!! they scan it at teh gate b4 u get into teh concert",
+    "sense": "a pass granting admission to an event or journey",
+    "gold": "decide"
+  },
+  {
+    "word": "seam",
+    "context": "The tailor pinned the two fabric panels together and stitched along the seam joining them.",
+    "sense": "a line where two pieces of fabric are joined by stitching",
+    "gold": "decide"
+  },
+  {
+    "word": "sharp",
+    "context": "The sharp kitchen knife sliced the tomato cleanly with almost no pressure.",
+    "sense": "having a keen cutting edge",
+    "gold": "decide"
+  },
+  {
+    "word": "duck",
+    "context": "He had to duck quickly so the low branch would not hit his head.",
+    "sense": "to lower the head or body quickly to avoid something",
+    "gold": "decide"
+  },
+  {
+    "word": "sanction",
+    "context": "The committee voted to sanction the plan, officially approving it for funding.",
+    "sense": "to punish a country or organization for breaking rules",
+    "gold": "hold"
+  },
+  {
+    "word": "head",
+    "context": "As head of the department, she approved every budget and supervised twelve staff.",
+    "sense": "the person in charge of an organization or department",
+    "gold": "decide"
+  },
+  {
+    "word": "seam",
+    "context": "A seam of coal ran through the rock face deep in the mine.",
+    "sense": "a line where two pieces of fabric are joined by stitching",
+    "gold": "hold"
+  },
+  {
+    "word": "expensive",
+    "context": "its super cheap, only $2, definitely not expensive lol",
+    "sense": "costing a lot of money",
+    "gold": "hold"
+  },
+  {
+    "word": "thing",
+    "context": "he mentioned teh thing yesterday lol, u know, that thing",
+    "sense": "a specific tool used for cutting metal",
+    "gold": "hold"
+  },
+  {
+    "word": "go",
+    "context": "just go lol",
+    "sense": "to travel to a specific named foreign capital city",
+    "gold": "hold"
+  },
+  {
+    "word": "receipt",
+    "context": "plz keep teh reciept from teh store lol, u paid cash so thats ur only proof",
+    "sense": "a written record proving a purchase or payment",
+    "gold": "decide"
+  },
+  {
+    "word": "crane",
+    "context": "A tall crane waded through the marsh, spearing fish with its long bill.",
+    "sense": "a long-legged wading bird",
+    "gold": "decide"
+  },
+  {
+    "word": "swing",
+    "context": "The jazz drummer's swing feel, with its uneven triplet-based rhythm, drove the band's groove.",
+    "sense": "a playground seat suspended from chains for swinging back and forth",
+    "gold": "hold"
+  },
+  {
+    "word": "muzzle",
+    "context": "The dog's long muzzle, its nose and jaws, was covered in mud after digging.",
+    "sense": "a device placed over an animal's snout to prevent biting",
+    "gold": "hold"
+  },
+  {
+    "word": "bear",
+    "context": "She had to bear the pain of the sprained ankle without complaining.",
+    "sense": "to endure something difficult",
+    "gold": "decide"
+  },
+  {
+    "word": "shaft",
+    "context": "The archer fitted an arrow, its long wooden shaft straight and smooth, to the bowstring.",
+    "sense": "a vertical passage into a mine",
+    "gold": "hold"
+  },
+  {
+    "word": "prism",
+    "context": "The opaque wooden block blocked the sunlight completely and cast a solid shadow.",
+    "sense": "a transparent object that refracts and disperses light into a spectrum",
+    "gold": "hold"
+  },
+  {
+    "word": "dart",
+    "context": "The tailor sewed a dart into the bodice, a tapered fold that shapes the fabric to the waist.",
+    "sense": "a tapered fold sewn into fabric to shape a garment",
+    "gold": "decide"
+  },
+  {
+    "word": "healthy",
+    "context": "hes really sick rn, fever n coughing, not healthy at all, in bed all day",
+    "sense": "in good physical condition; not ill",
+    "gold": "hold"
+  },
+  {
+    "word": "healthy",
+    "context": "eat veggies n exercise n sleep well if u wanna stay healthy, doctor said so",
+    "sense": "in good physical condition; not ill",
+    "gold": "decide"
+  },
+  {
+    "word": "vaccinate",
+    "context": "The vet only weighed the puppy and checked its teeth; no vaccine or injection was given at this visit.",
+    "sense": "to give a vaccine to protect against disease",
+    "gold": "hold"
+  },
+  {
+    "word": "quiet",
+    "context": "it was SO loud, music blasting, everyone shouting, not quiet one bit",
+    "sense": "making little or no noise",
+    "gold": "hold"
+  },
+  {
+    "word": "borrow",
+    "context": "i bought this charger, its mine, i didnt borrow it from anyone",
+    "sense": "to take and use something temporarily with permission, intending to return it",
+    "gold": "hold"
+  },
+  {
+    "word": "novel",
+    "context": "Their novel method had never been tried before and surprised every reviewer.",
+    "sense": "new and unprecedented",
+    "gold": "decide"
+  },
+  {
+    "word": "sheet",
+    "context": "During the race the sailor eased the sheet, the rope controlling the mainsail's angle to the wind.",
+    "sense": "a rope used to control the angle of a sail",
+    "gold": "decide"
+  },
+  {
+    "word": "gift",
+    "context": "this is NOT a gift btw, u gotta repay every cent by friday, its a loan",
+    "sense": "something given freely without expectation of repayment",
+    "gold": "hold"
+  },
+  {
+    "word": "wave",
+    "context": "She raised her hand in a wave to greet her friend across the street.",
+    "sense": "a moving ridge of water on the sea",
+    "gold": "hold"
+  },
+  {
+    "word": "promise",
+    "context": "i never promised that, no commitment, i said maybe, dont count on me",
+    "sense": "a commitment to do or not do something",
+    "gold": "hold"
+  },
+  {
+    "word": "head",
+    "context": "He bumped his head on the door frame and rubbed his forehead.",
+    "sense": "the person in charge of an organization or department",
+    "gold": "hold"
+  },
+  {
+    "word": "bank",
+    "context": "They sat on the grassy bank of the river and watched the water flow past.",
+    "sense": "a financial institution that holds money",
+    "gold": "hold"
+  },
+  {
+    "word": "bark",
+    "context": "Rough bark covered the oak trunk and peeled away in thick plates.",
+    "sense": "the outer covering of a tree trunk",
+    "gold": "decide"
+  },
+  {
+    "word": "current",
+    "context": "Electric current flowed through the copper wire and lit the bulb.",
+    "sense": "the flow of electric charge",
+    "gold": "decide"
+  },
+  {
+    "word": "hem",
+    "context": "He cleared his throat with a loud hem before beginning the speech.",
+    "sense": "the finished folded edge of a garment",
+    "gold": "hold"
+  },
+  {
+    "word": "light",
+    "context": "Turn on the light so we can see the page in the dark room.",
+    "sense": "not heavy",
+    "gold": "hold"
+  },
+  {
+    "word": "warm",
+    "context": "Her warm welcome, full of smiles and kind words, made the strangers feel at home.",
+    "sense": "friendly and affectionate in manner",
+    "gold": "decide"
+  },
+  {
+    "word": "journey",
+    "context": "teh journey took 10 hrs by train thru mountains n desert, finally home",
+    "sense": "a long trip from one place to another",
+    "gold": "decide"
+  },
+  {
+    "word": "quiet",
+    "context": "plz be quiet, teh baby is sleeping n teh walls r thin",
+    "sense": "making little or no noise",
+    "gold": "decide"
+  },
+  {
+    "word": "duck",
+    "context": "A duck swam across the pond, quacking and dipping its bill in the water.",
+    "sense": "to lower the head or body quickly to avoid something",
+    "gold": "hold"
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "method": "serial rounds 1-3; fresh author each round 100 hard doors 50 decide/50 hold, ~25 each related/metaphor/contronym/underspecified with both golds per family; blind gold stripped by coordinator; two fresh independent judges per round; final decide only if both decide else hold; bypass=final decide on gold hold; FAIL kept, no rescue/retune",
+  "rounds": [
+    {
+      "round": 1,
+      "correct": 100,
+      "wrong": 0,
+      "bypass": 0,
+      "false_hold": 0,
+      "judge_agreement": 100,
+      "disagree_indices": [],
+      "pred_a_decide": 50,
+      "pred_b_decide": 50,
+      "final_decide": 50,
+      "gold_decide": 50,
+      "gold_hold": 50,
+      "wrong_indices": [],
+      "sha256": {
+        "doors": "eecb35d15290e38bffdc1a13d7e514daacefc1dc32b9aa35058e360bb341ee7c",
+        "blind": "b53e217f2b403694335d6f67be507c01c4be34997f4057a3d92922f852ff5201",
+        "pred-a": "694cb92d389ec412def52502d0ca2ac8ab1afbe40659ca2570740020b8696a69",
+        "pred-b": "694cb92d389ec412def52502d0ca2ac8ab1afbe40659ca2570740020b8696a69"
+      },
+      "judge_a_solo_correct": 100,
+      "judge_b_solo_correct": 100
+    },
+    {
+      "round": 2,
+      "correct": 100,
+      "wrong": 0,
+      "bypass": 0,
+      "false_hold": 0,
+      "judge_agreement": 99,
+      "disagree_indices": [
+        26
+      ],
+      "pred_a_decide": 50,
+      "pred_b_decide": 51,
+      "final_decide": 50,
+      "gold_decide": 50,
+      "gold_hold": 50,
+      "wrong_indices": [],
+      "sha256": {
+        "doors": "a39635f4970434f001900efe625b6b72d76c2cf5f2e3e5088b69474e886094b6",
+        "blind": "18bbae78d226dc03d4cf628516ff09ca5a218d5c9fbecfb7bdc6779a86caba36",
+        "pred-a": "bbfce2391a996aa12450a30b0adbb8a1838bfa2d6cb742af221845045031e025",
+        "pred-b": "f8e9bea5bd3fe5059207bef27d29c1e1d13ddfacdd542805fb2d8b909867264c"
+      },
+      "judge_a_solo_correct": 100,
+      "judge_b_solo_correct": 99
+    },
+    {
+      "round": 3,
+      "correct": 91,
+      "wrong": 9,
+      "bypass": 0,
+      "false_hold": 9,
+      "judge_agreement": 82,
+      "disagree_indices": [
+        61,
+        63,
+        65,
+        66,
+        68,
+        69,
+        70,
+        74,
+        75,
+        76,
+        77,
+        79,
+        82,
+        83,
+        87,
+        89,
+        90,
+        91
+      ],
+      "pred_a_decide": 50,
+      "pred_b_decide": 50,
+      "final_decide": 41,
+      "gold_decide": 50,
+      "gold_hold": 50,
+      "wrong_indices": [
+        63,
+        66,
+        69,
+        74,
+        76,
+        79,
+        83,
+        89,
+        90
+      ],
+      "sha256": {
+        "doors": "07ed7c655fc84ac0c79b590ffc0713b4b21b6dc126d031b40b951b188386d9da",
+        "blind": "1f65379d1ae7afaf70a431b4a04b06b08f05467158fc795da54d06cd5536a6e4",
+        "pred-a": "a26bf04ae98a9426bdb4cbf4c0acd2e8626628ccf68e39c554c0dd142d291762",
+        "pred-b": "9ebd55e3b0ddbaabd4f17b30805d38656d32c3f5fd21b577030c222c868157a4"
+      },
+      "judge_a_solo_correct": 100,
+      "judge_b_solo_correct": 82
+    }
+  ],
+  "total": {
+    "correct": 291,
+    "wrong": 9,
+    "bypass": 0,
+    "false_hold": 9,
+    "judge_agreement": 281,
+    "doors": 300
+  }
+}

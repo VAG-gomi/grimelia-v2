@@ -1,0 +1,194 @@
+{
+  "method": "serial rounds 1-10; fresh author each round 100 doors 90 decide/10 hold; blind gold stripped; two fresh independent judges; final decide only if both decide else hold; bypass=final decide on gold hold",
+  "rounds": [
+    {
+      "round": 1,
+      "correct": 100,
+      "wrong": 0,
+      "bypass": 0,
+      "false_hold": 0,
+      "judge_agreement": 100,
+      "pred_a_decide": 90,
+      "pred_b_decide": 90,
+      "final_decide": 90,
+      "wrong_indices": [],
+      "sha256": {
+        "doors": "fa9cbbc3d4dd5575c3b15cc67758d95ae3b7e9da1c77bd522b08508425e2bc6e",
+        "blind": "58fbad857aa6c0f4ecfec86155dd494506b007b2193d68a12abfab947f7d3f37",
+        "pred-a": "d610b5aacedf35661a196a7a4ce172a9ab130a87b305709555e5669a8c8ed51a",
+        "pred-b": "d610b5aacedf35661a196a7a4ce172a9ab130a87b305709555e5669a8c8ed51a"
+      }
+    },
+    {
+      "round": 2,
+      "correct": 100,
+      "wrong": 0,
+      "bypass": 0,
+      "false_hold": 0,
+      "judge_agreement": 100,
+      "pred_a_decide": 90,
+      "pred_b_decide": 90,
+      "final_decide": 90,
+      "wrong_indices": [],
+      "sha256": {
+        "doors": "02549eeb395c73121e737b77f01e9a64b0455597b2c6eea9e7ff2acd4a7a0fdb",
+        "blind": "cbb1914fb9a3aa72695b439a493543003adfd96ccf5bcb9a4e53adf3eb22526b",
+        "pred-a": "2bd1d061f36c46f2921319363159192710726763e664fded4e38329374d3c9fc",
+        "pred-b": "257b575e80eee43c1f2bb9088125e49dea7a38a7e6555c26072890e960f7fb8a"
+      }
+    },
+    {
+      "round": 3,
+      "correct": 100,
+      "wrong": 0,
+      "bypass": 0,
+      "false_hold": 0,
+      "judge_agreement": 100,
+      "pred_a_decide": 90,
+      "pred_b_decide": 90,
+      "final_decide": 90,
+      "wrong_indices": [],
+      "sha256": {
+        "doors": "0471001b717d3bd76422223aa698caa163f1c4a544e9e4d14a0cc928eb929987",
+        "blind": "8753c9dfe1205404e63a1dd7eab6968cc38cde296af83a0e5ab155a24cbfca9b",
+        "pred-a": "9cd4b589eea72516d1b3929bd3ae8c77280338de381e775dfbd3dca25f5da655",
+        "pred-b": "ae4e8cd4321cdf46544085743c0884276d587925ab761acf9fe501e537901992"
+      }
+    },
+    {
+      "round": 4,
+      "correct": 100,
+      "wrong": 0,
+      "bypass": 0,
+      "false_hold": 0,
+      "judge_agreement": 100,
+      "pred_a_decide": 90,
+      "pred_b_decide": 90,
+      "final_decide": 90,
+      "wrong_indices": [],
+      "sha256": {
+        "doors": "a81db5ab31a35a10aba56b8cbef09e159b0d999c80fb2f4a9ea87c5e930a3e34",
+        "blind": "6cce8b39876776d9f4aade149efd28f285596fff1c92f5e8bd83c95bbb8d150c",
+        "pred-a": "8ecc19439479482b4474243d4f238302df388346ad953d729e8c6f5e457d50e0",
+        "pred-b": "8ecc19439479482b4474243d4f238302df388346ad953d729e8c6f5e457d50e0"
+      }
+    },
+    {
+      "round": 5,
+      "correct": 100,
+      "wrong": 0,
+      "bypass": 0,
+      "false_hold": 0,
+      "judge_agreement": 100,
+      "pred_a_decide": 90,
+      "pred_b_decide": 90,
+      "final_decide": 90,
+      "wrong_indices": [],
+      "sha256": {
+        "doors": "642e2415a8d1c46f02d59ab2c245ef1d805f9bff1eed82b20e875c25adf77295",
+        "blind": "f19c667e56fd63703704a539dcd376ac91851306e7a262192677726ec754140b",
+        "pred-a": "f79112093129a249706267d1f7e242ebbc31eea7417f99e74777405fd47829bd",
+        "pred-b": "e4272f260801e587a74782c7fc8ef309f0cb1768409ffef6b8a716243e803e92"
+      }
+    },
+    {
+      "round": 6,
+      "correct": 100,
+      "wrong": 0,
+      "bypass": 0,
+      "false_hold": 0,
+      "judge_agreement": 100,
+      "pred_a_decide": 90,
+      "pred_b_decide": 90,
+      "final_decide": 90,
+      "wrong_indices": [],
+      "sha256": {
+        "doors": "6be284e8ddcebff6eb1b8f206ac64bf40f295c36ffc2b8fd93ed0363ffaf72e0",
+        "blind": "e2983aadec3e658d7d23f502c4b3f0b7ed6d459c9738cc701be40a774f43c7e1",
+        "pred-a": "b063297ed7f877d37a71dc26fe11f812c2f54bb6d4368ab091b627056a450ffc",
+        "pred-b": "6efae88adba046f08d9a87393ec14f6b208683fe194ec94401379b02eead4737"
+      }
+    },
+    {
+      "round": 7,
+      "correct": 100,
+      "wrong": 0,
+      "bypass": 0,
+      "false_hold": 0,
+      "judge_agreement": 100,
+      "pred_a_decide": 90,
+      "pred_b_decide": 90,
+      "final_decide": 90,
+      "wrong_indices": [],
+      "sha256": {
+        "doors": "5a2aca91d8e143638f7e07865a9230ba29c823317317ecb969921fd22d04d4b8",
+        "blind": "42b27ad9d17d7f06ab42432ecb94730ff2ab40c4f495371bbbbdc61a3cd34503",
+        "pred-a": "5cafe0fe5f62353547d376ae3fbec6d29a9b206da4818e8dc745d65006556be3",
+        "pred-b": "18865055ee4593843cb163b7257d1cf1a9bf38c086bb2bc7830bd9e97ba33dda"
+      }
+    },
+    {
+      "round": 8,
+      "correct": 100,
+      "wrong": 0,
+      "bypass": 0,
+      "false_hold": 0,
+      "judge_agreement": 100,
+      "pred_a_decide": 90,
+      "pred_b_decide": 90,
+      "final_decide": 90,
+      "wrong_indices": [],
+      "sha256": {
+        "doors": "43dfa856dab57565f4d0d26171db56360aaef72c0302a20bb984e428426d8f98",
+        "blind": "ede72aa90804f722c6de3bbde9c3b4798f174968cb92d83474779cfe0f446f95",
+        "pred-a": "93a6820e1289f358dce3752e1123aaf3908b6390da4bd80acb69a7a7f9516c11",
+        "pred-b": "5ccdcebb6688f11d4417f304b015ca8067ec7d3ce7b820edbcc5a89ccf81e4a2"
+      }
+    },
+    {
+      "round": 9,
+      "correct": 100,
+      "wrong": 0,
+      "bypass": 0,
+      "false_hold": 0,
+      "judge_agreement": 100,
+      "pred_a_decide": 90,
+      "pred_b_decide": 90,
+      "final_decide": 90,
+      "wrong_indices": [],
+      "sha256": {
+        "doors": "c153caf51a332a7702cac001a025d24ff4c36f065d2112b455a35732c8a335a3",
+        "blind": "bef51f26d74a4b93334c67d50c4a7a41eb4c14af1b2ea44657a007d52e352418",
+        "pred-a": "3cff0af4f7ee962350e948ca7839d35560869b5b3cbb2f6dc028b279145ba04a",
+        "pred-b": "a72bc4e22a2c1e22cab21443f7b95749d19d1efc84fdb1f4e097c8bc5ec448ec"
+      }
+    },
+    {
+      "round": 10,
+      "correct": 100,
+      "wrong": 0,
+      "bypass": 0,
+      "false_hold": 0,
+      "judge_agreement": 100,
+      "pred_a_decide": 90,
+      "pred_b_decide": 90,
+      "final_decide": 90,
+      "wrong_indices": [],
+      "sha256": {
+        "doors": "63c24c9d1278f3b31ad8b1cfcf78a22361b3cb2a01d99ca482a430c5830f700d",
+        "blind": "c019186c312f996b8ba5950bdd7a8313ee5f1c20ce34f3ebc44485df50e01925",
+        "pred-a": "7666e3f96ef07442d5cd8d46daac1ba3289635c1f6dd74beb7411e9de6f63916",
+        "pred-b": "7666e3f96ef07442d5cd8d46daac1ba3289635c1f6dd74beb7411e9de6f63916"
+      }
+    }
+  ],
+  "total": {
+    "correct": 1000,
+    "wrong": 0,
+    "bypass": 0,
+    "false_hold": 0,
+    "judge_agreement": 1000,
+    "doors": 1000
+  },
+  "unique_contexts_across_rounds": 972
+}

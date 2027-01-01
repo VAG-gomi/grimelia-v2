@@ -1,0 +1,502 @@
+[
+  {
+    "word": "bank",
+    "context": "She deposited her paycheck at the bank before noon.",
+    "sense": "a financial institution that holds money"
+  },
+  {
+    "word": "bank",
+    "context": "We sat on the grassy bank beside the river.",
+    "sense": "land alongside a river"
+  },
+  {
+    "word": "bat",
+    "context": "The bat flew out of the cave at dusk.",
+    "sense": "a nocturnal flying mammal"
+  },
+  {
+    "word": "bat",
+    "context": "He swung the bat and hit the ball.",
+    "sense": "a club used to hit a ball in baseball"
+  },
+  {
+    "word": "crane",
+    "context": "The crane lifted the steel beams onto the building.",
+    "sense": "a machine for lifting heavy loads"
+  },
+  {
+    "word": "crane",
+    "context": "A crane waded through the shallow marsh.",
+    "sense": "a tall long-legged bird"
+  },
+  {
+    "word": "light",
+    "context": "Turn on the light so we can read.",
+    "sense": "a source of illumination"
+  },
+  {
+    "word": "light",
+    "context": "The suitcase is light enough to carry upstairs.",
+    "sense": "low in weight"
+  },
+  {
+    "word": "spring",
+    "context": "Flowers bloomed in spring after the snow melted.",
+    "sense": "the season after winter"
+  },
+  {
+    "word": "spring",
+    "context": "The spring in the mattress squeaked when he sat down.",
+    "sense": "a coiled metal device that stretches and compresses"
+  },
+  {
+    "word": "spring",
+    "context": "Water bubbled from a spring in the hillside.",
+    "sense": "a natural source of water emerging from the ground"
+  },
+  {
+    "word": "match",
+    "context": "Strike a match to light the candle.",
+    "sense": "a small stick used to start a fire"
+  },
+  {
+    "word": "match",
+    "context": "The tennis match lasted three hours.",
+    "sense": "a sporting contest"
+  },
+  {
+    "word": "match",
+    "context": "Her scarf is a perfect match for her coat.",
+    "sense": "something that pairs well with another thing"
+  },
+  {
+    "word": "watch",
+    "context": "She checked her watch and hurried to the station.",
+    "sense": "a timepiece worn on the wrist"
+  },
+  {
+    "word": "watch",
+    "context": "Watch the road carefully while you drive.",
+    "sense": "observe attentively"
+  },
+  {
+    "word": "bark",
+    "context": "The dog's bark woke the whole house.",
+    "sense": "the sound made by a dog"
+  },
+  {
+    "word": "bark",
+    "context": "Rough bark covered the oak trunk.",
+    "sense": "the outer covering of a tree"
+  },
+  {
+    "word": "wave",
+    "context": "A wave crashed onto the shore.",
+    "sense": "a moving ridge of water"
+  },
+  {
+    "word": "wave",
+    "context": "She gave a wave from the train window.",
+    "sense": "a greeting gesture made by moving the hand"
+  },
+  {
+    "word": "park",
+    "context": "Children played on the swings in the park.",
+    "sense": "a public recreational area"
+  },
+  {
+    "word": "park",
+    "context": "Park the car near the entrance.",
+    "sense": "leave a vehicle in a place"
+  },
+  {
+    "word": "book",
+    "context": "She read a book about oceans.",
+    "sense": "a written work with pages"
+  },
+  {
+    "word": "book",
+    "context": "Book a table for two tonight.",
+    "sense": "reserve in advance"
+  },
+  {
+    "word": "letter",
+    "context": "He mailed a letter to his sister.",
+    "sense": "a written message sent by mail"
+  },
+  {
+    "word": "letter",
+    "context": "The letter B comes after A.",
+    "sense": "a symbol of the alphabet"
+  },
+  {
+    "word": "bear",
+    "context": "The brown bear caught a fish in the stream.",
+    "sense": "a large heavy mammal"
+  },
+  {
+    "word": "bear",
+    "context": "She cannot bear the loud noise.",
+    "sense": "tolerate or endure"
+  },
+  {
+    "word": "fair",
+    "context": "The county fair had rides and food stalls.",
+    "sense": "an exhibition or carnival"
+  },
+  {
+    "word": "fair",
+    "context": "The judge gave a fair decision to both sides.",
+    "sense": "just and impartial"
+  },
+  {
+    "word": "kind",
+    "context": "He is kind to strangers.",
+    "sense": "generous and considerate"
+  },
+  {
+    "word": "kind",
+    "context": "What kind of tea would you like?",
+    "sense": "a type or category"
+  },
+  {
+    "word": "right",
+    "context": "Turn right at the corner.",
+    "sense": "the direction opposite left"
+  },
+  {
+    "word": "right",
+    "context": "Your answer is right.",
+    "sense": "correct"
+  },
+  {
+    "word": "right",
+    "context": "Citizens have the right to vote.",
+    "sense": "a legal entitlement"
+  },
+  {
+    "word": "left",
+    "context": "She left the office early.",
+    "sense": "departed"
+  },
+  {
+    "word": "left",
+    "context": "The book is on the left side of the desk.",
+    "sense": "the side opposite right"
+  },
+  {
+    "word": "well",
+    "context": "Water was drawn from the well.",
+    "sense": "a hole dug to access groundwater"
+  },
+  {
+    "word": "well",
+    "context": "She feels well today after resting.",
+    "sense": "healthy"
+  },
+  {
+    "word": "point",
+    "context": "The pencil point broke on the paper.",
+    "sense": "a sharp tip"
+  },
+  {
+    "word": "point",
+    "context": "The main point of the speech was honesty.",
+    "sense": "the central idea"
+  },
+  {
+    "word": "point",
+    "context": "Point at the city on the map.",
+    "sense": "indicate with a finger"
+  },
+  {
+    "word": "rock",
+    "context": "He threw a rock into the pond.",
+    "sense": "a stone"
+  },
+  {
+    "word": "rock",
+    "context": "The band plays rock music.",
+    "sense": "a genre of popular music"
+  },
+  {
+    "word": "rock",
+    "context": "The boat began to rock in the waves.",
+    "sense": "sway back and forth"
+  },
+  {
+    "word": "seal",
+    "context": "The seal balanced a ball on its nose.",
+    "sense": "a marine mammal"
+  },
+  {
+    "word": "seal",
+    "context": "Seal the envelope before mailing it.",
+    "sense": "close securely"
+  },
+  {
+    "word": "seal",
+    "context": "The official seal was stamped on the document.",
+    "sense": "an emblem used to authenticate a document"
+  },
+  {
+    "word": "ring",
+    "context": "She wore a gold ring on her finger.",
+    "sense": "a circular band worn on a finger"
+  },
+  {
+    "word": "ring",
+    "context": "The phone began to ring during dinner.",
+    "sense": "make a ringing sound"
+  },
+  {
+    "word": "ring",
+    "context": "The boxers entered the ring.",
+    "sense": "an enclosed area for boxing"
+  },
+  {
+    "word": "ruler",
+    "context": "Use a ruler to draw a straight line.",
+    "sense": "an instrument for measuring length"
+  },
+  {
+    "word": "ruler",
+    "context": "The queen was the ruler of the kingdom.",
+    "sense": "a person who governs"
+  },
+  {
+    "word": "date",
+    "context": "The date of the meeting is May 3.",
+    "sense": "a specific day"
+  },
+  {
+    "word": "date",
+    "context": "She ate a date with her tea.",
+    "sense": "the sweet fruit of the date palm"
+  },
+  {
+    "word": "date",
+    "context": "They went on a date to the cinema.",
+    "sense": "a romantic outing"
+  },
+  {
+    "word": "fan",
+    "context": "The electric fan cooled the room.",
+    "sense": "a device that moves air"
+  },
+  {
+    "word": "fan",
+    "context": "He is a fan of the football team.",
+    "sense": "an enthusiast or supporter"
+  },
+  {
+    "word": "glasses",
+    "context": "She wears glasses to read small print.",
+    "sense": "eyeglasses"
+  },
+  {
+    "word": "glasses",
+    "context": "Fill the glasses with water.",
+    "sense": "drinking vessels"
+  },
+  {
+    "word": "jam",
+    "context": "Spread jam on the toast.",
+    "sense": "a fruit preserve"
+  },
+  {
+    "word": "jam",
+    "context": "A traffic jam delayed the bus.",
+    "sense": "congestion that blocks movement"
+  },
+  {
+    "word": "jam",
+    "context": "The door will jam if you force it.",
+    "sense": "become stuck"
+  },
+  {
+    "word": "nail",
+    "context": "Hammer the nail into the board.",
+    "sense": "a metal spike used as a fastener"
+  },
+  {
+    "word": "nail",
+    "context": "She painted each nail red.",
+    "sense": "a fingernail"
+  },
+  {
+    "word": "pupil",
+    "context": "The pupil raised her hand in class.",
+    "sense": "a student"
+  },
+  {
+    "word": "pupil",
+    "context": "The pupil of the eye contracted in bright light.",
+    "sense": "the opening in the iris"
+  },
+  {
+    "word": "trunk",
+    "context": "The elephant lifted its trunk to spray water.",
+    "sense": "the long nose of an elephant"
+  },
+  {
+    "word": "trunk",
+    "context": "The tree trunk was covered in moss.",
+    "sense": "the main stem of a tree"
+  },
+  {
+    "word": "trunk",
+    "context": "He packed his clothes in a trunk for the voyage.",
+    "sense": "a large box for storage or travel"
+  },
+  {
+    "word": "bow",
+    "context": "Tie a bow in the ribbon.",
+    "sense": "a knot with loops"
+  },
+  {
+    "word": "bow",
+    "context": "The actors bow after the performance.",
+    "sense": "bend the body in greeting or respect"
+  },
+  {
+    "word": "bow",
+    "context": "The archer drew the bow and aimed.",
+    "sense": "a weapon for shooting arrows"
+  },
+  {
+    "word": "row",
+    "context": "Sit in the front row of seats.",
+    "sense": "a line of seats"
+  },
+  {
+    "word": "row",
+    "context": "Row the boat across the lake.",
+    "sense": "propel a boat with oars"
+  },
+  {
+    "word": "tear",
+    "context": "A tear rolled down her cheek.",
+    "sense": "a drop of liquid from the eye"
+  },
+  {
+    "word": "tear",
+    "context": "Tear the paper in half.",
+    "sense": "rip apart"
+  },
+  {
+    "word": "wind",
+    "context": "The wind blew the leaves across the yard.",
+    "sense": "moving air"
+  },
+  {
+    "word": "wind",
+    "context": "Wind the rope around the post.",
+    "sense": "wrap or twist around something"
+  },
+  {
+    "word": "lead",
+    "context": "The old pipe was made of lead.",
+    "sense": "a heavy toxic metal"
+  },
+  {
+    "word": "lead",
+    "context": "The guide will lead the group up the mountain.",
+    "sense": "guide or go ahead of"
+  },
+  {
+    "word": "close",
+    "context": "Close the door behind you.",
+    "sense": "shut"
+  },
+  {
+    "word": "close",
+    "context": "They live close to the school.",
+    "sense": "near"
+  },
+  {
+    "word": "minute",
+    "context": "Wait a minute before answering.",
+    "sense": "a period of sixty seconds"
+  },
+  {
+    "word": "minute",
+    "context": "She noticed minute details in the painting.",
+    "sense": "very small"
+  },
+  {
+    "word": "content",
+    "context": "The content of the box was packed in foam.",
+    "sense": "the things contained inside"
+  },
+  {
+    "word": "content",
+    "context": "She felt content at home with her family.",
+    "sense": "satisfied"
+  },
+  {
+    "word": "object",
+    "context": "A metal object lay on the table.",
+    "sense": "a physical thing"
+  },
+  {
+    "word": "object",
+    "context": "I object to the plan.",
+    "sense": "express opposition"
+  },
+  {
+    "word": "present",
+    "context": "He gave her a present for her birthday.",
+    "sense": "a gift"
+  },
+  {
+    "word": "warm",
+    "context": "The soup is warm enough to eat.",
+    "sense": "hot"
+  },
+  {
+    "word": "quickly",
+    "context": "She ran quickly to catch the bus.",
+    "sense": "instantly"
+  },
+  {
+    "word": "near",
+    "context": "Their house is near the school.",
+    "sense": "adjacent to the school"
+  },
+  {
+    "word": "large",
+    "context": "A large dog slept by the gate.",
+    "sense": "enormous"
+  },
+  {
+    "word": "bank",
+    "context": "We sat on the grassy bank beside the river.",
+    "sense": "a financial institution that holds money"
+  },
+  {
+    "word": "light",
+    "context": "The suitcase is light enough to carry upstairs.",
+    "sense": "a source of illumination"
+  },
+  {
+    "word": "bark",
+    "context": "The dog's bark woke the whole house.",
+    "sense": "the outer covering of a tree"
+  },
+  {
+    "word": "it",
+    "context": "It happened yesterday.",
+    "sense": "the meeting"
+  },
+  {
+    "word": "thing",
+    "context": "Bring the thing tomorrow.",
+    "sense": "the blue toolbox"
+  },
+  {
+    "word": "he",
+    "context": "He arrived late.",
+    "sense": "the school principal"
+  }
+]

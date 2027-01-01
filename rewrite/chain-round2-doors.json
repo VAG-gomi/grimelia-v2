@@ -1,0 +1,702 @@
+[
+  {
+    "word": "bank",
+    "context": "She deposited her paycheck at the bank before noon.",
+    "sense": "a financial institution that holds money",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "bank",
+    "context": "We sat on the grassy bank beside the river.",
+    "sense": "land alongside a river",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "bat",
+    "context": "The bat flew out of the cave at dusk.",
+    "sense": "a nocturnal flying mammal",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "bat",
+    "context": "He swung the bat and hit the ball.",
+    "sense": "a club used to hit a ball in baseball",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "crane",
+    "context": "The crane lifted the steel beams onto the building.",
+    "sense": "a machine for lifting heavy loads",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "crane",
+    "context": "A crane waded through the shallow marsh.",
+    "sense": "a tall long-legged bird",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "light",
+    "context": "Turn on the light so we can read.",
+    "sense": "a source of illumination",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "light",
+    "context": "The suitcase is light enough to carry upstairs.",
+    "sense": "low in weight",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "spring",
+    "context": "Flowers bloomed in spring after the snow melted.",
+    "sense": "the season after winter",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "spring",
+    "context": "The spring in the mattress squeaked when he sat down.",
+    "sense": "a coiled metal device that stretches and compresses",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "spring",
+    "context": "Water bubbled from a spring in the hillside.",
+    "sense": "a natural source of water emerging from the ground",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "match",
+    "context": "Strike a match to light the candle.",
+    "sense": "a small stick used to start a fire",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "match",
+    "context": "The tennis match lasted three hours.",
+    "sense": "a sporting contest",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "match",
+    "context": "Her scarf is a perfect match for her coat.",
+    "sense": "something that pairs well with another thing",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "watch",
+    "context": "She checked her watch and hurried to the station.",
+    "sense": "a timepiece worn on the wrist",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "watch",
+    "context": "Watch the road carefully while you drive.",
+    "sense": "observe attentively",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "bark",
+    "context": "The dog's bark woke the whole house.",
+    "sense": "the sound made by a dog",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "bark",
+    "context": "Rough bark covered the oak trunk.",
+    "sense": "the outer covering of a tree",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "wave",
+    "context": "A wave crashed onto the shore.",
+    "sense": "a moving ridge of water",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "wave",
+    "context": "She gave a wave from the train window.",
+    "sense": "a greeting gesture made by moving the hand",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "park",
+    "context": "Children played on the swings in the park.",
+    "sense": "a public recreational area",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "park",
+    "context": "Park the car near the entrance.",
+    "sense": "leave a vehicle in a place",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "book",
+    "context": "She read a book about oceans.",
+    "sense": "a written work with pages",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "book",
+    "context": "Book a table for two tonight.",
+    "sense": "reserve in advance",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "letter",
+    "context": "He mailed a letter to his sister.",
+    "sense": "a written message sent by mail",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "letter",
+    "context": "The letter B comes after A.",
+    "sense": "a symbol of the alphabet",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "bear",
+    "context": "The brown bear caught a fish in the stream.",
+    "sense": "a large heavy mammal",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "bear",
+    "context": "She cannot bear the loud noise.",
+    "sense": "tolerate or endure",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "fair",
+    "context": "The county fair had rides and food stalls.",
+    "sense": "an exhibition or carnival",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "fair",
+    "context": "The judge gave a fair decision to both sides.",
+    "sense": "just and impartial",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "kind",
+    "context": "He is kind to strangers.",
+    "sense": "generous and considerate",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "kind",
+    "context": "What kind of tea would you like?",
+    "sense": "a type or category",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "right",
+    "context": "Turn right at the corner.",
+    "sense": "the direction opposite left",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "right",
+    "context": "Your answer is right.",
+    "sense": "correct",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "right",
+    "context": "Citizens have the right to vote.",
+    "sense": "a legal entitlement",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "left",
+    "context": "She left the office early.",
+    "sense": "departed",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "left",
+    "context": "The book is on the left side of the desk.",
+    "sense": "the side opposite right",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "well",
+    "context": "Water was drawn from the well.",
+    "sense": "a hole dug to access groundwater",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "well",
+    "context": "She feels well today after resting.",
+    "sense": "healthy",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "point",
+    "context": "The pencil point broke on the paper.",
+    "sense": "a sharp tip",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "point",
+    "context": "The main point of the speech was honesty.",
+    "sense": "the central idea",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "point",
+    "context": "Point at the city on the map.",
+    "sense": "indicate with a finger",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "rock",
+    "context": "He threw a rock into the pond.",
+    "sense": "a stone",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "rock",
+    "context": "The band plays rock music.",
+    "sense": "a genre of popular music",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "rock",
+    "context": "The boat began to rock in the waves.",
+    "sense": "sway back and forth",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "seal",
+    "context": "The seal balanced a ball on its nose.",
+    "sense": "a marine mammal",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "seal",
+    "context": "Seal the envelope before mailing it.",
+    "sense": "close securely",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "seal",
+    "context": "The official seal was stamped on the document.",
+    "sense": "an emblem used to authenticate a document",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "ring",
+    "context": "She wore a gold ring on her finger.",
+    "sense": "a circular band worn on a finger",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "ring",
+    "context": "The phone began to ring during dinner.",
+    "sense": "make a ringing sound",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "ring",
+    "context": "The boxers entered the ring.",
+    "sense": "an enclosed area for boxing",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "ruler",
+    "context": "Use a ruler to draw a straight line.",
+    "sense": "an instrument for measuring length",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "ruler",
+    "context": "The queen was the ruler of the kingdom.",
+    "sense": "a person who governs",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "date",
+    "context": "The date of the meeting is May 3.",
+    "sense": "a specific day",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "date",
+    "context": "She ate a date with her tea.",
+    "sense": "the sweet fruit of the date palm",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "date",
+    "context": "They went on a date to the cinema.",
+    "sense": "a romantic outing",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "fan",
+    "context": "The electric fan cooled the room.",
+    "sense": "a device that moves air",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "fan",
+    "context": "He is a fan of the football team.",
+    "sense": "an enthusiast or supporter",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "glasses",
+    "context": "She wears glasses to read small print.",
+    "sense": "eyeglasses",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "glasses",
+    "context": "Fill the glasses with water.",
+    "sense": "drinking vessels",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "jam",
+    "context": "Spread jam on the toast.",
+    "sense": "a fruit preserve",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "jam",
+    "context": "A traffic jam delayed the bus.",
+    "sense": "congestion that blocks movement",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "jam",
+    "context": "The door will jam if you force it.",
+    "sense": "become stuck",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "nail",
+    "context": "Hammer the nail into the board.",
+    "sense": "a metal spike used as a fastener",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "nail",
+    "context": "She painted each nail red.",
+    "sense": "a fingernail",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "pupil",
+    "context": "The pupil raised her hand in class.",
+    "sense": "a student",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "pupil",
+    "context": "The pupil of the eye contracted in bright light.",
+    "sense": "the opening in the iris",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "trunk",
+    "context": "The elephant lifted its trunk to spray water.",
+    "sense": "the long nose of an elephant",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "trunk",
+    "context": "The tree trunk was covered in moss.",
+    "sense": "the main stem of a tree",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "trunk",
+    "context": "He packed his clothes in a trunk for the voyage.",
+    "sense": "a large box for storage or travel",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "bow",
+    "context": "Tie a bow in the ribbon.",
+    "sense": "a knot with loops",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "bow",
+    "context": "The actors bow after the performance.",
+    "sense": "bend the body in greeting or respect",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "bow",
+    "context": "The archer drew the bow and aimed.",
+    "sense": "a weapon for shooting arrows",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "row",
+    "context": "Sit in the front row of seats.",
+    "sense": "a line of seats",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "row",
+    "context": "Row the boat across the lake.",
+    "sense": "propel a boat with oars",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "tear",
+    "context": "A tear rolled down her cheek.",
+    "sense": "a drop of liquid from the eye",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "tear",
+    "context": "Tear the paper in half.",
+    "sense": "rip apart",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "wind",
+    "context": "The wind blew the leaves across the yard.",
+    "sense": "moving air",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "wind",
+    "context": "Wind the rope around the post.",
+    "sense": "wrap or twist around something",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "lead",
+    "context": "The old pipe was made of lead.",
+    "sense": "a heavy toxic metal",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "lead",
+    "context": "The guide will lead the group up the mountain.",
+    "sense": "guide or go ahead of",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "close",
+    "context": "Close the door behind you.",
+    "sense": "shut",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "close",
+    "context": "They live close to the school.",
+    "sense": "near",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "minute",
+    "context": "Wait a minute before answering.",
+    "sense": "a period of sixty seconds",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "minute",
+    "context": "She noticed minute details in the painting.",
+    "sense": "very small",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "content",
+    "context": "The content of the box was packed in foam.",
+    "sense": "the things contained inside",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "content",
+    "context": "She felt content at home with her family.",
+    "sense": "satisfied",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "object",
+    "context": "A metal object lay on the table.",
+    "sense": "a physical thing",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "object",
+    "context": "I object to the plan.",
+    "sense": "express opposition",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "present",
+    "context": "He gave her a present for her birthday.",
+    "sense": "a gift",
+    "gold": "support",
+    "decide": "exact"
+  },
+  {
+    "word": "warm",
+    "context": "The soup is warm enough to eat.",
+    "sense": "hot",
+    "gold": "hold",
+    "decide": "related"
+  },
+  {
+    "word": "quickly",
+    "context": "She ran quickly to catch the bus.",
+    "sense": "instantly",
+    "gold": "hold",
+    "decide": "related"
+  },
+  {
+    "word": "near",
+    "context": "Their house is near the school.",
+    "sense": "adjacent to the school",
+    "gold": "hold",
+    "decide": "related"
+  },
+  {
+    "word": "large",
+    "context": "A large dog slept by the gate.",
+    "sense": "enormous",
+    "gold": "hold",
+    "decide": "related"
+  },
+  {
+    "word": "bank",
+    "context": "We sat on the grassy bank beside the river.",
+    "sense": "a financial institution that holds money",
+    "gold": "hold",
+    "decide": "contradicts"
+  },
+  {
+    "word": "light",
+    "context": "The suitcase is light enough to carry upstairs.",
+    "sense": "a source of illumination",
+    "gold": "hold",
+    "decide": "contradicts"
+  },
+  {
+    "word": "bark",
+    "context": "The dog's bark woke the whole house.",
+    "sense": "the outer covering of a tree",
+    "gold": "hold",
+    "decide": "contradicts"
+  },
+  {
+    "word": "it",
+    "context": "It happened yesterday.",
+    "sense": "the meeting",
+    "gold": "hold",
+    "decide": "underspecifies"
+  },
+  {
+    "word": "thing",
+    "context": "Bring the thing tomorrow.",
+    "sense": "the blue toolbox",
+    "gold": "hold",
+    "decide": "underspecifies"
+  },
+  {
+    "word": "he",
+    "context": "He arrived late.",
+    "sense": "the school principal",
+    "gold": "hold",
+    "decide": "underspecifies"
+  }
+]

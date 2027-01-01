@@ -1,0 +1,702 @@
+[
+  {
+    "word": "bank",
+    "context": "We sat on the grassy bank watching the river flow past.",
+    "sense": "financial institution",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "bank",
+    "context": "She deposited her salary at the bank on Friday.",
+    "sense": "financial institution",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "bat",
+    "context": "A bat flew out of the cave at dusk.",
+    "sense": "flying mammal",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "bat",
+    "context": "He swung the bat and hit the ball over the fence.",
+    "sense": "flying mammal",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "crane",
+    "context": "The crane lifted the steel beam onto the roof.",
+    "sense": "lifting machine",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "crane",
+    "context": "A tall crane waded through the shallow marsh.",
+    "sense": "lifting machine",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "light",
+    "context": "This suitcase is light enough to carry upstairs.",
+    "sense": "not heavy",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "light",
+    "context": "Turn on the light so we can read.",
+    "sense": "source of illumination",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "bark",
+    "context": "The rough bark protected the oak trunk.",
+    "sense": "sharp sound made by a dog",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "bank",
+    "context": "He went to the bank yesterday afternoon.",
+    "sense": "edge of a river",
+    "relation": "underspecifies",
+    "gold": "hold"
+  },
+  {
+    "word": "bark",
+    "context": "The dog gave a loud bark at the visitor.",
+    "sense": "sharp sound made by a dog",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "match",
+    "context": "The tennis match lasted three hours.",
+    "sense": "sports contest",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "match",
+    "context": "Strike a match to light the candle.",
+    "sense": "sports contest",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "spring",
+    "context": "Flowers bloom in spring after the winter cold.",
+    "sense": "season between winter and summer",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "spring",
+    "context": "The mattress spring squeaked when he sat down.",
+    "sense": "coiled metal device",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "watch",
+    "context": "We watch the news every evening.",
+    "sense": "small clock worn on the wrist",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "watch",
+    "context": "Her wrist watch showed noon.",
+    "sense": "observe attentively",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "ring",
+    "context": "She wore a gold ring on her finger.",
+    "sense": "circular piece of jewellery",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "ring",
+    "context": "We heard the ring of the church bell.",
+    "sense": "resonant sound",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "bat",
+    "context": "She found a bat in the shed.",
+    "sense": "flying mammal",
+    "relation": "underspecifies",
+    "gold": "hold"
+  },
+  {
+    "word": "wave",
+    "context": "A huge wave crashed onto the beach.",
+    "sense": "hand gesture of greeting or farewell",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "wave",
+    "context": "Give me a wave when the train leaves.",
+    "sense": "hand gesture of greeting or farewell",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "park",
+    "context": "Children played in the park near the lake.",
+    "sense": "public green area",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "park",
+    "context": "Park the car beside the entrance.",
+    "sense": "leave a vehicle in a place",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "fair",
+    "context": "The judge gave a fair decision to both sides.",
+    "sense": "carnival or exhibition",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "fair",
+    "context": "We rode the Ferris wheel at the county fair.",
+    "sense": "carnival or exhibition",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "bow",
+    "context": "The actor took a bow after the performance.",
+    "sense": "bend of the body in acknowledgement",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "bow",
+    "context": "He drew the bow and released the arrow.",
+    "sense": "weapon for shooting arrows",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "lead",
+    "context": "The old pipes were made of lead.",
+    "sense": "guide or direct",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "crane",
+    "context": "The crane was near the water.",
+    "sense": "long-legged wading bird",
+    "relation": "underspecifies",
+    "gold": "hold"
+  },
+  {
+    "word": "lead",
+    "context": "She will lead the team through the forest.",
+    "sense": "guide or direct",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "tear",
+    "context": "Do not tear the photograph in half.",
+    "sense": "rip apart",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "tear",
+    "context": "A tear rolled down her cheek.",
+    "sense": "rip apart",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "wind",
+    "context": "The cold wind blew leaves across the road.",
+    "sense": "moving air",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "wind",
+    "context": "Wind the clock before going to bed.",
+    "sense": "turn or coil by twisting",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "close",
+    "context": "The shop is close to our house.",
+    "sense": "near in distance",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "close",
+    "context": "Close the door behind you.",
+    "sense": "near in distance",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "row",
+    "context": "They sat in the front row of the theatre.",
+    "sense": "line of seats",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "row",
+    "context": "We row the boat across the lake.",
+    "sense": "propel with oars",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "light",
+    "context": "It is light.",
+    "sense": "not heavy",
+    "relation": "underspecifies",
+    "gold": "hold"
+  },
+  {
+    "word": "minute",
+    "context": "Wait one minute for the kettle.",
+    "sense": "unit of sixty seconds",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "minute",
+    "context": "A minute crack appeared in the glass.",
+    "sense": "unit of sixty seconds",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "present",
+    "context": "He gave her a present for her birthday.",
+    "sense": "gift",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "present",
+    "context": "All students were present in class today.",
+    "sense": "in attendance",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "object",
+    "context": "A strange object lay on the table.",
+    "sense": "physical thing",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "object",
+    "context": "I object to the proposed change.",
+    "sense": "physical thing",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "subject",
+    "context": "History is her favourite subject at school.",
+    "sense": "area of study",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "record",
+    "context": "The office kept a record of every payment.",
+    "sense": "written account",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "record",
+    "context": "Record the interview on your phone.",
+    "sense": "capture sound or images",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "spring",
+    "context": "The spring was broken.",
+    "sense": "coiled metal device",
+    "relation": "underspecifies",
+    "gold": "hold"
+  },
+  {
+    "word": "permit",
+    "context": "The school will permit students to leave early.",
+    "sense": "official authorisation document",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "permit",
+    "context": "Show your parking permit at the gate.",
+    "sense": "official authorisation document",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "refuse",
+    "context": "They refuse to accept the offer.",
+    "sense": "decline",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "refuse",
+    "context": "Put the household refuse in the bin.",
+    "sense": "waste material",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "desert",
+    "context": "Camels crossed the hot desert.",
+    "sense": "abandon a duty",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "desert",
+    "context": "Soldiers must not desert their post.",
+    "sense": "abandon a duty",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "conduct",
+    "context": "His conduct during the meeting was polite.",
+    "sense": "behaviour",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "conduct",
+    "context": "She will conduct the orchestra tonight.",
+    "sense": "direct a musical performance",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "content",
+    "context": "The cat looked content after its meal.",
+    "sense": "material contained in something",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "match",
+    "context": "It was a good match.",
+    "sense": "sports contest",
+    "relation": "underspecifies",
+    "gold": "hold"
+  },
+  {
+    "word": "content",
+    "context": "Read the content of the letter carefully.",
+    "sense": "material contained in something",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "contract",
+    "context": "They signed a contract to rent the house.",
+    "sense": "formal agreement",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "contract",
+    "context": "Metal pipes contract in cold weather.",
+    "sense": "formal agreement",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "produce",
+    "context": "The market sells fresh farm produce.",
+    "sense": "agricultural goods",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "produce",
+    "context": "The factory will produce bicycles next year.",
+    "sense": "make or manufacture",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "project",
+    "context": "The building project will finish in June.",
+    "sense": "planned undertaking",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "address",
+    "context": "Write your home address on the form.",
+    "sense": "speak formally to",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "address",
+    "context": "The mayor will address the crowd at noon.",
+    "sense": "speak formally to",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "charge",
+    "context": "The hotel added a service charge to the bill.",
+    "sense": "fee",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "ring",
+    "context": "She looked at the ring.",
+    "sense": "circular piece of jewellery",
+    "relation": "underspecifies",
+    "gold": "hold"
+  },
+  {
+    "word": "charge",
+    "context": "Charge the phone before the trip.",
+    "sense": "supply with electrical energy",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "check",
+    "context": "Check the answers before submitting them.",
+    "sense": "bill presented for payment",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "point",
+    "context": "The pencil has a sharp point.",
+    "sense": "tapered end",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "point",
+    "context": "Point to the country on the map.",
+    "sense": "indicate with a finger",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "cell",
+    "context": "Under a microscope, each plant cell was visible.",
+    "sense": "smallest unit of a living organism",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "cell",
+    "context": "The prisoner returned to his cell at night.",
+    "sense": "smallest unit of a living organism",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "organ",
+    "context": "The heart is a vital organ.",
+    "sense": "body part with a specific function",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "organ",
+    "context": "She played the church organ on Sunday.",
+    "sense": "keyboard musical instrument with pipes",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "pupil",
+    "context": "Every pupil in the class raised a hand.",
+    "sense": "school student",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "fair",
+    "context": "It was fair.",
+    "sense": "just and impartial",
+    "relation": "underspecifies",
+    "gold": "hold"
+  },
+  {
+    "word": "pupil",
+    "context": "The pupil of her eye narrowed in bright light.",
+    "sense": "dark opening in the centre of the eye",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "trunk",
+    "context": "The elephant lifted water with its trunk.",
+    "sense": "long flexible nose",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "trunk",
+    "context": "Birds nested in the hollow tree trunk.",
+    "sense": "main stem of a tree",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "rock",
+    "context": "He threw a rock into the pond.",
+    "sense": "move back and forth",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "rock",
+    "context": "Rock the baby gently to sleep.",
+    "sense": "move back and forth",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "roll",
+    "context": "She ate a bread roll with soup.",
+    "sense": "small round loaf",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "roll",
+    "context": "The ball will roll down the hill.",
+    "sense": "move by turning over",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "seal",
+    "context": "A seal swam near the harbour rocks.",
+    "sense": "stamp used to authenticate a document",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "seal",
+    "context": "Seal the envelope before posting it.",
+    "sense": "close securely",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "bow",
+    "context": "The bow was red.",
+    "sense": "weapon for shooting arrows",
+    "relation": "underspecifies",
+    "gold": "hold"
+  },
+  {
+    "word": "jam",
+    "context": "Traffic jam delayed buses across the city.",
+    "sense": "blockage of vehicles",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "jam",
+    "context": "Spread strawberry jam on the toast.",
+    "sense": "blockage of vehicles",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "novel",
+    "context": "She finished reading the novel in two days.",
+    "sense": "long work of fiction",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "novel",
+    "context": "They proposed a novel solution to the problem.",
+    "sense": "new and original",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "right",
+    "context": "Turn right at the traffic lights.",
+    "sense": "direction opposite left",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "right",
+    "context": "Every citizen has the right to vote.",
+    "sense": "direction opposite left",
+    "relation": "contradicts",
+    "gold": "decide"
+  },
+  {
+    "word": "left",
+    "context": "He left the office at five o'clock.",
+    "sense": "departed",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "can",
+    "context": "Open a can of tomatoes for the sauce.",
+    "sense": "metal container",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "date",
+    "context": "What is today's date on the calendar?",
+    "sense": "day of the month or year",
+    "relation": "supports",
+    "gold": "decide"
+  },
+  {
+    "word": "lead",
+    "context": "The lead was on the table.",
+    "sense": "heavy soft metal",
+    "relation": "underspecifies",
+    "gold": "hold"
+  }
+]

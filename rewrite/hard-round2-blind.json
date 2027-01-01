@@ -1,0 +1,502 @@
+[
+  {
+    "word": "flood",
+    "context": "A flood of emails overwhelmed her inbox after the announcement.",
+    "sense": "an overflowing of water onto normally dry land"
+  },
+  {
+    "word": "court",
+    "context": "They reserved the tennis court for an hour on Saturday morning.",
+    "sense": "an area marked out for playing tennis"
+  },
+  {
+    "word": "screen",
+    "context": "A row of tall trees screens the house from the road.",
+    "sense": "show a film or television program"
+  },
+  {
+    "word": "oversight",
+    "context": "The committee provides oversight of the agency's spending.",
+    "sense": "supervision or management"
+  },
+  {
+    "word": "bark",
+    "context": "The oak's bark was rough, grey, and deeply furrowed.",
+    "sense": "the outer covering of a tree trunk"
+  },
+  {
+    "word": "child",
+    "context": "Their child, now forty and living abroad, still called every Sunday.",
+    "sense": "a person's son or daughter, regardless of age"
+  },
+  {
+    "word": "hospital",
+    "context": "Workers repaired the hospital's cracked brick facade after the storm.",
+    "sense": "the organization that provides medical care"
+  },
+  {
+    "word": "park",
+    "context": "Children played on the swings and slides in the park.",
+    "sense": "a public area with grass and trees for recreation"
+  },
+  {
+    "word": "seal",
+    "context": "At the aquarium, the seal balanced a ball on its nose.",
+    "sense": "a marine mammal with flippers"
+  },
+  {
+    "word": "singer",
+    "context": "Singing alone in the shower, Ana was the only singer in the house that morning.",
+    "sense": "a professional vocal performer"
+  },
+  {
+    "word": "fly",
+    "context": "The geese fly south in a V formation each winter.",
+    "sense": "move through the air using wings"
+  },
+  {
+    "word": "boil",
+    "context": "His anger began to boil as he read the insulting letter.",
+    "sense": "reach the temperature at which a liquid bubbles and vaporizes"
+  },
+  {
+    "word": "cleave",
+    "context": "The axe cleaved the log cleanly in two.",
+    "sense": "split apart"
+  },
+  {
+    "word": "swallow",
+    "context": "He swallowed her excuse without asking a single question.",
+    "sense": "cause food or drink to pass down the throat"
+  },
+  {
+    "word": "scan",
+    "context": "She scanned every line of the contract, hunting for hidden fees.",
+    "sense": "examine carefully and thoroughly"
+  },
+  {
+    "word": "burn",
+    "context": "The letter burned in the fireplace while she watched without regret.",
+    "sense": "be consumed by fire"
+  },
+  {
+    "word": "jam",
+    "context": "She complained about the jam over breakfast that morning.",
+    "sense": "a sweet preserve made from fruit and sugar"
+  },
+  {
+    "word": "moot",
+    "context": "Since the deadline had already passed, the whole debate was moot.",
+    "sense": "having no practical significance"
+  },
+  {
+    "word": "king",
+    "context": "Though drawn with a tiny crown in the book, the king could move only one square to escape check.",
+    "sense": "the chess piece that moves one square in any direction"
+  },
+  {
+    "word": "queen",
+    "context": "Attended by thousands of workers in the hive, the queen laid eggs all day.",
+    "sense": "a female monarch"
+  },
+  {
+    "word": "dig",
+    "context": "They used shovels to dig a deep hole for the fence post.",
+    "sense": "break up and move earth"
+  },
+  {
+    "word": "father",
+    "context": "Father Thomas, the parish priest, blessed the congregation after Mass.",
+    "sense": "a male parent"
+  },
+  {
+    "word": "bolt",
+    "context": "The horse bolted when the stable gate slammed shut.",
+    "sense": "run away suddenly"
+  },
+  {
+    "word": "date",
+    "context": "She wrote today's date, March 3, at the top of the form.",
+    "sense": "a particular day of the month"
+  },
+  {
+    "word": "garnish",
+    "context": "The court garnished part of his wages to repay the debt.",
+    "sense": "decorate food with a small adornment"
+  },
+  {
+    "word": "sail",
+    "context": "She sailed through the exam, finishing early with ease.",
+    "sense": "travel in a boat propelled by wind"
+  },
+  {
+    "word": "crane",
+    "context": "The crane rose slowly above the marsh at dawn.",
+    "sense": "a tall wading bird with long legs and a long neck"
+  },
+  {
+    "word": "cap",
+    "context": "The city imposed a cap of five hundred on new taxi licenses.",
+    "sense": "an upper limit on an amount"
+  },
+  {
+    "word": "melt",
+    "context": "The ice on the pond began to melt in the warm afternoon sun.",
+    "sense": "change from solid to liquid through heat"
+  },
+  {
+    "word": "flame",
+    "context": "Their old flame was rekindled when they met again years later.",
+    "sense": "the visible burning gas of a fire"
+  },
+  {
+    "word": "bow",
+    "context": "She admired the bow from across the room.",
+    "sense": "a decorative knot with two loops"
+  },
+  {
+    "word": "vehicle",
+    "context": "The delivery vehicle, a small electric van, parked outside the shop.",
+    "sense": "a motor vehicle used to transport goods"
+  },
+  {
+    "word": "spring",
+    "context": "After the long winter, they talked about the spring all morning.",
+    "sense": "a place where water flows naturally from the ground"
+  },
+  {
+    "word": "bank",
+    "context": "The bank reopened a week after the flood.",
+    "sense": "a financial institution that accepts deposits"
+  },
+  {
+    "word": "hunt",
+    "context": "Investors hunted for bargains during the market downturn.",
+    "sense": "pursue and kill wild animals for food or sport"
+  },
+  {
+    "word": "glass",
+    "context": "She filled the glass with water and drank it in one go.",
+    "sense": "a drinking vessel"
+  },
+  {
+    "word": "weather",
+    "context": "The old lighthouse weathered decades of storms without serious damage.",
+    "sense": "come through safely; withstand"
+  },
+  {
+    "word": "buckle",
+    "context": "The bridge's supports buckled under the weight of the overloaded truck.",
+    "sense": "fasten with a buckle"
+  },
+  {
+    "word": "explode",
+    "context": "She exploded at her brother the moment he admitted breaking her phone.",
+    "sense": "burst violently because of internal pressure"
+  },
+  {
+    "word": "handicap",
+    "context": "His poor eyesight was a handicap in the driving test.",
+    "sense": "a disadvantage that makes success harder"
+  },
+  {
+    "word": "branch",
+    "context": "The bank opened a new branch in the neighboring town.",
+    "sense": "a local division of a larger organization"
+  },
+  {
+    "word": "band",
+    "context": "The band played three songs before taking a short break.",
+    "sense": "a group of musicians who play together"
+  },
+  {
+    "word": "transparent",
+    "context": "His excuse was transparent, and everyone could see he was lying.",
+    "sense": "allowing light through so objects behind can be seen"
+  },
+  {
+    "word": "dust",
+    "context": "She dusted the cake with a layer of powdered sugar.",
+    "sense": "remove dust from a surface"
+  },
+  {
+    "word": "mother",
+    "context": "The mother who had just given birth to twins was resting in the ward.",
+    "sense": "a woman who has given birth to a child"
+  },
+  {
+    "word": "ring",
+    "context": "From the hall she heard the ring of the telephone.",
+    "sense": "a circular band worn on a finger"
+  },
+  {
+    "word": "ladder",
+    "context": "She climbed the corporate ladder until she became chief executive.",
+    "sense": "a structure with rungs used for climbing"
+  },
+  {
+    "word": "hit",
+    "context": "The news hit him like a truck, leaving him stunned and silent.",
+    "sense": "strike with physical force"
+  },
+  {
+    "word": "sink",
+    "context": "The damaged boat began to sink below the waves.",
+    "sense": "go down below the surface of water"
+  },
+  {
+    "word": "bass",
+    "context": "He admired the bass in the photograph for a long time.",
+    "sense": "a freshwater fish prized by anglers"
+  },
+  {
+    "word": "drown",
+    "context": "The lifeguard pulled out the swimmer who was beginning to drown in the deep end.",
+    "sense": "be unable to breathe because of submersion in water"
+  },
+  {
+    "word": "foot",
+    "context": "Pine forest covered the foot of the mountain.",
+    "sense": "the lower extremity of the leg, below the ankle"
+  },
+  {
+    "word": "watch",
+    "context": "The watch changed at midnight, as it always did.",
+    "sense": "a small timepiece worn on the wrist"
+  },
+  {
+    "word": "root",
+    "context": "The root of their dispute was a misunderstanding about money.",
+    "sense": "the underground part of a plant"
+  },
+  {
+    "word": "duck",
+    "context": "The duck paddled across the pond, quacking loudly.",
+    "sense": "a waterbird with a broad flat bill"
+  },
+  {
+    "word": "chicken",
+    "context": "We roasted the chicken with garlic and served it for dinner.",
+    "sense": "the meat of a chicken used as food"
+  },
+  {
+    "word": "freeze",
+    "context": "He froze when the interviewer asked about the missing money.",
+    "sense": "turn into ice because of cold"
+  },
+  {
+    "word": "sanction",
+    "context": "The council sanctioned the minister for breaking the rules, freezing his assets.",
+    "sense": "give official approval to"
+  },
+  {
+    "word": "wave",
+    "context": "A huge wave crashed onto the shore and soaked their feet.",
+    "sense": "a moving ridge of water on the surface of the sea"
+  },
+  {
+    "word": "cover",
+    "context": "Their policy provides cover for flood damage to the house.",
+    "sense": "a lid placed over a container"
+  },
+  {
+    "word": "left",
+    "context": "Only two tickets are left for tonight's performance.",
+    "sense": "departed; went away"
+  },
+  {
+    "word": "kind",
+    "context": "What kind of tree produces acorns in the autumn?",
+    "sense": "a type or category"
+  },
+  {
+    "word": "letter",
+    "context": "She mailed the letter to her sister in another city.",
+    "sense": "a written message sent by post"
+  },
+  {
+    "word": "climb",
+    "context": "The children climbed the old oak tree in the yard.",
+    "sense": "go up using the hands and feet"
+  },
+  {
+    "word": "row",
+    "context": "The row continued long after dinner had ended.",
+    "sense": "a noisy quarrel or argument"
+  },
+  {
+    "word": "ruler",
+    "context": "The ruler, marked in centimeters, lay beside the map of the kingdom.",
+    "sense": "a straight strip marked for measuring length"
+  },
+  {
+    "word": "match",
+    "context": "The two socks were a perfect match in color, size, and pattern.",
+    "sense": "a pair of things that correspond to each other"
+  },
+  {
+    "word": "well",
+    "context": "They lowered a bucket and drew water up from the well.",
+    "sense": "a deep hole dug to obtain water"
+  },
+  {
+    "word": "lead",
+    "context": "The lead was replaced shortly before the performance began.",
+    "sense": "a heavy, soft, toxic metal"
+  },
+  {
+    "word": "shadow",
+    "context": "The scandal cast a shadow over the rest of his career.",
+    "sense": "a dark area where light is blocked by an object"
+  },
+  {
+    "word": "school",
+    "context": "After a disciplinary hearing, the school expelled the student for repeated cheating.",
+    "sense": "an educational institution"
+  },
+  {
+    "word": "iron",
+    "context": "The iron heated quickly and smoothed the wrinkles from his shirt.",
+    "sense": "the metallic element Fe"
+  },
+  {
+    "word": "unqualified",
+    "context": "The trial was an unqualified success, exceeding every target set for it.",
+    "sense": "complete and absolute, without reservation"
+  },
+  {
+    "word": "temper",
+    "context": "He tempered his criticism with genuine praise for their effort.",
+    "sense": "moderate or soften"
+  },
+  {
+    "word": "rock",
+    "context": "The rock was examined carefully in the laboratory.",
+    "sense": "a hard solid mineral material forming part of the earth's crust"
+  },
+  {
+    "word": "bound",
+    "context": "The train is bound for Chicago and leaves at noon.",
+    "sense": "tied up or restrained"
+  },
+  {
+    "word": "table",
+    "context": "The committee tabled the proposal until its next meeting in June.",
+    "sense": "present formally for discussion"
+  },
+  {
+    "word": "fast",
+    "context": "He held the rope fast so the boat would not drift away.",
+    "sense": "firmly fixed in place"
+  },
+  {
+    "word": "wall",
+    "context": "Workers rebuilt the brick wall that enclosed the garden.",
+    "sense": "a vertical structure enclosing or dividing an area"
+  },
+  {
+    "word": "point",
+    "context": "She noticed the point immediately, before anyone else spoke.",
+    "sense": "a sharp or tapered end"
+  },
+  {
+    "word": "anchor",
+    "context": "The crew dropped the anchor to hold the ship in the harbor.",
+    "sense": "a heavy device lowered to moor a vessel"
+  },
+  {
+    "word": "doctor",
+    "context": "Dr. Lee, who earned her doctorate in history, addressed the graduating class.",
+    "sense": "a medical physician"
+  },
+  {
+    "word": "bat",
+    "context": "She photographed the bat hanging in the old barn.",
+    "sense": "a nocturnal flying mammal"
+  },
+  {
+    "word": "seed",
+    "context": "Farmers seed the fields with wheat in the autumn.",
+    "sense": "plant seeds in the ground"
+  },
+  {
+    "word": "palm",
+    "context": "The palm swayed above the beach, its long fronds rustling.",
+    "sense": "a tropical tree with large feather-like leaves"
+  },
+  {
+    "word": "lamb",
+    "context": "The lamb stayed close to its mother as they crossed the pasture.",
+    "sense": "meat from a young sheep"
+  },
+  {
+    "word": "bury",
+    "context": "She buried her grief and refused to speak about the loss.",
+    "sense": "place a dead body in the ground"
+  },
+  {
+    "word": "lease",
+    "context": "She leased the apartment from a landlord for one year.",
+    "sense": "grant use of property to a tenant in return for rent"
+  },
+  {
+    "word": "enjoin",
+    "context": "The court enjoined the company from selling the unsafe product.",
+    "sense": "prohibit by legal order"
+  },
+  {
+    "word": "light",
+    "context": "The light from the desk lamp fell across the open book.",
+    "sense": "illumination that makes things visible"
+  },
+  {
+    "word": "storm",
+    "context": "The storm battered the coast all night with violent wind and rain.",
+    "sense": "violent weather with strong wind and rain"
+  },
+  {
+    "word": "paper",
+    "context": "She printed the paper, stapled its pages, and handed a copy to each student.",
+    "sense": "a scholarly article"
+  },
+  {
+    "word": "cut",
+    "context": "Use the scissors to cut the paper along the dotted line.",
+    "sense": "divide something with a sharp instrument"
+  },
+  {
+    "word": "hand",
+    "context": "The minute hand pointed straight up at twelve.",
+    "sense": "a pointer on a clock indicating the minutes"
+  },
+  {
+    "word": "mirror",
+    "context": "She checked her reflection in the bathroom mirror before leaving.",
+    "sense": "a reflective surface that shows images"
+  },
+  {
+    "word": "bridge",
+    "context": "The mediator slowly built a bridge between the two feuding families.",
+    "sense": "a structure carrying a road over a river or valley"
+  },
+  {
+    "word": "clip",
+    "context": "Clip the visitor badge to your jacket before you go in.",
+    "sense": "fasten something with a clip"
+  },
+  {
+    "word": "tie",
+    "context": "The tie proved very difficult to break.",
+    "sense": "a draw in a contest in which scores are equal"
+  },
+  {
+    "word": "trim",
+    "context": "They trimmed the Christmas tree with lights, ribbons, and glass ornaments.",
+    "sense": "cut away excess material to make something neater"
+  },
+  {
+    "word": "overlook",
+    "context": "He overlooked a glaring typo in the final draft.",
+    "sense": "supervise or oversee"
+  }
+]

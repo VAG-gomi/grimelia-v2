@@ -1,0 +1,502 @@
+[
+  {
+    "word": "bank",
+    "context": "We sat on the grassy bank beside the river and watched the water flow past.",
+    "sense": "the sloping land beside a river"
+  },
+  {
+    "word": "bat",
+    "context": "A bat flew out of the cave at dusk, flapping its wings in search of insects.",
+    "sense": "a flying mammal active at night"
+  },
+  {
+    "word": "crane",
+    "context": "A tall crane waded through the shallow marsh on long legs, looking for fish.",
+    "sense": "a tall wading bird with long legs and neck"
+  },
+  {
+    "word": "light",
+    "context": "It was light.",
+    "sense": "not heavy"
+  },
+  {
+    "word": "match",
+    "context": "The tennis match lasted three hours before one player finally won the final set.",
+    "sense": "a sporting contest between players or teams"
+  },
+  {
+    "word": "bark",
+    "context": "The rough bark of the oak tree was cracked and covered with moss.",
+    "sense": "the outer covering of a tree trunk"
+  },
+  {
+    "word": "wave",
+    "context": "A huge wave crashed onto the beach and soaked the sand.",
+    "sense": "a moving ridge of water on the sea"
+  },
+  {
+    "word": "fair",
+    "context": "The judge gave a fair decision after hearing evidence from both sides equally.",
+    "sense": "just and reasonable"
+  },
+  {
+    "word": "park",
+    "context": "Please park the car in the garage and turn off the engine.",
+    "sense": "to leave a vehicle in a place for a time"
+  },
+  {
+    "word": "ring",
+    "context": "She wore a gold ring on her finger as a sign of her marriage.",
+    "sense": "a circular band worn on a finger"
+  },
+  {
+    "word": "seal",
+    "context": "A seal swam through the cold water and climbed onto the ice to rest.",
+    "sense": "a sea mammal with flippers"
+  },
+  {
+    "word": "date",
+    "context": "He ate a sweet date that had grown on a palm tree in the desert.",
+    "sense": "a sweet brown fruit from a palm tree"
+  },
+  {
+    "word": "current",
+    "context": "The river current carried the small boat quickly downstream.",
+    "sense": "the flow of water in a river or sea"
+  },
+  {
+    "word": "pitch",
+    "context": "The pitcher will pitch the ball toward the batter at the start of the game.",
+    "sense": "to throw a ball in a game"
+  },
+  {
+    "word": "bank",
+    "context": "He went to the bank.",
+    "sense": "a financial institution where money is kept"
+  },
+  {
+    "word": "tear",
+    "context": "Be careful not to tear the paper when you pull the pages apart.",
+    "sense": "to rip something apart"
+  },
+  {
+    "word": "bow",
+    "context": "The actors bow to the audience at the end of the play, bending forward.",
+    "sense": "to bend the head or body forward as a greeting or sign of respect"
+  },
+  {
+    "word": "close",
+    "context": "Her house is close to the school, only a two-minute walk away.",
+    "sense": "near in distance"
+  },
+  {
+    "word": "fine",
+    "context": "He paid a fine to the court for driving faster than the speed limit.",
+    "sense": "money paid as a punishment for breaking a rule"
+  },
+  {
+    "word": "grave",
+    "context": "Making that grave mistake caused serious harm to the whole project.",
+    "sense": "very serious or important"
+  },
+  {
+    "word": "jam",
+    "context": "A traffic jam blocked the highway, and cars moved only a few metres in an hour.",
+    "sense": "a situation where vehicles cannot move freely"
+  },
+  {
+    "word": "kind",
+    "context": "What kind of fruit is this, an apple or a pear?",
+    "sense": "a type or category"
+  },
+  {
+    "word": "left",
+    "context": "She left the office at noon and went home for lunch.",
+    "sense": "departed from a place"
+  },
+  {
+    "word": "mean",
+    "context": "The mean of 2, 4, and 6 is 4, their average value.",
+    "sense": "the average of a set of numbers"
+  },
+  {
+    "word": "novel",
+    "context": "They tried a novel approach that no one had ever used before.",
+    "sense": "new and original"
+  },
+  {
+    "word": "organ",
+    "context": "The organist played the organ in church, filling the hall with sound from its pipes.",
+    "sense": "a large musical instrument with pipes and keys"
+  },
+  {
+    "word": "palm",
+    "context": "A tall palm tree grew beside the beach, its long leaves swaying in the wind.",
+    "sense": "a tropical tree with long leaves at the top"
+  },
+  {
+    "word": "bat",
+    "context": "He picked up the bat.",
+    "sense": "a flying mammal active at night"
+  },
+  {
+    "word": "point",
+    "context": "The sharp point of the needle pricked her finger.",
+    "sense": "the sharp tip of something"
+  },
+  {
+    "word": "pupil",
+    "context": "The pupil raised her hand in class to ask the teacher a question.",
+    "sense": "a student in a school"
+  },
+  {
+    "word": "right",
+    "context": "Your answer is right; it is exactly correct.",
+    "sense": "correct"
+  },
+  {
+    "word": "ring",
+    "context": "The phone will ring loudly when someone calls you.",
+    "sense": "to make a bell-like sound"
+  },
+  {
+    "word": "rock",
+    "context": "A large rock blocked the path, and we had to climb over the heavy stone.",
+    "sense": "a large piece of stone"
+  },
+  {
+    "word": "row",
+    "context": "A row of chairs stood in a straight line facing the stage.",
+    "sense": "a line of things arranged side by side"
+  },
+  {
+    "word": "ruler",
+    "context": "Use a ruler to measure the length of the line in centimetres.",
+    "sense": "a straight strip used for measuring length"
+  },
+  {
+    "word": "spring",
+    "context": "The metal spring inside the mattress compressed when she sat down and bounced back up.",
+    "sense": "a coiled piece of metal that returns to shape after pressure"
+  },
+  {
+    "word": "match",
+    "context": "It was a match.",
+    "sense": "a sporting contest between players or teams"
+  },
+  {
+    "word": "seal",
+    "context": "Please seal the envelope with glue so it stays firmly shut.",
+    "sense": "to close something tightly"
+  },
+  {
+    "word": "second",
+    "context": "Wait one second; sixty of them make a minute.",
+    "sense": "a unit of time equal to one sixtieth of a minute"
+  },
+  {
+    "word": "sink",
+    "context": "Wash the dirty dishes in the kitchen sink under the tap.",
+    "sense": "a basin for washing dishes or hands"
+  },
+  {
+    "word": "sole",
+    "context": "He was the sole survivor, the only person who lived through the accident.",
+    "sense": "only one"
+  },
+  {
+    "word": "stable",
+    "context": "The horses slept in the stable, sheltered from the rain in their stalls.",
+    "sense": "a building where horses are kept"
+  },
+  {
+    "word": "stamp",
+    "context": "Put a stamp on the envelope before you mail the letter at the post office.",
+    "sense": "a small piece of paper stuck to mail to pay for postage"
+  },
+  {
+    "word": "star",
+    "context": "The film star, a famous actor, signed autographs for her fans.",
+    "sense": "a famous performer"
+  },
+  {
+    "word": "state",
+    "context": "Please state your name clearly aloud so everyone can hear it.",
+    "sense": "to say something formally"
+  },
+  {
+    "word": "stick",
+    "context": "This glue will stick the paper firmly to the wall.",
+    "sense": "to attach or adhere to a surface"
+  },
+  {
+    "word": "suit",
+    "context": "He wore a dark suit with a jacket and matching trousers to the office.",
+    "sense": "a set of matching jacket and trousers worn together"
+  },
+  {
+    "word": "table",
+    "context": "Put the plates on the dining table before dinner.",
+    "sense": "a piece of furniture with a flat top and legs"
+  },
+  {
+    "word": "tie",
+    "context": "Tie your shoelaces in a tight knot so they do not come undone.",
+    "sense": "to fasten with a knot"
+  },
+  {
+    "word": "tire",
+    "context": "The long climb up the mountain will tire you and leave you exhausted.",
+    "sense": "to make someone feel exhausted"
+  },
+  {
+    "word": "train",
+    "context": "The train arrived at the station and passengers stepped onto the platform.",
+    "sense": "a locomotive with carriages travelling on rails"
+  },
+  {
+    "word": "current",
+    "context": "The current was strong.",
+    "sense": "electricity flowing through a wire"
+  },
+  {
+    "word": "trunk",
+    "context": "The trunk of the oak was thick, with branches spreading from its top.",
+    "sense": "the main stem of a tree"
+  },
+  {
+    "word": "volume",
+    "context": "The second volume of the encyclopedia stood on the shelf beside the first book.",
+    "sense": "a book that is part of a set"
+  },
+  {
+    "word": "wave",
+    "context": "Wave your hand to greet your friend across the street.",
+    "sense": "to move the hand as a greeting"
+  },
+  {
+    "word": "well",
+    "context": "After her illness, she finally feels well and healthy again.",
+    "sense": "in good health"
+  },
+  {
+    "word": "yard",
+    "context": "The children played in the yard behind the house, on the grass near the garden fence.",
+    "sense": "an outdoor area beside a house"
+  },
+  {
+    "word": "bear",
+    "context": "I cannot bear that loud noise any longer; it is too much to endure.",
+    "sense": "to endure something unpleasant"
+  },
+  {
+    "word": "book",
+    "context": "Please book a table at the restaurant for dinner tomorrow evening.",
+    "sense": "to reserve something in advance"
+  },
+  {
+    "word": "box",
+    "context": "Put the toys into the cardboard box and close its flaps.",
+    "sense": "a container with flat sides"
+  },
+  {
+    "word": "bridge",
+    "context": "Cars crossed the bridge over the river to reach the other bank.",
+    "sense": "a structure built over a river or road for crossing"
+  },
+  {
+    "word": "bright",
+    "context": "The bright student solved the difficult maths problems quickly and easily.",
+    "sense": "intelligent and quick to learn"
+  },
+  {
+    "word": "can",
+    "context": "Open the can of beans with a tin opener and pour them into a pan.",
+    "sense": "a metal container for food or drink"
+  },
+  {
+    "word": "capital",
+    "context": "Paris is the capital city of France, where its government is based.",
+    "sense": "the main city of a country where the government sits"
+  },
+  {
+    "word": "change",
+    "context": "The cashier gave me change in coins after I paid with a large note.",
+    "sense": "coins or money returned after paying too much"
+  },
+  {
+    "word": "fair",
+    "context": "It was fair.",
+    "sense": "just and reasonable"
+  },
+  {
+    "word": "charge",
+    "context": "The police will charge the man with theft and accuse him in court.",
+    "sense": "to formally accuse someone of a crime"
+  },
+  {
+    "word": "check",
+    "context": "Check your answers carefully to verify that each one is correct.",
+    "sense": "to examine something to verify it"
+  },
+  {
+    "word": "chest",
+    "context": "He felt a pain in his chest, between his ribs above his lungs.",
+    "sense": "the front part of the body between the neck and stomach"
+  },
+  {
+    "word": "chip",
+    "context": "A small chip of wood fell from the table where the corner had broken.",
+    "sense": "a small fragment broken off something"
+  },
+  {
+    "word": "club",
+    "context": "She joined the chess club, a group that meets every week to play together.",
+    "sense": "an organised group of people with a shared interest"
+  },
+  {
+    "word": "court",
+    "context": "The judge in court listened to the trial and decided the case.",
+    "sense": "a place where legal cases are heard"
+  },
+  {
+    "word": "cover",
+    "context": "Put the cover on the pot to keep the soup hot, fitting it like a lid.",
+    "sense": "a lid or thing placed over something"
+  },
+  {
+    "word": "date",
+    "context": "She mentioned the date.",
+    "sense": "a sweet brown fruit from a palm tree"
+  },
+  {
+    "word": "cross",
+    "context": "Cross the road at the pedestrian crossing to reach the other side safely.",
+    "sense": "to go from one side to the other"
+  },
+  {
+    "word": "deck",
+    "context": "Passengers stood on the deck of the ship, above the cabins, looking at the sea.",
+    "sense": "the floor-like surface of a ship"
+  },
+  {
+    "word": "draft",
+    "context": "This is only the first draft of my essay; I will revise it before the final version.",
+    "sense": "a preliminary version of a piece of writing"
+  },
+  {
+    "word": "draw",
+    "context": "Draw a picture of a house with a pencil, sketching its roof and windows.",
+    "sense": "to make a picture with a pencil or pen"
+  },
+  {
+    "word": "drill",
+    "context": "During the fire drill, everyone practised leaving the building quickly and safely.",
+    "sense": "a practice exercise for an emergency"
+  },
+  {
+    "word": "drop",
+    "context": "Let the ball drop to the ground from your hand.",
+    "sense": "to fall downward"
+  },
+  {
+    "word": "duck",
+    "context": "A duck swam across the pond, quacking and dipping its bill in the water.",
+    "sense": "a water bird with a flat bill"
+  },
+  {
+    "word": "fan",
+    "context": "The football fan cheered loudly for his favourite team throughout the game.",
+    "sense": "a supporter or admirer of a team or person"
+  },
+  {
+    "word": "file",
+    "context": "Put these documents in the file in the cabinet so we can find them later.",
+    "sense": "a folder or collection of documents"
+  },
+  {
+    "word": "fire",
+    "context": "The manager will fire the worker and dismiss him from his job for repeated lateness.",
+    "sense": "to dismiss someone from a job"
+  },
+  {
+    "word": "pitch",
+    "context": "The pitch was high.",
+    "sense": "a black sticky substance made from tar"
+  },
+  {
+    "word": "firm",
+    "context": "The law firm employs twenty lawyers who advise clients on legal matters.",
+    "sense": "a business or company"
+  },
+  {
+    "word": "fit",
+    "context": "These shoes fit my feet perfectly; they are exactly the right size.",
+    "sense": "to be the right size or shape"
+  },
+  {
+    "word": "flat",
+    "context": "She rented a small flat in a city building, with one bedroom and a kitchen.",
+    "sense": "an apartment on one floor of a building"
+  },
+  {
+    "word": "fly",
+    "context": "A fly buzzed around the fruit, landing on it with its six legs and wings.",
+    "sense": "a small flying insect with two wings"
+  },
+  {
+    "word": "organ",
+    "context": "He mentioned the organ.",
+    "sense": "an internal part of the body with a specific function"
+  },
+  {
+    "word": "foot",
+    "context": "We camped at the foot of the mountain, at its base before the slope rose.",
+    "sense": "the base of a mountain or hill"
+  },
+  {
+    "word": "hand",
+    "context": "The minute hand of the clock pointed to twelve, showing the hour exactly.",
+    "sense": "a pointer on a clock indicating time"
+  },
+  {
+    "word": "head",
+    "context": "The head of the department leads the team and manages its work.",
+    "sense": "the leader or person in charge"
+  },
+  {
+    "word": "interest",
+    "context": "The bank charges interest on the loan, extra money paid for borrowing.",
+    "sense": "money paid for borrowing money"
+  },
+  {
+    "word": "letter",
+    "context": "She sent a letter through the post in a sealed envelope to her friend.",
+    "sense": "a written message sent by mail"
+  },
+  {
+    "word": "rock",
+    "context": "It was rock.",
+    "sense": "stone material"
+  },
+  {
+    "word": "line",
+    "context": "Stand in line with the other people in the queue while you wait your turn.",
+    "sense": "a queue of people waiting"
+  },
+  {
+    "word": "mine",
+    "context": "Workers dig coal deep underground in the mine.",
+    "sense": "a place where minerals are dug from the ground"
+  },
+  {
+    "word": "note",
+    "context": "She played a single note on the piano and listened to its tone fade.",
+    "sense": "a musical sound of a particular pitch"
+  },
+  {
+    "word": "plant",
+    "context": "The car plant manufactures thousands of vehicles every year in its factory.",
+    "sense": "a factory where products are made"
+  }
+]

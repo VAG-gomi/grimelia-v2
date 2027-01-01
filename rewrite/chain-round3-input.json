@@ -1,0 +1,502 @@
+[
+  {
+    "word": "bank",
+    "context": "We sat on the grassy bank beside the river.",
+    "sense": "river edge"
+  },
+  {
+    "word": "bat",
+    "context": "A bat flew out of the cave at dusk.",
+    "sense": "flying mammal"
+  },
+  {
+    "word": "crane",
+    "context": "The crane waded through the marsh on long legs.",
+    "sense": "wading bird"
+  },
+  {
+    "word": "seal",
+    "context": "The seal pup rested beside its mother on the ice.",
+    "sense": "marine mammal"
+  },
+  {
+    "word": "spring",
+    "context": "A broken spring poked through the mattress.",
+    "sense": "metal coil"
+  },
+  {
+    "word": "match",
+    "context": "Our team won the football match in the final minute.",
+    "sense": "sporting contest"
+  },
+  {
+    "word": "rock",
+    "context": "A huge rock blocked the narrow cliff path.",
+    "sense": "stone"
+  },
+  {
+    "word": "wave",
+    "context": "A wave crashed over the surfer and knocked her down.",
+    "sense": "ocean swell"
+  },
+  {
+    "word": "ring",
+    "context": "She wore a gold ring on her finger.",
+    "sense": "jewellery band"
+  },
+  {
+    "word": "bark",
+    "context": "The rough bark peeled from the tree trunk.",
+    "sense": "tree covering"
+  },
+  {
+    "word": "light",
+    "context": "Turn on the light so we can see the page.",
+    "sense": "lamp illumination"
+  },
+  {
+    "word": "watch",
+    "context": "His watch showed ten minutes past nine.",
+    "sense": "wrist timepiece"
+  },
+  {
+    "word": "park",
+    "context": "Please park the car beside the gate.",
+    "sense": "leave a vehicle"
+  },
+  {
+    "word": "fly",
+    "context": "A fly landed on the ripe banana.",
+    "sense": "insect"
+  },
+  {
+    "word": "tear",
+    "context": "A tear rolled down her cheek.",
+    "sense": "drop from the eye"
+  },
+  {
+    "word": "bow",
+    "context": "She tied a red bow in her hair.",
+    "sense": "ribbon knot"
+  },
+  {
+    "word": "lead",
+    "context": "The old pipes were made of lead.",
+    "sense": "heavy metal"
+  },
+  {
+    "word": "wind",
+    "context": "The wind rattled the windows all night.",
+    "sense": "moving air"
+  },
+  {
+    "word": "row",
+    "context": "They sat in the front row of seats.",
+    "sense": "line of seats"
+  },
+  {
+    "word": "sow",
+    "context": "Farmers sow seeds in the spring fields.",
+    "sense": "plant seeds"
+  },
+  {
+    "word": "bass",
+    "context": "He caught a bass in the lake at dawn.",
+    "sense": "fish"
+  },
+  {
+    "word": "dove",
+    "context": "A white dove cooed on the rooftop.",
+    "sense": "bird"
+  },
+  {
+    "word": "minute",
+    "context": "Wait one minute while I fetch my coat.",
+    "sense": "sixty seconds"
+  },
+  {
+    "word": "object",
+    "context": "Residents object to the new motorway plan.",
+    "sense": "protest against"
+  },
+  {
+    "word": "present",
+    "context": "She gave him a present for his birthday.",
+    "sense": "gift"
+  },
+  {
+    "word": "refuse",
+    "context": "Put the household refuse in the outside bin.",
+    "sense": "rubbish"
+  },
+  {
+    "word": "produce",
+    "context": "The market sells fresh produce from local farms.",
+    "sense": "fruit and vegetables"
+  },
+  {
+    "word": "record",
+    "context": "She played an old vinyl record on the turntable.",
+    "sense": "music disc"
+  },
+  {
+    "word": "content",
+    "context": "After dinner, he felt warm and content.",
+    "sense": "satisfied"
+  },
+  {
+    "word": "desert",
+    "context": "Do not desert your friends when they need help.",
+    "sense": "abandon"
+  },
+  {
+    "word": "wound",
+    "context": "The nurse cleaned the wound on his arm.",
+    "sense": "injury"
+  },
+  {
+    "word": "close",
+    "context": "Please close the door behind you.",
+    "sense": "shut"
+  },
+  {
+    "word": "live",
+    "context": "The concert was broadcast live on television.",
+    "sense": "in real time"
+  },
+  {
+    "word": "read",
+    "context": "Yesterday she read the whole novel.",
+    "sense": "past tense of read"
+  },
+  {
+    "word": "polish",
+    "context": "Polish your shoes before the interview.",
+    "sense": "make shine"
+  },
+  {
+    "word": "invalid",
+    "context": "The ticket was invalid because it had expired.",
+    "sense": "not valid"
+  },
+  {
+    "word": "entrance",
+    "context": "Visitors waited at the entrance to the hall.",
+    "sense": "doorway"
+  },
+  {
+    "word": "moderate",
+    "context": "She will moderate the panel discussion.",
+    "sense": "chair a discussion"
+  },
+  {
+    "word": "alternate",
+    "context": "We meet on alternate Fridays, not every week.",
+    "sense": "every other"
+  },
+  {
+    "word": "arm",
+    "context": "He broke his arm falling from the ladder.",
+    "sense": "upper limb"
+  },
+  {
+    "word": "back",
+    "context": "She carried the bag on her back.",
+    "sense": "rear of the torso"
+  },
+  {
+    "word": "ball",
+    "context": "The child kicked the ball across the field.",
+    "sense": "sphere for games"
+  },
+  {
+    "word": "band",
+    "context": "The band played guitars and drums on stage.",
+    "sense": "music group"
+  },
+  {
+    "word": "bar",
+    "context": "An iron bar blocked the doorway.",
+    "sense": "metal rod"
+  },
+  {
+    "word": "bear",
+    "context": "A bear searched for berries in the forest.",
+    "sense": "large mammal"
+  },
+  {
+    "word": "bill",
+    "context": "The electricity bill arrived in the post.",
+    "sense": "invoice"
+  },
+  {
+    "word": "bit",
+    "context": "Would you like a bit of cake?",
+    "sense": "small piece"
+  },
+  {
+    "word": "block",
+    "context": "The shop is on the next block of the street.",
+    "sense": "street section"
+  },
+  {
+    "word": "blow",
+    "context": "The boxer landed a heavy blow.",
+    "sense": "strike"
+  },
+  {
+    "word": "board",
+    "context": "He nailed a wooden board across the hole.",
+    "sense": "plank"
+  },
+  {
+    "word": "book",
+    "context": "Please book a table for two tonight.",
+    "sense": "reserve"
+  },
+  {
+    "word": "boot",
+    "context": "Snow filled her left boot.",
+    "sense": "footwear"
+  },
+  {
+    "word": "box",
+    "context": "Put the books in a cardboard box.",
+    "sense": "container"
+  },
+  {
+    "word": "break",
+    "context": "Be careful not to break the glass.",
+    "sense": "fracture or shatter"
+  },
+  {
+    "word": "bridge",
+    "context": "The bridge crosses the river into the town.",
+    "sense": "crossing structure"
+  },
+  {
+    "word": "bright",
+    "context": "She is a bright student who learns quickly.",
+    "sense": "intelligent"
+  },
+  {
+    "word": "brush",
+    "context": "Use a brush to paint the fence.",
+    "sense": "painting tool"
+  },
+  {
+    "word": "bug",
+    "context": "A small bug crawled across the leaf.",
+    "sense": "insect"
+  },
+  {
+    "word": "burn",
+    "context": "Dry logs burn quickly in the fire.",
+    "sense": "be consumed by fire"
+  },
+  {
+    "word": "can",
+    "context": "Open a can of soup for lunch.",
+    "sense": "metal food container"
+  },
+  {
+    "word": "cap",
+    "context": "He wore a baseball cap in the sun.",
+    "sense": "hat with a peak"
+  },
+  {
+    "word": "capital",
+    "context": "Paris is the capital of France.",
+    "sense": "chief city"
+  },
+  {
+    "word": "card",
+    "context": "She drew the ace card from the deck.",
+    "sense": "playing card"
+  },
+  {
+    "word": "case",
+    "context": "The court heard the case for three days.",
+    "sense": "legal trial"
+  },
+  {
+    "word": "cast",
+    "context": "The film cast included three famous actors.",
+    "sense": "performers"
+  },
+  {
+    "word": "cell",
+    "context": "The prisoner slept in a narrow cell.",
+    "sense": "prison room"
+  },
+  {
+    "word": "change",
+    "context": "He kept loose change in his pocket.",
+    "sense": "coins"
+  },
+  {
+    "word": "charge",
+    "context": "The hotel adds a charge for parking.",
+    "sense": "fee"
+  },
+  {
+    "word": "check",
+    "context": "Check the brakes before driving downhill.",
+    "sense": "inspect"
+  },
+  {
+    "word": "chest",
+    "context": "He felt a pain in his chest and ribs.",
+    "sense": "upper torso"
+  },
+  {
+    "word": "chip",
+    "context": "She ate a hot chip with salt and vinegar.",
+    "sense": "fried potato piece"
+  },
+  {
+    "word": "class",
+    "context": "The maths class begins at nine.",
+    "sense": "lesson"
+  },
+  {
+    "word": "club",
+    "context": "She joined the school chess club.",
+    "sense": "association"
+  },
+  {
+    "word": "coat",
+    "context": "Wear a warm coat in the snow.",
+    "sense": "outer garment"
+  },
+  {
+    "word": "cold",
+    "context": "He caught a cold and kept sneezing.",
+    "sense": "minor illness"
+  },
+  {
+    "word": "cook",
+    "context": "The cook tasted the sauce in the restaurant kitchen.",
+    "sense": "person who cooks"
+  },
+  {
+    "word": "cool",
+    "context": "The evening air felt cool after sunset.",
+    "sense": "chilly"
+  },
+  {
+    "word": "count",
+    "context": "Count the votes carefully before announcing the result.",
+    "sense": "tally"
+  },
+  {
+    "word": "court",
+    "context": "They played tennis on an outdoor court.",
+    "sense": "sports surface"
+  },
+  {
+    "word": "cover",
+    "context": "Put the cover back on the pot.",
+    "sense": "lid"
+  },
+  {
+    "word": "crack",
+    "context": "A crack spread across the glass.",
+    "sense": "split line"
+  },
+  {
+    "word": "crash",
+    "context": "Two cars were damaged in the crash.",
+    "sense": "collision"
+  },
+  {
+    "word": "cross",
+    "context": "Mum was cross because we were late.",
+    "sense": "angry"
+  },
+  {
+    "word": "crown",
+    "context": "The king wore a golden crown.",
+    "sense": "royal headpiece"
+  },
+  {
+    "word": "current",
+    "context": "The river current carried the boat downstream.",
+    "sense": "flow of water"
+  },
+  {
+    "word": "cut",
+    "context": "She put a plaster on the cut on her finger.",
+    "sense": "wound from slicing"
+  },
+  {
+    "word": "date",
+    "context": "Write today's date at the top of the form.",
+    "sense": "calendar day"
+  },
+  {
+    "word": "deal",
+    "context": "The companies signed a business deal.",
+    "sense": "agreement"
+  },
+  {
+    "word": "deck",
+    "context": "Passengers stood on the deck of the ship.",
+    "sense": "ship floor"
+  },
+  {
+    "word": "degree",
+    "context": "The temperature rose by one degree.",
+    "sense": "unit of temperature"
+  },
+  {
+    "word": "bank",
+    "context": "He mentioned the bank during lunch.",
+    "sense": "financial institution"
+  },
+  {
+    "word": "crane",
+    "context": "She pointed at the crane and smiled.",
+    "sense": "lifting machine"
+  },
+  {
+    "word": "seal",
+    "context": "They discussed the seal yesterday.",
+    "sense": "official stamp"
+  },
+  {
+    "word": "spring",
+    "context": "It happened near the spring.",
+    "sense": "season after winter"
+  },
+  {
+    "word": "match",
+    "context": "He asked about the match.",
+    "sense": "fire-lighting stick"
+  },
+  {
+    "word": "bat",
+    "context": "The bat was mentioned in the story.",
+    "sense": "sports equipment"
+  },
+  {
+    "word": "ring",
+    "context": "She thought about the ring.",
+    "sense": "telephone call"
+  },
+  {
+    "word": "wave",
+    "context": "He noticed the wave.",
+    "sense": "hand gesture"
+  },
+  {
+    "word": "bark",
+    "context": "The bark came up in conversation.",
+    "sense": "dog sound"
+  },
+  {
+    "word": "rock",
+    "context": "They talked about the rock.",
+    "sense": "music genre"
+  }
+]

@@ -1,0 +1,502 @@
+[
+  {
+    "word": "bank",
+    "context": "She deposited her paycheck at the bank downtown.",
+    "sense": "financial institution"
+  },
+  {
+    "word": "bear",
+    "context": "The grizzly bear caught a salmon in the river.",
+    "sense": "large wild mammal"
+  },
+  {
+    "word": "bill",
+    "context": "The electricity bill arrived with the amount due printed at the top.",
+    "sense": "statement of money owed"
+  },
+  {
+    "word": "bow",
+    "context": "She tied a red bow in her hair before the party.",
+    "sense": "decorative knot with loops"
+  },
+  {
+    "word": "branch",
+    "context": "A thick branch of the oak tree shaded the bench.",
+    "sense": "limb of a tree"
+  },
+  {
+    "word": "bridge",
+    "context": "Cars crossed the bridge over the wide river.",
+    "sense": "structure spanning water or a gap"
+  },
+  {
+    "word": "bright",
+    "context": "The bright lamp lit up the whole room.",
+    "sense": "giving out much light"
+  },
+  {
+    "word": "bat",
+    "context": "A bat flew out of the cave at dusk.",
+    "sense": "club used to hit a ball"
+  },
+  {
+    "word": "cap",
+    "context": "He wore a baseball cap to shade his eyes from the sun.",
+    "sense": "hat with a brim"
+  },
+  {
+    "word": "charge",
+    "context": "The hotel added a charge for parking to the final invoice.",
+    "sense": "fee demanded for a service"
+  },
+  {
+    "word": "check",
+    "context": "Please check the spelling before you submit the form.",
+    "sense": "examine for accuracy"
+  },
+  {
+    "word": "chip",
+    "context": "The computer chip processed the data in milliseconds.",
+    "sense": "integrated circuit"
+  },
+  {
+    "word": "club",
+    "context": "She joined the chess club that meets every Friday.",
+    "sense": "organized group with shared interests"
+  },
+  {
+    "word": "cold",
+    "context": "The soup had gone cold after sitting on the table for an hour.",
+    "sense": "low in temperature"
+  },
+  {
+    "word": "crane",
+    "context": "The crane lifted steel beams onto the top of the building.",
+    "sense": "machine for lifting heavy loads"
+  },
+  {
+    "word": "date",
+    "context": "Write today's date, including the month and year, at the top of the page.",
+    "sense": "specific day on a calendar"
+  },
+  {
+    "word": "deck",
+    "context": "Passengers stood on the deck of the ship watching the harbor.",
+    "sense": "floor of a ship"
+  },
+  {
+    "word": "draft",
+    "context": "She revised the first draft of her essay before handing it in.",
+    "sense": "preliminary version of a text"
+  },
+  {
+    "word": "spring",
+    "context": "The spring was stronger than anyone had expected.",
+    "sense": "coiled metal device"
+  },
+  {
+    "word": "drill",
+    "context": "He used an electric drill to make holes in the wooden board.",
+    "sense": "tool for boring holes"
+  },
+  {
+    "word": "drive",
+    "context": "She learned to drive a car on quiet country roads.",
+    "sense": "operate a vehicle"
+  },
+  {
+    "word": "drop",
+    "context": "A single drop of rain landed on the windowpane.",
+    "sense": "small amount of liquid"
+  },
+  {
+    "word": "duck",
+    "context": "The duck swam across the pond with its ducklings behind it.",
+    "sense": "water bird with a flat bill"
+  },
+  {
+    "word": "fair",
+    "context": "The judge made a fair decision that treated both sides equally.",
+    "sense": "just and equitable"
+  },
+  {
+    "word": "fall",
+    "context": "Leaves turned orange and red during the fall.",
+    "sense": "autumn season"
+  },
+  {
+    "word": "fan",
+    "context": "As a devoted fan, she attended every home game of the team.",
+    "sense": "enthusiastic admirer"
+  },
+  {
+    "word": "file",
+    "context": "Save the file on the computer before closing the program.",
+    "sense": "digital document"
+  },
+  {
+    "word": "firm",
+    "context": "The law firm hired three new attorneys this year.",
+    "sense": "business company"
+  },
+  {
+    "word": "fly",
+    "context": "A fly landed on the ripe banana on the counter.",
+    "sense": "small winged insect"
+  },
+  {
+    "word": "foot",
+    "context": "He hurt his foot when he stepped on a sharp stone.",
+    "sense": "body part at the end of the leg"
+  },
+  {
+    "word": "match",
+    "context": "He struck a match to light the candle.",
+    "sense": "contest between opponents"
+  },
+  {
+    "word": "fork",
+    "context": "Use a fork to eat the salad instead of your fingers.",
+    "sense": "utensil with prongs for eating"
+  },
+  {
+    "word": "form",
+    "context": "Fill in the application form with your name and address.",
+    "sense": "document with blank spaces to complete"
+  },
+  {
+    "word": "frame",
+    "context": "She put the photograph in a wooden frame and hung it on the wall.",
+    "sense": "border enclosing a picture"
+  },
+  {
+    "word": "free",
+    "context": "Admission to the museum is free on Sundays, so no ticket payment is needed.",
+    "sense": "costing nothing"
+  },
+  {
+    "word": "game",
+    "context": "They played a game of chess that lasted two hours.",
+    "sense": "activity with rules and players"
+  },
+  {
+    "word": "grave",
+    "context": "Flowers were placed on the grave in the cemetery.",
+    "sense": "burial place"
+  },
+  {
+    "word": "ground",
+    "context": "Snow covered the ground outside the house.",
+    "sense": "surface of the earth"
+  },
+  {
+    "word": "hand",
+    "context": "She raised her hand to ask a question in class.",
+    "sense": "body part at the end of the arm"
+  },
+  {
+    "word": "hard",
+    "context": "The frozen lake was hard enough to walk on.",
+    "sense": "solid and firm, not soft"
+  },
+  {
+    "word": "head",
+    "context": "He wore a helmet to protect his head while cycling.",
+    "sense": "top part of the body"
+  },
+  {
+    "word": "hide",
+    "context": "She tried to hide the gift behind the sofa so he would not see it.",
+    "sense": "conceal from view"
+  },
+  {
+    "word": "jam",
+    "context": "A traffic jam delayed commuters on the highway for hours.",
+    "sense": "congestion of vehicles"
+  },
+  {
+    "word": "fair",
+    "context": "The result was fair.",
+    "sense": "just and equitable"
+  },
+  {
+    "word": "jar",
+    "context": "She stored the pickles in a glass jar with a tight lid.",
+    "sense": "container with a wide mouth"
+  },
+  {
+    "word": "key",
+    "context": "Turn the key in the door lock to open it.",
+    "sense": "metal device for operating a lock"
+  },
+  {
+    "word": "kind",
+    "context": "What kind of tree produces acorns?",
+    "sense": "type or category"
+  },
+  {
+    "word": "lead",
+    "context": "She will lead the team through the mountain trail.",
+    "sense": "guide or direct others"
+  },
+  {
+    "word": "left",
+    "context": "Turn left at the corner, away from the right-hand road.",
+    "sense": "opposite of right"
+  },
+  {
+    "word": "letter",
+    "context": "The letter B is the second symbol in the alphabet.",
+    "sense": "written symbol of an alphabet"
+  },
+  {
+    "word": "light",
+    "context": "Sunlight is a natural source of light during the day.",
+    "sense": "illumination that makes things visible"
+  },
+  {
+    "word": "line",
+    "context": "Draw a straight line between the two dots with a ruler.",
+    "sense": "long narrow mark"
+  },
+  {
+    "word": "lock",
+    "context": "The lock on the front door clicks shut when you turn it.",
+    "sense": "fastening device opened with a key"
+  },
+  {
+    "word": "mean",
+    "context": "What does this word mean in English?",
+    "sense": "signify or convey a meaning"
+  },
+  {
+    "word": "seal",
+    "context": "The seal swam through the icy water near the shore.",
+    "sense": "official stamp or emblem"
+  },
+  {
+    "word": "mine",
+    "context": "Workers extracted coal from the deep mine underground.",
+    "sense": "excavation for extracting minerals"
+  },
+  {
+    "word": "miss",
+    "context": "Aim carefully so you do not miss the target with the arrow.",
+    "sense": "fail to hit"
+  },
+  {
+    "word": "novel",
+    "context": "She read a long novel about a sea voyage over the summer.",
+    "sense": "long work of fiction"
+  },
+  {
+    "word": "park",
+    "context": "Children played on the swings in the neighborhood park.",
+    "sense": "public green area for recreation"
+  },
+  {
+    "word": "part",
+    "context": "This part of the cake is larger than the other slices.",
+    "sense": "portion of a whole"
+  },
+  {
+    "word": "pass",
+    "context": "Study hard if you want to pass the final exam.",
+    "sense": "succeed in a test"
+  },
+  {
+    "word": "pitch",
+    "context": "He will pitch the baseball to the batter.",
+    "sense": "throw a ball"
+  },
+  {
+    "word": "play",
+    "context": "The theater staged a play by Shakespeare last night.",
+    "sense": "dramatic performance on stage"
+  },
+  {
+    "word": "point",
+    "context": "The point of the needle pricked her finger.",
+    "sense": "sharp tip"
+  },
+  {
+    "word": "pool",
+    "context": "They swam laps in the outdoor pool all afternoon.",
+    "sense": "artificial basin for swimming"
+  },
+  {
+    "word": "port",
+    "context": "The cargo ship docked at the port to unload containers.",
+    "sense": "harbor where ships load and unload"
+  },
+  {
+    "word": "left",
+    "context": "She left before noon without saying goodbye.",
+    "sense": "opposite of right"
+  },
+  {
+    "word": "post",
+    "context": "Please post the letter at the mailbox on your way home.",
+    "sense": "send by mail"
+  },
+  {
+    "word": "press",
+    "context": "Please press the button to start the machine.",
+    "sense": "push down or against"
+  },
+  {
+    "word": "punch",
+    "context": "He threw a punch with his fist during the boxing match.",
+    "sense": "blow struck with the fist"
+  },
+  {
+    "word": "ring",
+    "context": "She wore a gold ring on her finger.",
+    "sense": "circular band worn as jewelry"
+  },
+  {
+    "word": "rock",
+    "context": "He picked up a smooth rock from the riverbed.",
+    "sense": "piece of stone"
+  },
+  {
+    "word": "roll",
+    "context": "She buttered a warm bread roll for breakfast.",
+    "sense": "small round loaf of bread"
+  },
+  {
+    "word": "row",
+    "context": "They sat in the front row of seats at the theater.",
+    "sense": "line of things side by side"
+  },
+  {
+    "word": "rule",
+    "context": "The school rule forbids running in the hallway.",
+    "sense": "regulation governing conduct"
+  },
+  {
+    "word": "run",
+    "context": "They run every morning to stay fit and healthy.",
+    "sense": "move fast on foot"
+  },
+  {
+    "word": "scale",
+    "context": "Place the package on the scale to weigh it.",
+    "sense": "device for weighing"
+  },
+  {
+    "word": "trunk",
+    "context": "The trunk was surprisingly heavy.",
+    "sense": "main stem of a tree"
+  },
+  {
+    "word": "second",
+    "context": "Wait one second while the timer counts down.",
+    "sense": "unit of time equal to a sixtieth of a minute"
+  },
+  {
+    "word": "set",
+    "context": "She bought a set of matching dinner plates.",
+    "sense": "group of related items"
+  },
+  {
+    "word": "sharp",
+    "context": "The sharp knife cut through the tomato easily.",
+    "sense": "having a keen cutting edge"
+  },
+  {
+    "word": "sink",
+    "context": "Wash the dishes in the kitchen sink.",
+    "sense": "basin with a drain for washing"
+  },
+  {
+    "word": "sole",
+    "context": "The sole of his shoe wore through after years of walking.",
+    "sense": "underside of a shoe"
+  },
+  {
+    "word": "spring",
+    "context": "Flowers bloomed in spring after the winter snow melted.",
+    "sense": "season between winter and summer"
+  },
+  {
+    "word": "stamp",
+    "context": "Put a postage stamp on the envelope before mailing it.",
+    "sense": "small adhesive label for postage"
+  },
+  {
+    "word": "row",
+    "context": "They had a loud row about money late at night.",
+    "sense": "line of things side by side"
+  },
+  {
+    "word": "star",
+    "context": "A bright star shone in the night sky above the hills.",
+    "sense": "celestial body visible at night"
+  },
+  {
+    "word": "state",
+    "context": "The old house was in a poor state of repair.",
+    "sense": "condition something is in"
+  },
+  {
+    "word": "stick",
+    "context": "The dog fetched the stick that she threw across the yard.",
+    "sense": "thin piece of wood"
+  },
+  {
+    "word": "still",
+    "context": "Sit still and do not move while the photo is taken.",
+    "sense": "motionless"
+  },
+  {
+    "word": "store",
+    "context": "She bought groceries at the store on the corner.",
+    "sense": "shop selling goods"
+  },
+  {
+    "word": "strain",
+    "context": "He suffered a muscle strain in his leg while lifting weights.",
+    "sense": "injury from overstretching a muscle"
+  },
+  {
+    "word": "table",
+    "context": "They ate dinner around the wooden table in the kitchen.",
+    "sense": "furniture with a flat top and legs"
+  },
+  {
+    "word": "date",
+    "context": "She checked the date before leaving.",
+    "sense": "sweet fruit of a palm tree"
+  },
+  {
+    "word": "tap",
+    "context": "Turn off the tap so water stops flowing into the basin.",
+    "sense": "faucet controlling water flow"
+  },
+  {
+    "word": "tie",
+    "context": "He wore a striped tie with his suit to the interview.",
+    "sense": "necktie worn with a shirt"
+  },
+  {
+    "word": "tip",
+    "context": "She left a generous tip for the waiter after the meal.",
+    "sense": "extra money given for service"
+  },
+  {
+    "word": "tire",
+    "context": "The car had a flat tire on the rear wheel.",
+    "sense": "rubber covering of a wheel"
+  },
+  {
+    "word": "train",
+    "context": "She will train for the marathon every morning.",
+    "sense": "railway vehicle carrying passengers"
+  },
+  {
+    "word": "watch",
+    "context": "His wrist watch showed that it was almost noon.",
+    "sense": "timepiece worn on the wrist"
+  }
+]

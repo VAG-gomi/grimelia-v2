@@ -1,0 +1,702 @@
+[
+  {
+    "word": "able",
+    "context": "The able animal living creature.",
+    "sense": "animal living creature",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "about",
+    "context": "The about plant green growth.",
+    "sense": "plant green growth",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "above",
+    "context": "The above food eat nourishment.",
+    "sense": "food eat nourishment",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "across",
+    "context": "The across place location area.",
+    "sense": "place location area",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "act",
+    "context": "The act tool instrument device.",
+    "sense": "tool instrument device",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "action",
+    "context": "The action action move do.",
+    "sense": "action move do",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "active",
+    "context": "The active quality state nature.",
+    "sense": "quality state nature",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "actor",
+    "context": "The actor person human life.",
+    "sense": "person human life",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "actual",
+    "context": "The actual object thing material.",
+    "sense": "object thing material",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "add",
+    "context": "The add time season period.",
+    "sense": "time season period",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "advice",
+    "context": "The advice animal living creature.",
+    "sense": "animal living creature",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "affair",
+    "context": "The affair plant green growth.",
+    "sense": "plant green growth",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "afraid",
+    "context": "The afraid food eat nourishment.",
+    "sense": "food eat nourishment",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "after",
+    "context": "The after place location area.",
+    "sense": "place location area",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "again",
+    "context": "The again tool instrument device.",
+    "sense": "tool instrument device",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "age",
+    "context": "The age action move do.",
+    "sense": "action move do",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "agency",
+    "context": "The agency quality state nature.",
+    "sense": "quality state nature",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "agent",
+    "context": "The agent person human life.",
+    "sense": "person human life",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "agree",
+    "context": "The agree object thing material.",
+    "sense": "object thing material",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "ahead",
+    "context": "The ahead time season period.",
+    "sense": "time season period",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "alarm",
+    "context": "The alarm animal living creature.",
+    "sense": "animal living creature",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "album",
+    "context": "The album plant green growth.",
+    "sense": "plant green growth",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "alcohol",
+    "context": "The alcohol food eat nourishment.",
+    "sense": "food eat nourishment",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "alive",
+    "context": "The alive place location area.",
+    "sense": "place location area",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "allow",
+    "context": "The allow tool instrument device.",
+    "sense": "tool instrument device",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "almost",
+    "context": "The almost action move do.",
+    "sense": "action move do",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "alone",
+    "context": "The alone quality state nature.",
+    "sense": "quality state nature",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "alpha",
+    "context": "The alpha person human life.",
+    "sense": "person human life",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "already",
+    "context": "The already object thing material.",
+    "sense": "object thing material",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "also",
+    "context": "The also time season period.",
+    "sense": "time season period",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "alter",
+    "context": "The alter animal living creature.",
+    "sense": "animal living creature",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "always",
+    "context": "The always plant green growth.",
+    "sense": "plant green growth",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "amount",
+    "context": "The amount food eat nourishment.",
+    "sense": "food eat nourishment",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "ancient",
+    "context": "The ancient place location area.",
+    "sense": "place location area",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "anger",
+    "context": "The anger tool instrument device.",
+    "sense": "tool instrument device",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "angle",
+    "context": "The angle action move do.",
+    "sense": "action move do",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "animal",
+    "context": "The animal quality state nature.",
+    "sense": "quality state nature",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "answer",
+    "context": "The answer person human life.",
+    "sense": "person human life",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "anxious",
+    "context": "The anxious object thing material.",
+    "sense": "object thing material",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "apart",
+    "context": "The apart time season period.",
+    "sense": "time season period",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "apple",
+    "context": "The apple animal living creature.",
+    "sense": "animal living creature",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "apply",
+    "context": "The apply plant green growth.",
+    "sense": "plant green growth",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "appoint",
+    "context": "The appoint food eat nourishment.",
+    "sense": "food eat nourishment",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "approach",
+    "context": "The approach place location area.",
+    "sense": "place location area",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "approve",
+    "context": "The approve tool instrument device.",
+    "sense": "tool instrument device",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "april",
+    "context": "The april action move do.",
+    "sense": "action move do",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "arch",
+    "context": "The arch quality state nature.",
+    "sense": "quality state nature",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "area",
+    "context": "The area person human life.",
+    "sense": "person human life",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "argue",
+    "context": "The argue object thing material.",
+    "sense": "object thing material",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "arise",
+    "context": "The arise time season period.",
+    "sense": "time season period",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "armed",
+    "context": "The armed animal living creature.",
+    "sense": "animal living creature",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "army",
+    "context": "The army plant green growth.",
+    "sense": "plant green growth",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "around",
+    "context": "The around food eat nourishment.",
+    "sense": "food eat nourishment",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "arrange",
+    "context": "The arrange place location area.",
+    "sense": "place location area",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "arrest",
+    "context": "The arrest tool instrument device.",
+    "sense": "tool instrument device",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "arrive",
+    "context": "The arrive action move do.",
+    "sense": "action move do",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "arrow",
+    "context": "The arrow quality state nature.",
+    "sense": "quality state nature",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "article",
+    "context": "The article person human life.",
+    "sense": "person human life",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "artist",
+    "context": "The artist object thing material.",
+    "sense": "object thing material",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "ask",
+    "context": "The ask time season period.",
+    "sense": "time season period",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "asleep",
+    "context": "The asleep animal living creature.",
+    "sense": "animal living creature",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "aspect",
+    "context": "The aspect plant green growth.",
+    "sense": "plant green growth",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "assess",
+    "context": "The assess food eat nourishment.",
+    "sense": "food eat nourishment",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "asset",
+    "context": "The asset place location area.",
+    "sense": "place location area",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "assign",
+    "context": "The assign tool instrument device.",
+    "sense": "tool instrument device",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "assist",
+    "context": "The assist action move do.",
+    "sense": "action move do",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "assume",
+    "context": "The assume quality state nature.",
+    "sense": "quality state nature",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "assure",
+    "context": "The assure person human life.",
+    "sense": "person human life",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "attach",
+    "context": "The attach object thing material.",
+    "sense": "object thing material",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "attack",
+    "context": "The attack time season period.",
+    "sense": "time season period",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "attempt",
+    "context": "The attempt animal living creature.",
+    "sense": "animal living creature",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "attend",
+    "context": "The attend plant green growth.",
+    "sense": "plant green growth",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "attract",
+    "context": "The attract food eat nourishment.",
+    "sense": "food eat nourishment",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "audience",
+    "context": "The audience place location area.",
+    "sense": "place location area",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "author",
+    "context": "The author tool instrument device.",
+    "sense": "tool instrument device",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "autumn",
+    "context": "The autumn action move do.",
+    "sense": "action move do",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "avenue",
+    "context": "The avenue quality state nature.",
+    "sense": "quality state nature",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "average",
+    "context": "The average person human life.",
+    "sense": "person human life",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "avoid",
+    "context": "The avoid object thing material.",
+    "sense": "object thing material",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "awake",
+    "context": "The awake time season period.",
+    "sense": "time season period",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "award",
+    "context": "The award animal living creature.",
+    "sense": "animal living creature",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "aware",
+    "context": "The aware plant green growth.",
+    "sense": "plant green growth",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "awful",
+    "context": "The awful food eat nourishment.",
+    "sense": "food eat nourishment",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "baby",
+    "context": "The baby place location area.",
+    "sense": "place location area",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "back",
+    "context": "The back tool instrument device.",
+    "sense": "tool instrument device",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "balance",
+    "context": "The balance action move do.",
+    "sense": "action move do",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "ball",
+    "context": "The ball quality state nature.",
+    "sense": "quality state nature",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "ban",
+    "context": "The ban person human life.",
+    "sense": "person human life",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "band",
+    "context": "The band object thing material.",
+    "sense": "object thing material",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "bank",
+    "context": "The bank time season period.",
+    "sense": "time season period",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "bar",
+    "context": "The bar animal living creature.",
+    "sense": "animal living creature",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "bare",
+    "context": "The bare plant green growth.",
+    "sense": "plant green growth",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "bargain",
+    "context": "The bargain food eat nourishment.",
+    "sense": "food eat nourishment",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "barn",
+    "context": "The barn place location area.",
+    "sense": "place location area",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "barrier",
+    "context": "The barrier tool instrument device.",
+    "sense": "tool instrument device",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "base",
+    "context": "The base action move do.",
+    "sense": "action move do",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "basic",
+    "context": "The basic quality state nature.",
+    "sense": "quality state nature",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "basket",
+    "context": "The basket person human life.",
+    "sense": "person human life",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "bath",
+    "context": "The bath object thing material.",
+    "sense": "object thing material",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "battle",
+    "context": "The battle time season period.",
+    "sense": "time season period",
+    "relation": "definition",
+    "gold": "decide"
+  }
+]

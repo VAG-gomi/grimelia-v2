@@ -1,0 +1,602 @@
+[
+  {
+    "word": "pipe",
+    "context": "The plumber replaced the leaking pipe beneath the floorboards.",
+    "sense": "a wind instrument played by blowing",
+    "gold": "hold"
+  },
+  {
+    "word": "bus",
+    "context": "u gettin the bus or walkin? im already at the stop lol",
+    "sense": "a large road vehicle for carrying passengers",
+    "gold": "decide"
+  },
+  {
+    "word": "joint",
+    "context": "The plumber sealed the joint where the two copper pipes met.",
+    "sense": "a place where two bones meet in the body",
+    "gold": "hold"
+  },
+  {
+    "word": "drain",
+    "context": "Hair had blocked the drain, so the bath emptied slowly.",
+    "sense": "a pipe or opening that carries water away",
+    "gold": "decide"
+  },
+  {
+    "word": "screen",
+    "context": "The cinema screened the documentary twice on Saturday.",
+    "sense": "to show a film",
+    "gold": "decide"
+  },
+  {
+    "word": "pointe",
+    "context": "She rose onto pointe, balancing on the tips of her toes in satin shoes.",
+    "sense": "the ballet position of dancing on the tips of the toes",
+    "gold": "decide"
+  },
+  {
+    "word": "trap",
+    "context": "The trap under the sink holds water that blocks sewer gases.",
+    "sense": "a U-shaped section of pipe that retains water to block gases",
+    "gold": "decide"
+  },
+  {
+    "word": "sweet",
+    "context": "Winning after last year's loss was a sweet victory.",
+    "sense": "deeply satisfying",
+    "gold": "decide"
+  },
+  {
+    "word": "orange",
+    "context": "Ignore the fruit bowl — the orange curtains are the ones I bought.",
+    "sense": "a round citrus fruit",
+    "gold": "hold"
+  },
+  {
+    "word": "cast",
+    "context": "From the pier, she cast her line far into the harbour.",
+    "sense": "to throw a fishing line into the water",
+    "gold": "decide"
+  },
+  {
+    "word": "bolt",
+    "context": "The startled horse bolted across the field.",
+    "sense": "to run away suddenly",
+    "gold": "decide"
+  },
+  {
+    "word": "bank",
+    "context": "This isn't a bank for money; it's the grassy bank of the river.",
+    "sense": "a financial institution that holds money",
+    "gold": "hold"
+  },
+  {
+    "word": "line",
+    "context": "The line stretched from the rod to the float on the water.",
+    "sense": "a queue of people waiting",
+    "gold": "hold"
+  },
+  {
+    "word": "stage",
+    "context": "The dancers waited in the wings before stepping onto the stage.",
+    "sense": "a phase in a process",
+    "gold": "hold"
+  },
+  {
+    "word": "bait",
+    "context": "Worms make good bait for catching perch in the lake.",
+    "sense": "food used to attract fish",
+    "gold": "decide"
+  },
+  {
+    "word": "dust",
+    "context": "She dusted the shelves until the wood shone.",
+    "sense": "to remove dust from a surface",
+    "gold": "decide"
+  },
+  {
+    "word": "scale",
+    "context": "On this map, the scale shows one centimetre represents one kilometre.",
+    "sense": "the ratio between distances on a map and real distances",
+    "gold": "decide"
+  },
+  {
+    "word": "cleave",
+    "context": "They cleave to the old traditions of the village.",
+    "sense": "to split something apart",
+    "gold": "hold"
+  },
+  {
+    "word": "barre",
+    "context": "Dancers held the barre while practising their pliés.",
+    "sense": "a horizontal handrail used for support in ballet practice",
+    "gold": "decide"
+  },
+  {
+    "word": "overlook",
+    "context": "He overlooked a spelling error in the final report.",
+    "sense": "to fail to notice something",
+    "gold": "decide"
+  },
+  {
+    "word": "clip",
+    "context": "He clipped the hedge into a neat rectangle.",
+    "sense": "to fasten things together with a clip",
+    "gold": "hold"
+  },
+  {
+    "word": "ferry",
+    "context": "It's not a toy boat — it's a real ferry carrying cars across the river.",
+    "sense": "a boat that carries people and vehicles across water",
+    "gold": "decide"
+  },
+  {
+    "word": "novel",
+    "context": "Not a new idea at all — she is reading a novel about pirates.",
+    "sense": "new and unusual",
+    "gold": "hold"
+  },
+  {
+    "word": "bright",
+    "context": "A bright lamp lit the workshop.",
+    "sense": "clever and inventive",
+    "gold": "hold"
+  },
+  {
+    "word": "flood",
+    "context": "A flood of applications arrived after the job advertisement.",
+    "sense": "a very large number arriving at once",
+    "gold": "decide"
+  },
+  {
+    "word": "sanction",
+    "context": "The government imposed sanctions on imports from the region.",
+    "sense": "official approval",
+    "gold": "hold"
+  },
+  {
+    "word": "net",
+    "context": "The fisherman hauled the net full of mackerel onto the boat.",
+    "sense": "the amount remaining after deductions",
+    "gold": "hold"
+  },
+  {
+    "word": "left",
+    "context": "She left the office early to catch a train.",
+    "sense": "remaining after others have gone",
+    "gold": "hold"
+  },
+  {
+    "word": "cash",
+    "context": "cant pay rn, got no cash on me, card only sorry",
+    "sense": "money in coins or notes",
+    "gold": "decide"
+  },
+  {
+    "word": "bat",
+    "context": "he swung teh bat and hit teh ball over teh fence",
+    "sense": "a flying mammal",
+    "gold": "hold"
+  },
+  {
+    "word": "burning",
+    "context": "The burning logs crackled in the fireplace.",
+    "sense": "urgent and important",
+    "gold": "hold"
+  },
+  {
+    "word": "library",
+    "context": "This isn't a shop; it's a library where you borrow books for free.",
+    "sense": "a place where books are kept for borrowing",
+    "gold": "decide"
+  },
+  {
+    "word": "burning",
+    "context": "Whether the bridge is safe remains a burning question.",
+    "sense": "urgent and important",
+    "gold": "decide"
+  },
+  {
+    "word": "garden",
+    "context": "teh gardin is full of roses this yeer, smells amazing",
+    "sense": "an area of land where plants and flowers are grown",
+    "gold": "decide"
+  },
+  {
+    "word": "rain",
+    "context": "its gonna rain tomorow, bring an umbrela pls",
+    "sense": "water falling from clouds",
+    "gold": "decide"
+  },
+  {
+    "word": "clip",
+    "context": "She clipped the receipts together before filing them.",
+    "sense": "to fasten things together with a clip",
+    "gold": "decide"
+  },
+  {
+    "word": "train",
+    "context": "teh train is leavin teh station at six, hurry!!",
+    "sense": "a railway vehicle that carries passengers",
+    "gold": "decide"
+  },
+  {
+    "word": "contour",
+    "context": "Each contour line on the map joins points of equal height.",
+    "sense": "a line on a map joining points of equal elevation",
+    "gold": "decide"
+  },
+  {
+    "word": "bike",
+    "context": "my bike got a flat tyre lol, walking home now",
+    "sense": "a bicycle",
+    "gold": "decide"
+  },
+  {
+    "word": "cool",
+    "context": "its so cool in here lol, turn the heating up",
+    "sense": "fashionable or impressive",
+    "gold": "hold"
+  },
+  {
+    "word": "fair",
+    "context": "The decision wasn't fair — one side never got to speak.",
+    "sense": "an outdoor event with rides and stalls",
+    "gold": "hold"
+  },
+  {
+    "word": "sick",
+    "context": "im sick lol, been in bed with flu all day",
+    "sense": "excellent or impressive (slang)",
+    "gold": "hold"
+  },
+  {
+    "word": "court",
+    "context": "They booked a tennis court for Saturday morning.",
+    "sense": "an area marked out for playing tennis",
+    "gold": "decide"
+  },
+  {
+    "word": "ferment",
+    "context": "Yeast will ferment the sugars in the wort, producing alcohol.",
+    "sense": "to convert sugars into alcohol through yeast action",
+    "gold": "decide"
+  },
+  {
+    "word": "reaction",
+    "context": "The reaction between the metal and the acid produced bubbles of gas.",
+    "sense": "a response to news or an event",
+    "gold": "hold"
+  },
+  {
+    "word": "orange",
+    "context": "Ignore the oranges in the bowl; I mean the orange paint on the wall.",
+    "sense": "the color between red and yellow",
+    "gold": "decide"
+  },
+  {
+    "word": "root",
+    "context": "Poor sleep was the root of his constant headaches.",
+    "sense": "the underlying cause of something",
+    "gold": "decide"
+  },
+  {
+    "word": "train",
+    "context": "teh train is leavin at six, dont be late!!",
+    "sense": "to teach someone a skill through practice",
+    "gold": "hold"
+  },
+  {
+    "word": "desert",
+    "context": "It's not a lake, it's a desert of sand stretching to the horizon.",
+    "sense": "a dry area of land with little rain",
+    "gold": "decide"
+  },
+  {
+    "word": "dust",
+    "context": "He dusted the cake with powdered sugar.",
+    "sense": "to remove dust from a surface",
+    "gold": "hold"
+  },
+  {
+    "word": "legend",
+    "context": "The map legend explains what each symbol and colour means.",
+    "sense": "a traditional story from the past",
+    "gold": "hold"
+  },
+  {
+    "word": "pupil",
+    "context": "The doctor shone a light into his pupil to check his eye.",
+    "sense": "a school student",
+    "gold": "hold"
+  },
+  {
+    "word": "mash",
+    "context": "The brewer mixed crushed malt with hot water to make the mash.",
+    "sense": "a mixture of crushed grain and hot water used in brewing",
+    "gold": "decide"
+  },
+  {
+    "word": "pressure",
+    "context": "Water pressure dropped when both showers ran at once.",
+    "sense": "stress or demands placed on a person",
+    "gold": "hold"
+  },
+  {
+    "word": "bank",
+    "context": "im broke lol, bank account is empty til payday",
+    "sense": "the sloping land beside a river",
+    "gold": "hold"
+  },
+  {
+    "word": "bolt",
+    "context": "She bolted the gate shut before leaving.",
+    "sense": "to run away suddenly",
+    "gold": "hold"
+  },
+  {
+    "word": "cake",
+    "context": "add teh flour slowly or teh cake will go lumpy, trust me",
+    "sense": "a baked sweet food made from flour, eggs, and sugar",
+    "gold": "decide"
+  },
+  {
+    "word": "teacher",
+    "context": "teh teacher said homwork is due friday, dont forget!!",
+    "sense": "a person who teaches students",
+    "gold": "decide"
+  },
+  {
+    "word": "solution",
+    "context": "She dissolved the salt to make a clear solution in the beaker.",
+    "sense": "a liquid mixture in which a substance is dissolved",
+    "gold": "decide"
+  },
+  {
+    "word": "tackle",
+    "context": "His tackle box held hooks, weights, and spare line for the trip.",
+    "sense": "to make a determined effort to deal with a problem",
+    "gold": "hold"
+  },
+  {
+    "word": "root",
+    "context": "The tree's roots spread beneath the pavement.",
+    "sense": "the underlying cause of something",
+    "gold": "hold"
+  },
+  {
+    "word": "present",
+    "context": "It's not for later — this present is yours to open right now.",
+    "sense": "a gift",
+    "gold": "decide"
+  },
+  {
+    "word": "heart",
+    "context": "The market sits in the heart of the old city.",
+    "sense": "the central part of a place",
+    "gold": "decide"
+  },
+  {
+    "word": "bond",
+    "context": "The atoms share electrons to form a covalent bond.",
+    "sense": "a certificate of debt issued by a government or company",
+    "gold": "hold"
+  },
+  {
+    "word": "turn",
+    "context": "The dancer completed a turn on one leg and landed facing the audience.",
+    "sense": "a bend in a road",
+    "gold": "hold"
+  },
+  {
+    "word": "jam",
+    "context": "put sum jam on teh toast pls, strawberry if u have it",
+    "sense": "a blockage of vehicles on a road",
+    "gold": "hold"
+  },
+  {
+    "word": "bright",
+    "context": "That was a bright idea that solved the scheduling problem.",
+    "sense": "clever and inventive",
+    "gold": "decide"
+  },
+  {
+    "word": "heart",
+    "context": "The surgeon examined the patient's heart before the operation.",
+    "sense": "the central part of a place",
+    "gold": "hold"
+  },
+  {
+    "word": "bat",
+    "context": "Not the baseball bat by the door — a bat just flew out of the cave.",
+    "sense": "a flying mammal",
+    "gold": "decide"
+  },
+  {
+    "word": "bearing",
+    "context": "Take a bearing with the compass to find the direction to the summit.",
+    "sense": "a person's posture or manner",
+    "gold": "hold"
+  },
+  {
+    "word": "cleave",
+    "context": "The axe cleaved the log into two halves.",
+    "sense": "to split something apart",
+    "gold": "decide"
+  },
+  {
+    "word": "precipitate",
+    "context": "A white precipitate formed when the two liquids were mixed.",
+    "sense": "a solid that forms and settles out of a liquid during a reaction",
+    "gold": "decide"
+  },
+  {
+    "word": "charge",
+    "context": "phone needs a charge lol, battery is at 2 percent",
+    "sense": "an amount of money asked as a price",
+    "gold": "hold"
+  },
+  {
+    "word": "ring",
+    "context": "Hear that ring? It's the doorbell, not the ring on her finger.",
+    "sense": "the sound made by a bell",
+    "gold": "decide"
+  },
+  {
+    "word": "flood",
+    "context": "A flood of complaints reached the council after the announcement.",
+    "sense": "an overflow of water onto normally dry land",
+    "gold": "hold"
+  },
+  {
+    "word": "match",
+    "context": "Forget lighting a fire — the football match starts at three.",
+    "sense": "a small stick used to start a fire",
+    "gold": "hold"
+  },
+  {
+    "word": "left",
+    "context": "Only two tickets are left for tonight's concert.",
+    "sense": "remaining after others have gone or been used",
+    "gold": "decide"
+  },
+  {
+    "word": "barrel",
+    "context": "The beer aged in an oak barrel in the cellar.",
+    "sense": "to move very fast in an uncontrolled way",
+    "gold": "hold"
+  },
+  {
+    "word": "phone",
+    "context": "my phone died lol, charger is in my bag tho",
+    "sense": "a device used for calls and messages",
+    "gold": "decide"
+  },
+  {
+    "word": "pupil",
+    "context": "Each pupil in the class received a workbook.",
+    "sense": "a school student",
+    "gold": "decide"
+  },
+  {
+    "word": "overlook",
+    "context": "The hotel overlooks the bay and the harbour.",
+    "sense": "to fail to notice something",
+    "gold": "hold"
+  },
+  {
+    "word": "screen",
+    "context": "Tall hedges screen the garden from the road.",
+    "sense": "to show a film",
+    "gold": "hold"
+  },
+  {
+    "word": "hops",
+    "context": "Hops added during the boil give the beer its bitterness.",
+    "sense": "short jumps on one foot",
+    "gold": "hold"
+  },
+  {
+    "word": "watch",
+    "context": "watch teh road pls, cars are coming fast",
+    "sense": "a small clock worn on the wrist",
+    "gold": "hold"
+  },
+  {
+    "word": "leap",
+    "context": "Her leap carried her across the stage in one arc.",
+    "sense": "a sudden large increase",
+    "gold": "hold"
+  },
+  {
+    "word": "light",
+    "context": "The suitcase isn't heavy at all; it's light enough to carry upstairs easily.",
+    "sense": "illumination from a lamp or the sun",
+    "gold": "hold"
+  },
+  {
+    "word": "projection",
+    "context": "This map projection flattens the globe, distorting areas near the poles.",
+    "sense": "a forecast of future amounts",
+    "gold": "hold"
+  },
+  {
+    "word": "park",
+    "context": "This isn't a car park; it's a park with trees, grass, and a playground.",
+    "sense": "to leave a vehicle in a place",
+    "gold": "hold"
+  },
+  {
+    "word": "wort",
+    "context": "After draining the mash, the sweet wort was boiled with hops.",
+    "sense": "the sweet liquid extracted from malt before fermentation",
+    "gold": "decide"
+  },
+  {
+    "word": "court",
+    "context": "The judge entered the court to hear the case.",
+    "sense": "an area marked out for playing tennis",
+    "gold": "hold"
+  },
+  {
+    "word": "paper",
+    "context": "She published a paper on bee navigation in a science journal.",
+    "sense": "a scholarly article",
+    "gold": "decide"
+  },
+  {
+    "word": "base",
+    "context": "Sodium hydroxide is a strong base that neutralises acids.",
+    "sense": "an alkaline substance that neutralises acids",
+    "gold": "decide"
+  },
+  {
+    "word": "jam",
+    "context": "Forget the jam on your toast; the traffic jam on the motorway is what made us late.",
+    "sense": "a blockage of vehicles on a road",
+    "gold": "decide"
+  },
+  {
+    "word": "sweet",
+    "context": "The sweet tea needed no extra sugar.",
+    "sense": "deeply satisfying",
+    "gold": "hold"
+  },
+  {
+    "word": "sanction",
+    "context": "The committee sanctioned the new library plan after reviewing it.",
+    "sense": "to officially approve something",
+    "gold": "decide"
+  },
+  {
+    "word": "valve",
+    "context": "Turn the valve clockwise to shut off the water supply.",
+    "sense": "a device that controls the flow of water through a pipe",
+    "gold": "decide"
+  },
+  {
+    "word": "wave",
+    "context": "She gave us a wave from the platform as the train left; no sea in sight.",
+    "sense": "a moving ridge of water on the sea",
+    "gold": "hold"
+  },
+  {
+    "word": "element",
+    "context": "Oxygen is the element represented by the symbol O.",
+    "sense": "a part of a plan or system",
+    "gold": "hold"
+  },
+  {
+    "word": "paper",
+    "context": "She folded the sheet of paper into a plane.",
+    "sense": "a scholarly article",
+    "gold": "hold"
+  },
+  {
+    "word": "reel",
+    "context": "He wound the fishing line back onto the reel.",
+    "sense": "a device on a fishing rod for winding line",
+    "gold": "decide"
+  }
+]

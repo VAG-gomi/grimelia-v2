@@ -1,0 +1,502 @@
+[
+  {
+    "word": "bank",
+    "context": "She deposited her paycheck at the bank and asked the teller for a receipt.",
+    "sense": "a financial institution where money is kept"
+  },
+  {
+    "word": "bat",
+    "context": "At dusk, a bat flew out of the cave, flapping its leathery wings over the field.",
+    "sense": "a flying mammal active at night"
+  },
+  {
+    "word": "bark",
+    "context": "The rough bark peeled away from the oak tree's trunk in thick strips.",
+    "sense": "the outer covering of a tree trunk"
+  },
+  {
+    "word": "crane",
+    "context": "A tall crane waded through the marsh on long legs, dipping its pointed beak into the water.",
+    "sense": "a tall wading bird with long legs and neck"
+  },
+  {
+    "word": "spring",
+    "context": "The metal spring inside the mattress compressed under his weight and then bounced back into a coil.",
+    "sense": "a coiled metal device that returns to shape"
+  },
+  {
+    "word": "match",
+    "context": "She won the tennis match in three sets after defeating her opponent in the final game.",
+    "sense": "a sporting contest between opponents"
+  },
+  {
+    "word": "light",
+    "context": "The lamp cast a warm light across the room, illuminating every corner.",
+    "sense": "illumination that makes things visible"
+  },
+  {
+    "word": "ring",
+    "context": "He slipped a gold ring onto her finger during the wedding ceremony.",
+    "sense": "a circular band of jewelry worn on a finger"
+  },
+  {
+    "word": "wave",
+    "context": "She gave a friendly wave to her neighbor across the street before getting into her car.",
+    "sense": "a moving swell of water on the ocean"
+  },
+  {
+    "word": "watch",
+    "context": "The hands of his wrist watch showed that it was almost noon.",
+    "sense": "a small timepiece worn on the wrist"
+  },
+  {
+    "word": "seal",
+    "context": "The seal swam through the cold ocean, propelling itself with its flippers.",
+    "sense": "a marine mammal with flippers"
+  },
+  {
+    "word": "date",
+    "context": "She circled June 3 on the calendar because that was the date of the meeting.",
+    "sense": "a particular day of the month or year"
+  },
+  {
+    "word": "palm",
+    "context": "A tall palm swayed over the beach, its long fronds rustling above the coconuts.",
+    "sense": "a tropical tree with long fronds"
+  },
+  {
+    "word": "letter",
+    "context": "The letter B is the second character in the English alphabet.",
+    "sense": "a character representing a sound in an alphabet"
+  },
+  {
+    "word": "pitcher",
+    "context": "The pitcher stood on the mound and threw a fastball past the batter for a strike.",
+    "sense": "the baseball player who throws the ball to the batter"
+  },
+  {
+    "word": "jam",
+    "context": "She spread strawberry jam from the jar thickly over her toast.",
+    "sense": "a sweet fruit preserve spread on bread"
+  },
+  {
+    "word": "bow",
+    "context": "She tied the ribbon into a neat bow with two loops on top of the gift box.",
+    "sense": "a decorative knot with loops"
+  },
+  {
+    "word": "sink",
+    "context": "He washed the dirty dishes in the kitchen sink under the running faucet.",
+    "sense": "a basin with a faucet for washing"
+  },
+  {
+    "word": "park",
+    "context": "Children played on the playground in the public park while their parents picnicked on the grass.",
+    "sense": "a public green area for recreation"
+  },
+  {
+    "word": "fan",
+    "context": "The ceiling fan spun overhead, its blades pushing cool air around the room.",
+    "sense": "a device with rotating blades that moves air"
+  },
+  {
+    "word": "duck",
+    "context": "He saw her duck by the pond at dawn.",
+    "sense": "a water bird with a flat bill"
+  },
+  {
+    "word": "rose",
+    "context": "A red rose bloomed in the garden, its petals opening above the thorny stem.",
+    "sense": "a flowering plant with fragrant layered petals"
+  },
+  {
+    "word": "key",
+    "context": "She inserted the metal key into the lock and turned it to open the door.",
+    "sense": "a metal device used to operate a lock"
+  },
+  {
+    "word": "train",
+    "context": "The train rolled into the railway station on steel tracks, carrying hundreds of passengers.",
+    "sense": "a connected series of railway carriages"
+  },
+  {
+    "word": "ruler",
+    "context": "He used a ruler to measure the line, marking off exactly ten centimeters.",
+    "sense": "a straight tool for measuring length"
+  },
+  {
+    "word": "nail",
+    "context": "She hammered a steel nail into the wooden plank to hold it in place.",
+    "sense": "a pointed metal fastener driven with a hammer"
+  },
+  {
+    "word": "mole",
+    "context": "A mole dug a network of tunnels beneath the garden, pushing up small mounds of soil.",
+    "sense": "a small burrowing mammal with velvety fur"
+  },
+  {
+    "word": "trunk",
+    "context": "The thick trunk of the old tree supported its spreading branches and was rooted deep in the soil.",
+    "sense": "the main stem of a tree"
+  },
+  {
+    "word": "mint",
+    "context": "She picked fresh mint leaves from the herb garden and steeped them in hot tea.",
+    "sense": "an aromatic herb with green leaves"
+  },
+  {
+    "word": "organ",
+    "context": "The church organ filled the hall with sound as air rushed through its tall pipes.",
+    "sense": "a large musical instrument with pipes and keys"
+  },
+  {
+    "word": "club",
+    "context": "Members of the chess club meet every Friday to play games and discuss strategy.",
+    "sense": "an association of people with a shared interest"
+  },
+  {
+    "word": "rock",
+    "context": "He picked up a heavy gray rock from the ground and set the stone beside the path.",
+    "sense": "a solid piece of stone"
+  },
+  {
+    "word": "foot",
+    "context": "She hurt her foot when she stubbed her toes against the edge of the step.",
+    "sense": "the lowest part of the leg below the ankle"
+  },
+  {
+    "word": "current",
+    "context": "The current price of the ticket is twenty dollars, though it may rise next week.",
+    "sense": "the flow of water in a river or ocean"
+  },
+  {
+    "word": "cup",
+    "context": "The recipe calls for one cup of flour, about 240 milliliters measured level.",
+    "sense": "a unit of volume used in cooking"
+  },
+  {
+    "word": "yard",
+    "context": "The ribbon measured exactly one yard long, which is the same as three feet.",
+    "sense": "a unit of length equal to three feet"
+  },
+  {
+    "word": "stamp",
+    "context": "She stuck a postage stamp in the corner of the envelope before mailing the letter.",
+    "sense": "a small adhesive label for paying postage"
+  },
+  {
+    "word": "tie",
+    "context": "He knotted a silk tie around his neck to go with his suit.",
+    "sense": "a strip of cloth worn around the neck with a suit"
+  },
+  {
+    "word": "pupil",
+    "context": "Every pupil in the classroom listened while the teacher explained the lesson.",
+    "sense": "a student in a school class"
+  },
+  {
+    "word": "mouse",
+    "context": "A small mouse with whiskers and a long tail scurried into a hole in the wall.",
+    "sense": "a small rodent with a long tail"
+  },
+  {
+    "word": "file",
+    "context": "She saved the document as a PDF file in a folder on her computer.",
+    "sense": "a collection of digital data stored on a computer"
+  },
+  {
+    "word": "well",
+    "context": "They lowered a bucket on a rope into the well to draw up drinking water from deep underground.",
+    "sense": "a deep shaft dug to reach underground water"
+  },
+  {
+    "word": "right",
+    "context": "Her answer was right, so the teacher marked the quiz question correct.",
+    "sense": "correct or true"
+  },
+  {
+    "word": "left",
+    "context": "At the intersection, she turned left, heading in the direction opposite to right.",
+    "sense": "the direction opposite to right"
+  },
+  {
+    "word": "bear",
+    "context": "The large bear hibernated in its cave all winter, emerging in spring with its cubs.",
+    "sense": "a large heavy mammal with thick fur and claws"
+  },
+  {
+    "word": "can",
+    "context": "He used a can opener to remove the metal lid from the can of soup.",
+    "sense": "a metal container for food or drink"
+  },
+  {
+    "word": "pitch",
+    "context": "His pitch was high and difficult to judge.",
+    "sense": "a throw of a baseball toward the batter"
+  },
+  {
+    "word": "scale",
+    "context": "She stepped onto the bathroom scale to check her weight in kilograms.",
+    "sense": "a device for measuring weight"
+  },
+  {
+    "word": "bridge",
+    "context": "Cars crossed the steel bridge that spans the wide river between the two towns.",
+    "sense": "a structure built over a river or road for crossing"
+  },
+  {
+    "word": "point",
+    "context": "The sharp point of the needle pricked her finger as she sewed the fabric.",
+    "sense": "the sharp tapered tip of an object"
+  },
+  {
+    "word": "court",
+    "context": "The judge and jury listened to the evidence in court before reaching a verdict in the trial.",
+    "sense": "a tribunal where legal cases are heard"
+  },
+  {
+    "word": "season",
+    "context": "Winter is the coldest season of the year here, bringing snow for several months.",
+    "sense": "one of the periods of the year with distinct weather"
+  },
+  {
+    "word": "charge",
+    "context": "The hotel added a charge of twenty dollars for parking to their final bill.",
+    "sense": "an amount of money asked as payment"
+  },
+  {
+    "word": "draft",
+    "context": "She revised the first draft of her essay, rewriting several paragraphs before submitting it.",
+    "sense": "a preliminary version of a piece of writing"
+  },
+  {
+    "word": "fall",
+    "context": "In fall, the autumn leaves turned orange and drifted down from the trees.",
+    "sense": "the autumn season"
+  },
+  {
+    "word": "iron",
+    "context": "She pressed her shirt with a hot iron, using steam to smooth out the wrinkles.",
+    "sense": "a heated appliance for pressing clothes"
+  },
+  {
+    "word": "patient",
+    "context": "The doctor examined the patient in the hospital and prescribed medicine for her fever.",
+    "sense": "a person receiving medical care"
+  },
+  {
+    "word": "diamond",
+    "context": "The players took their positions on the diamond before the baseball game began.",
+    "sense": "a precious gemstone of crystallized carbon"
+  },
+  {
+    "word": "pen",
+    "context": "He wrote the note in blue ink with a pen on a sheet of paper.",
+    "sense": "an instrument for writing with ink"
+  },
+  {
+    "word": "cap",
+    "context": "He wore a baseball cap with a curved brim to shade his eyes from the sun.",
+    "sense": "a soft hat with a brim at the front"
+  },
+  {
+    "word": "cell",
+    "context": "Under the microscope, each living cell showed a nucleus surrounded by a thin membrane.",
+    "sense": "the smallest structural unit of a living organism"
+  },
+  {
+    "word": "row",
+    "context": "They sat in the front row of chairs in the theater, closest to the stage.",
+    "sense": "a line of seats arranged side by side"
+  },
+  {
+    "word": "kind",
+    "context": "What kind of fruit would you like, an apple or a pear?",
+    "sense": "a type or category of thing"
+  },
+  {
+    "word": "mean",
+    "context": "In mathematics, the mean of 2, 4, and 6 is 4, because that is their average.",
+    "sense": "the arithmetic average of a set of numbers"
+  },
+  {
+    "word": "board",
+    "context": "He nailed a long wooden board across the fence as a replacement plank.",
+    "sense": "a long flat piece of wood"
+  },
+  {
+    "word": "mug",
+    "context": "The mug was clearly visible on the poster.",
+    "sense": "a cup with a handle for hot drinks"
+  },
+  {
+    "word": "story",
+    "context": "The children listened to a bedtime story about a dragon and a brave knight.",
+    "sense": "a narrative tale of real or imagined events"
+  },
+  {
+    "word": "plane",
+    "context": "The plane took off from the airport with two hundred passengers aboard the aircraft.",
+    "sense": "an aircraft with wings"
+  },
+  {
+    "word": "fair",
+    "context": "At the county fair, visitors rode the Ferris wheel and judged the prize livestock.",
+    "sense": "a public exhibition with rides and competitions"
+  },
+  {
+    "word": "ground",
+    "context": "The apple fell to the ground and landed in the muddy soil beneath the tree.",
+    "sense": "the surface of the earth"
+  },
+  {
+    "word": "sound",
+    "context": "The loud sound of the ringing bell could be heard across the whole village.",
+    "sense": "a noise that can be heard"
+  },
+  {
+    "word": "store",
+    "context": "She bought milk and bread at the grocery store and paid at the checkout.",
+    "sense": "a retail shop where goods are sold"
+  },
+  {
+    "word": "plant",
+    "context": "The power plant generates electricity with turbines that supply the whole city.",
+    "sense": "an industrial factory or works"
+  },
+  {
+    "word": "trip",
+    "context": "Their trip to the mountains lasted a week, with a journey planned for each day.",
+    "sense": "a journey to a place and back"
+  },
+  {
+    "word": "arm",
+    "context": "She raised her arm above her shoulder and waved her hand at the crowd.",
+    "sense": "the limb extending from the shoulder to the hand"
+  },
+  {
+    "word": "head",
+    "context": "He wore a hat on his head to protect his eyes and ears from the cold.",
+    "sense": "the part of the body containing the brain, eyes, and ears"
+  },
+  {
+    "word": "shell",
+    "context": "She opened a shell in the terminal and typed a command to list the files.",
+    "sense": "the hard outer covering of a mollusk"
+  },
+  {
+    "word": "volume",
+    "context": "He turned the volume up so the music from the speakers sounded louder.",
+    "sense": "the loudness of a sound"
+  },
+  {
+    "word": "capital",
+    "context": "Paris is the capital of France, the city where its government is seated.",
+    "sense": "the city where a country's government is located"
+  },
+  {
+    "word": "subject",
+    "context": "The subject of today's lecture is climate change, the topic we will discuss for an hour.",
+    "sense": "the topic being discussed or studied"
+  },
+  {
+    "word": "object",
+    "context": "The object on the table was a small wooden box that she picked up and opened.",
+    "sense": "a physical thing that can be seen or touched"
+  },
+  {
+    "word": "present",
+    "context": "She wrapped the birthday present in colored paper and tied it with a ribbon as a gift.",
+    "sense": "a gift given to someone"
+  },
+  {
+    "word": "content",
+    "context": "The content of the article explained the topic in several detailed paragraphs of text.",
+    "sense": "the material contained in a text"
+  },
+  {
+    "word": "minute",
+    "context": "Wait one minute while the timer counts down sixty seconds.",
+    "sense": "a unit of time equal to sixty seconds"
+  },
+  {
+    "word": "glasses",
+    "context": "The glasses were left on the table after dinner.",
+    "sense": "eyewear worn to correct vision"
+  },
+  {
+    "word": "wind",
+    "context": "A strong wind blew through the trees, scattering leaves in sudden gusts of air.",
+    "sense": "moving air"
+  },
+  {
+    "word": "tear",
+    "context": "A tear rolled down her cheek as she cried, dropping from her eye.",
+    "sense": "a drop of liquid from the eye when crying"
+  },
+  {
+    "word": "lead",
+    "context": "The old pipes were made of lead, a heavy and toxic gray metal.",
+    "sense": "a heavy toxic metallic element"
+  },
+  {
+    "word": "sow",
+    "context": "In spring, farmers sow seeds in neat rows of soil so crops will grow.",
+    "sense": "to plant seeds in the ground"
+  },
+  {
+    "word": "bass",
+    "context": "He caught a bass in the lake while fishing, reeling the freshwater fish in on his hook.",
+    "sense": "a freshwater fish caught for food or sport"
+  },
+  {
+    "word": "desert",
+    "context": "Cacti grow in the desert, a dry sandy region that receives very little rain.",
+    "sense": "a dry region with little rainfall"
+  },
+  {
+    "word": "entrance",
+    "context": "Visitors climbed the steps to the front entrance of the building and passed through its main door.",
+    "sense": "a doorway or opening for entering a building"
+  },
+  {
+    "word": "contract",
+    "context": "The metal will contract as it cools, becoming noticeably smaller.",
+    "sense": "a legally binding agreement between parties"
+  },
+  {
+    "word": "conduct",
+    "context": "She raised her baton to conduct the orchestra through the symphony, directing every musician.",
+    "sense": "to direct the performance of an orchestra"
+  },
+  {
+    "word": "produce",
+    "context": "In the produce aisle of the grocery store, fresh apples and lettuce were stacked in bins.",
+    "sense": "fresh fruits and vegetables sold as food"
+  },
+  {
+    "word": "address",
+    "context": "Write your home address on the envelope, including your street and city, so the mail can reach you.",
+    "sense": "the location where a person lives for mail delivery"
+  },
+  {
+    "word": "record",
+    "context": "He placed the vinyl record on the turntable and played the song on the disc.",
+    "sense": "a vinyl disc storing recorded music"
+  },
+  {
+    "word": "coach",
+    "context": "The coach was waiting outside.",
+    "sense": "a person who trains a sports team"
+  },
+  {
+    "word": "novel",
+    "context": "She read the novel over several evenings, following its fictional characters through thirty chapters of the long book.",
+    "sense": "a long fictional book"
+  },
+  {
+    "word": "grave",
+    "context": "They laid flowers on the grave in the cemetery, beside the stone headstone marking the burial place.",
+    "sense": "a place in the ground where a body is buried"
+  }
+]

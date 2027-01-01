@@ -1,0 +1,602 @@
+[
+  {
+    "word": "proof",
+    "context": "The editor marked corrections on the proof, the test print, before the book went to press.",
+    "sense": "a test print made for checking and correction",
+    "gold": "decide"
+  },
+  {
+    "word": "date",
+    "context": "not teh fruit lol, check teh date on teh calendar, its friday",
+    "sense": "a particular day shown on a calendar",
+    "gold": "decide"
+  },
+  {
+    "word": "press",
+    "context": "The printing press rolled ink onto sheet after sheet of paper.",
+    "sense": "a machine for printing",
+    "gold": "decide"
+  },
+  {
+    "word": "type",
+    "context": "What type of tree is that, an oak or a maple?",
+    "sense": "printed characters or the metal pieces that print them",
+    "gold": "hold"
+  },
+  {
+    "word": "bolt",
+    "context": "The frightened horse bolted from the gate and galloped across the field.",
+    "sense": "run away suddenly",
+    "gold": "decide"
+  },
+  {
+    "word": "queen",
+    "context": "The queen waved from the palace balcony to the crowd below.",
+    "sense": "the egg-laying female bee of a colony",
+    "gold": "hold"
+  },
+  {
+    "word": "shower",
+    "context": "She took a hot shower in the bathroom before breakfast.",
+    "sense": "a short period of rain",
+    "gold": "hold"
+  },
+  {
+    "word": "fair",
+    "context": "The judge was fair, weighing both sides' evidence by exactly the same standard.",
+    "sense": "just and impartial",
+    "gold": "decide"
+  },
+  {
+    "word": "watch",
+    "context": "we watch tv every friday nite, popcorn and all",
+    "sense": "a small timepiece worn on the wrist",
+    "gold": "hold"
+  },
+  {
+    "word": "crown",
+    "context": "The dentist fitted a porcelain crown over the cracked molar to protect it.",
+    "sense": "an artificial cap covering a damaged tooth",
+    "gold": "decide"
+  },
+  {
+    "word": "dust",
+    "context": "He dusted the shelves with a cloth until every trace of grey powder was gone.",
+    "sense": "remove dust from a surface",
+    "gold": "decide"
+  },
+  {
+    "word": "park",
+    "context": "kids were playing on teh grass in teh park near teh swings",
+    "sense": "leave a vehicle in a place for a time",
+    "gold": "hold"
+  },
+  {
+    "word": "filling",
+    "context": "She spread raspberry filling between the layers of the cake.",
+    "sense": "material placed in a drilled tooth cavity",
+    "gold": "hold"
+  },
+  {
+    "word": "comb",
+    "context": "Bees capped the honeycomb cells with wax once the honey was ripe.",
+    "sense": "the wax structure of hexagonal cells made by bees",
+    "gold": "decide"
+  },
+  {
+    "word": "bridge",
+    "context": "Her dental bridge spans the gap, anchored to the teeth either side of the missing one.",
+    "sense": "a fixed replacement for missing teeth anchored to neighbouring teeth",
+    "gold": "decide"
+  },
+  {
+    "word": "sanction",
+    "context": "The council sanctioned the parade, officially permitting it to use the main street.",
+    "sense": "officially approve or permit",
+    "gold": "decide"
+  },
+  {
+    "word": "chain",
+    "context": "He oiled the bicycle chain so it ran smoothly over the sprockets.",
+    "sense": "the loop of links driving a bicycle's rear wheel",
+    "gold": "decide"
+  },
+  {
+    "word": "screen",
+    "context": "Recruiters screen hundreds of applicants and reject most before any interview.",
+    "sense": "show a film publicly",
+    "gold": "hold"
+  },
+  {
+    "word": "queen",
+    "context": "The queen bee moved across the comb laying eggs in cell after cell.",
+    "sense": "the egg-laying female bee of a colony",
+    "gold": "decide"
+  },
+  {
+    "word": "cleave",
+    "context": "She cleaved to her grandmother's traditions, holding to them through every change.",
+    "sense": "stick firmly to or remain loyal to",
+    "gold": "decide"
+  },
+  {
+    "word": "trim",
+    "context": "They trimmed the Christmas tree with tinsel, lights, and glass ornaments.",
+    "sense": "cut away excess to neaten",
+    "gold": "hold"
+  },
+  {
+    "word": "park",
+    "context": "gonna park teh car by teh curb, brb in 2 mins",
+    "sense": "leave a vehicle in a place for a time",
+    "gold": "decide"
+  },
+  {
+    "word": "fly",
+    "context": "it involved a fly, apparently, that is literally all he told me",
+    "sense": "a small winged insect",
+    "gold": "hold"
+  },
+  {
+    "word": "spring",
+    "context": "In spring, the orchard blossomed and the days grew longer.",
+    "sense": "a coiled metal device that returns to shape after compression",
+    "gold": "hold"
+  },
+  {
+    "word": "bright",
+    "context": "The bright student solved the puzzle in minutes while everyone else was still reading it.",
+    "sense": "intelligent and quick to understand",
+    "gold": "decide"
+  },
+  {
+    "word": "crane",
+    "context": "The construction crane lifted steel beams to the top of the unfinished tower.",
+    "sense": "a tall wading bird with a long neck and legs",
+    "gold": "hold"
+  },
+  {
+    "word": "filling",
+    "context": "The dentist drilled out the decay and placed a filling in the cavity.",
+    "sense": "material placed in a drilled tooth cavity",
+    "gold": "decide"
+  },
+  {
+    "word": "cold",
+    "context": "The cold wind off the lake made her fingers numb within minutes.",
+    "sense": "distant and unfriendly in manner",
+    "gold": "hold"
+  },
+  {
+    "word": "type",
+    "context": "type ur password again, caps lock was on teh whole time",
+    "sense": "write using a keyboard",
+    "gold": "decide"
+  },
+  {
+    "word": "light",
+    "context": "turn teh light on, teh lamp, its pitch dark in here",
+    "sense": "not heavy",
+    "gold": "hold"
+  },
+  {
+    "word": "novel",
+    "context": "She read a long novel about a sea captain and finished it in a week.",
+    "sense": "new and previously untried",
+    "gold": "hold"
+  },
+  {
+    "word": "right",
+    "context": "ur right lol, ur answer matches teh answer key exactly",
+    "sense": "correct",
+    "gold": "decide"
+  },
+  {
+    "word": "novel",
+    "context": "Their novel approach had never been tried before and surprised the whole team.",
+    "sense": "new and previously untried",
+    "gold": "decide"
+  },
+  {
+    "word": "fly",
+    "context": "gross, a fly landed on my soup, wings buzzing",
+    "sense": "a small winged insect",
+    "gold": "decide"
+  },
+  {
+    "word": "fine",
+    "context": "im fine, no worries!! feeling totally ok today",
+    "sense": "well or satisfactory",
+    "gold": "decide"
+  },
+  {
+    "word": "trim",
+    "context": "She trimmed the hedge, cutting away the uneven branches sticking out.",
+    "sense": "cut away excess to neaten",
+    "gold": "decide"
+  },
+  {
+    "word": "bat",
+    "context": "lol teh bat flew outta teh cave at dusk, wings flapping everywhere",
+    "sense": "a flying mammal active at night",
+    "gold": "decide"
+  },
+  {
+    "word": "chain",
+    "context": "She wore a silver chain around her neck with a small pendant.",
+    "sense": "the loop of links driving a bicycle's rear wheel",
+    "gold": "hold"
+  },
+  {
+    "word": "letter",
+    "context": "not mail lol, teh letter B is teh second one in teh alphabet",
+    "sense": "a character of the alphabet",
+    "gold": "decide"
+  },
+  {
+    "word": "mean",
+    "context": "dont be mean, that comment was just cruel and unkind",
+    "sense": "intend to convey or signify",
+    "gold": "hold"
+  },
+  {
+    "word": "match",
+    "context": "she mentioned teh match earlier, idk, that was all she said",
+    "sense": "a sporting contest",
+    "gold": "hold"
+  },
+  {
+    "word": "type",
+    "context": "what type of music do u like, rock or jazz or what",
+    "sense": "write using a keyboard",
+    "gold": "hold"
+  },
+  {
+    "word": "pitch",
+    "context": "The pitcher will pitch the ball toward the batter in the next inning.",
+    "sense": "throw a ball toward a batter",
+    "gold": "decide"
+  },
+  {
+    "word": "column",
+    "context": "A marble column supported the temple roof at each corner of the porch.",
+    "sense": "a vertical pillar supporting a structure",
+    "gold": "decide"
+  },
+  {
+    "word": "depression",
+    "context": "His depression left him feeling hopeless and unable to enjoy anything.",
+    "sense": "an area of low atmospheric pressure",
+    "gold": "hold"
+  },
+  {
+    "word": "watch",
+    "context": "ignore teh tv, he checked teh watch on his wrist and said we r late",
+    "sense": "a small timepiece worn on the wrist",
+    "gold": "decide"
+  },
+  {
+    "word": "bark",
+    "context": "The oak's bark was rough and deeply furrowed, protecting the trunk beneath.",
+    "sense": "the outer covering of a tree trunk",
+    "gold": "decide"
+  },
+  {
+    "word": "bat",
+    "context": "he swung teh bat and hit teh baseball over teh fence lol",
+    "sense": "a flying mammal active at night",
+    "gold": "hold"
+  },
+  {
+    "word": "address",
+    "context": "she will address teh crowd at teh rally 2nite, mic in hand",
+    "sense": "speak formally to an audience",
+    "gold": "decide"
+  },
+  {
+    "word": "sanction",
+    "context": "The league will sanction the player with a fine and a three-match ban for cheating.",
+    "sense": "officially approve or permit",
+    "gold": "hold"
+  },
+  {
+    "word": "spoke",
+    "context": "A broken spoke made the bicycle wheel wobble as it turned.",
+    "sense": "a rod connecting a wheel's hub to its rim",
+    "gold": "decide"
+  },
+  {
+    "word": "seal",
+    "context": "A seal hauled itself onto the rocks and basked beside the harbour.",
+    "sense": "close something tightly or securely",
+    "gold": "hold"
+  },
+  {
+    "word": "arch",
+    "context": "A stone arch spanned the doorway, carrying the wall above it.",
+    "sense": "a curved structure spanning an opening and supporting weight above",
+    "gold": "decide"
+  },
+  {
+    "word": "press",
+    "context": "Press the button firmly and the lift will come.",
+    "sense": "a machine for printing",
+    "gold": "hold"
+  },
+  {
+    "word": "date",
+    "context": "she ate a sweet date, teh dried fruit, with her tea",
+    "sense": "a particular day shown on a calendar",
+    "gold": "hold"
+  },
+  {
+    "word": "dust",
+    "context": "Farmers dusted the crops with insecticide powder to kill the beetles.",
+    "sense": "remove dust from a surface",
+    "gold": "hold"
+  },
+  {
+    "word": "light",
+    "context": "this box is light af, i can lift it with one hand, not heavy at all",
+    "sense": "not heavy",
+    "gold": "decide"
+  },
+  {
+    "word": "bill",
+    "context": "teh bill came, 40 dollars for pizza, pay up everyone",
+    "sense": "a statement of money owed",
+    "gold": "decide"
+  },
+  {
+    "word": "comb",
+    "context": "She ran a comb through her wet hair to untangle it.",
+    "sense": "the wax structure of hexagonal cells made by bees",
+    "gold": "hold"
+  },
+  {
+    "word": "bridge",
+    "context": "Cars crossed the river on a steel bridge high above the water.",
+    "sense": "a fixed replacement for missing teeth anchored to neighbouring teeth",
+    "gold": "hold"
+  },
+  {
+    "word": "bark",
+    "context": "The dog's bark woke the neighbours at three in the morning.",
+    "sense": "the outer covering of a tree trunk",
+    "gold": "hold"
+  },
+  {
+    "word": "match",
+    "context": "teh match ended 2-1 and teh fans went wild cheering",
+    "sense": "a sporting contest",
+    "gold": "decide"
+  },
+  {
+    "word": "root",
+    "context": "Investigators traced the failure to its root: a single faulty valve that started the chain.",
+    "sense": "the underlying cause of something",
+    "gold": "decide"
+  },
+  {
+    "word": "depression",
+    "context": "An Atlantic depression brought low pressure, cloud, and rain to the coast.",
+    "sense": "an area of low atmospheric pressure",
+    "gold": "decide"
+  },
+  {
+    "word": "drone",
+    "context": "A drone, a male bee, has no sting and does not gather nectar.",
+    "sense": "a male bee",
+    "gold": "decide"
+  },
+  {
+    "word": "bill",
+    "context": "teh duck dipped its bill, its beak, into teh pond",
+    "sense": "a statement of money owed",
+    "gold": "hold"
+  },
+  {
+    "word": "spring",
+    "context": "The mattress spring coiled tightly and pushed back when he pressed it down.",
+    "sense": "a coiled metal device that returns to shape after compression",
+    "gold": "decide"
+  },
+  {
+    "word": "root",
+    "context": "The tree's root spread underground, drawing water from the soil.",
+    "sense": "the underlying cause of something",
+    "gold": "hold"
+  },
+  {
+    "word": "left",
+    "context": "he left alredy, his train pulled out an hour ago",
+    "sense": "departed from a place",
+    "gold": "decide"
+  },
+  {
+    "word": "gear",
+    "context": "He said something about the gear, but gave no further detail at all.",
+    "sense": "the mechanism of sprockets and chain that sets a bicycle's pedalling ratio",
+    "gold": "hold"
+  },
+  {
+    "word": "screen",
+    "context": "The cinema will screen the documentary tonight for a paying audience.",
+    "sense": "show a film publicly",
+    "gold": "decide"
+  },
+  {
+    "word": "front",
+    "context": "They painted the front of the house, the side facing the street.",
+    "sense": "a boundary between two air masses",
+    "gold": "hold"
+  },
+  {
+    "word": "letter",
+    "context": "she mailed a long letter to her friend overseas yesterday",
+    "sense": "a character of the alphabet",
+    "gold": "hold"
+  },
+  {
+    "word": "sink",
+    "context": "teh boat started to sink fast, water rushing over teh deck!!",
+    "sense": "go down below the surface of water",
+    "gold": "decide"
+  },
+  {
+    "word": "bright",
+    "context": "The bright lamp hurt his eyes when he switched it on in the dark room.",
+    "sense": "intelligent and quick to understand",
+    "gold": "hold"
+  },
+  {
+    "word": "left",
+    "context": "she writes with her left hand, teh one on that side",
+    "sense": "departed from a place",
+    "gold": "hold"
+  },
+  {
+    "word": "cold",
+    "context": "His cold reply shut down the conversation; there was no warmth or friendliness in it at all.",
+    "sense": "distant and unfriendly in manner",
+    "gold": "decide"
+  },
+  {
+    "word": "vault",
+    "context": "The gymnast will vault over the horse and land on the mat.",
+    "sense": "an arched ceiling or roof structure",
+    "gold": "hold"
+  },
+  {
+    "word": "mean",
+    "context": "wait what do u mean by that?? explain pls, i dont get it",
+    "sense": "intend to convey or signify",
+    "gold": "decide"
+  },
+  {
+    "word": "seal",
+    "context": "She licked the envelope flap and pressed it down to seal the letter inside.",
+    "sense": "close something tightly or securely",
+    "gold": "decide"
+  },
+  {
+    "word": "cleave",
+    "context": "The axe cleaved the log cleanly into two halves with one blow.",
+    "sense": "stick firmly to or remain loyal to",
+    "gold": "hold"
+  },
+  {
+    "word": "bolt",
+    "context": "She slid the bolt across the door so nobody could open it from outside.",
+    "sense": "run away suddenly",
+    "gold": "hold"
+  },
+  {
+    "word": "column",
+    "context": "She writes a weekly column in the newspaper about gardening.",
+    "sense": "a vertical pillar supporting a structure",
+    "gold": "hold"
+  },
+  {
+    "word": "fine",
+    "context": "he paid a fine of 200 dollars for speeding thru town",
+    "sense": "well or satisfactory",
+    "gold": "hold"
+  },
+  {
+    "word": "drone",
+    "context": "The camera drone hovered over the field filming from above.",
+    "sense": "a male bee",
+    "gold": "hold"
+  },
+  {
+    "word": "right",
+    "context": "turn right at teh corner, then go straight two blocks",
+    "sense": "correct",
+    "gold": "hold"
+  },
+  {
+    "word": "spoke",
+    "context": "She spoke quietly so the baby would not wake.",
+    "sense": "a rod connecting a wheel's hub to its rim",
+    "gold": "hold"
+  },
+  {
+    "word": "address",
+    "context": "write ur home address on teh form, street and postcode pls",
+    "sense": "speak formally to an audience",
+    "gold": "hold"
+  },
+  {
+    "word": "arch",
+    "context": "The cat would arch its back and hiss at the dog.",
+    "sense": "a curved structure spanning an opening and supporting weight above",
+    "gold": "hold"
+  },
+  {
+    "word": "pitch",
+    "context": "Workers coated the roof timbers with black pitch to waterproof them.",
+    "sense": "throw a ball toward a batter",
+    "gold": "hold"
+  },
+  {
+    "word": "organ",
+    "context": "The cathedral organ filled the hall as the player pressed the keys and pedals.",
+    "sense": "a large keyboard wind instrument",
+    "gold": "decide"
+  },
+  {
+    "word": "front",
+    "context": "A cold front swept in, and temperatures dropped sharply behind the boundary between the air masses.",
+    "sense": "a boundary between two air masses",
+    "gold": "decide"
+  },
+  {
+    "word": "point",
+    "context": "ouch, teh point of teh needle pricked my finger",
+    "sense": "the sharp tip of something",
+    "gold": "decide"
+  },
+  {
+    "word": "fair",
+    "context": "Children rode the carousel and ate candyfloss at the county fair.",
+    "sense": "just and impartial",
+    "gold": "hold"
+  },
+  {
+    "word": "crane",
+    "context": "A crane stood in the shallow wetland, folding its long neck as it watched for fish.",
+    "sense": "a tall wading bird with a long neck and legs",
+    "gold": "decide"
+  },
+  {
+    "word": "type",
+    "context": "The printer set the page in movable type, arranging each metal letter by hand.",
+    "sense": "printed characters or the metal pieces that print them",
+    "gold": "decide"
+  },
+  {
+    "word": "point",
+    "context": "whats teh point of doing this if nobody even cares??",
+    "sense": "the sharp tip of something",
+    "gold": "hold"
+  },
+  {
+    "word": "shower",
+    "context": "A brief shower passed over the hills, then sunshine returned within the hour.",
+    "sense": "a short period of rain",
+    "gold": "decide"
+  },
+  {
+    "word": "organ",
+    "context": "The liver is an organ that filters substances from the blood.",
+    "sense": "a large keyboard wind instrument",
+    "gold": "hold"
+  },
+  {
+    "word": "crown",
+    "context": "The king wore a gold crown set with rubies at the coronation.",
+    "sense": "an artificial cap covering a damaged tooth",
+    "gold": "hold"
+  }
+]

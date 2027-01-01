@@ -1,0 +1,602 @@
+[
+  {
+    "word": "focus",
+    "context": "The focus of the meeting was the budget, not staffing.",
+    "sense": "sharpness of a photographic image",
+    "gold": "hold"
+  },
+  {
+    "word": "crane",
+    "context": "omg a crane just landed in teh marsh, long legs an all, not teh building site kind",
+    "sense": "tall wading bird",
+    "gold": "decide"
+  },
+  {
+    "word": "exposure",
+    "context": "Prolonged exposure to loud noise damaged his hearing.",
+    "sense": "camera exposure to light",
+    "gold": "hold"
+  },
+  {
+    "word": "vein",
+    "context": "A blue vein stood out on the back of his hand.",
+    "sense": "narrow mineral deposit in rock",
+    "gold": "hold"
+  },
+  {
+    "word": "clip",
+    "context": "Use scissors to clip the loose thread from the sleeve.",
+    "sense": "cut off",
+    "gold": "decide"
+  },
+  {
+    "word": "joint",
+    "context": "The carpenter cut a dovetail joint to lock the drawer sides together.",
+    "sense": "connection between pieces of wood",
+    "gold": "decide"
+  },
+  {
+    "word": "fault",
+    "context": "It was my fault that we missed the bus; I overslept.",
+    "sense": "fracture in rock along which movement occurs",
+    "gold": "hold"
+  },
+  {
+    "word": "neck",
+    "context": "She gripped the neck of the bottle just below the cap.",
+    "sense": "narrow top part of a bottle",
+    "gold": "decide"
+  },
+  {
+    "word": "match",
+    "context": "strike a match an light teh candle, quick",
+    "sense": "sports contest",
+    "gold": "hold"
+  },
+  {
+    "word": "fault",
+    "context": "The fault in the rock shifted during the earthquake, displacing the layers on either side.",
+    "sense": "fracture in rock along which movement occurs",
+    "gold": "decide"
+  },
+  {
+    "word": "seed",
+    "context": "In April they seed the field with wheat, scattering grain across the soil.",
+    "sense": "plant seeds",
+    "gold": "decide"
+  },
+  {
+    "word": "bark",
+    "context": "teh dog gave a loud bark at teh postman, scared me tbh",
+    "sense": "outer covering of a tree",
+    "gold": "hold"
+  },
+  {
+    "word": "focus",
+    "context": "Adjust the lens focus until the subject's eyes look sharp in the photo.",
+    "sense": "sharpness of a photographic image",
+    "gold": "decide"
+  },
+  {
+    "word": "principal",
+    "context": "She repaid part of the principal, reducing the original loan amount she owed.",
+    "sense": "original amount borrowed",
+    "gold": "decide"
+  },
+  {
+    "word": "vein",
+    "context": "Miners followed a vein of quartz through the granite.",
+    "sense": "narrow mineral deposit in rock",
+    "gold": "decide"
+  },
+  {
+    "word": "cleave",
+    "context": "With one swing, the axe would cleave the log into two halves.",
+    "sense": "split apart",
+    "gold": "decide"
+  },
+  {
+    "word": "plane",
+    "context": "The plane landed safely despite strong crosswinds.",
+    "sense": "wood-smoothing tool",
+    "gold": "hold"
+  },
+  {
+    "word": "bolt",
+    "context": "Bolt the door shut before you go to bed.",
+    "sense": "run away suddenly",
+    "gold": "hold"
+  },
+  {
+    "word": "plane",
+    "context": "He used a plane to shave thin curls of wood from the door edge.",
+    "sense": "wood-smoothing tool",
+    "gold": "decide"
+  },
+  {
+    "word": "dust",
+    "context": "She used a cloth to dust the shelves, wiping away every grey film.",
+    "sense": "remove dust from a surface",
+    "gold": "decide"
+  },
+  {
+    "word": "trim",
+    "context": "They will trim the Christmas tree with tinsel and glass baubles.",
+    "sense": "cut a small amount off",
+    "gold": "hold"
+  },
+  {
+    "word": "spring",
+    "context": "teh matress spring is poking thru again, metal coil rite in my back",
+    "sense": "metal coil",
+    "gold": "decide"
+  },
+  {
+    "word": "seal",
+    "context": "she mentioned a seal earlier, dunno what she meant tbh",
+    "sense": "sea animal with flippers",
+    "gold": "hold"
+  },
+  {
+    "word": "arm",
+    "context": "She raised her arm and waved at the train.",
+    "sense": "side support of a chair",
+    "gold": "hold"
+  },
+  {
+    "word": "head",
+    "context": "As head of the department, she approves every budget.",
+    "sense": "leader of an organisation or department",
+    "gold": "decide"
+  },
+  {
+    "word": "sanction",
+    "context": "The league decided to sanction the club by deducting ten points for cheating.",
+    "sense": "approve officially",
+    "gold": "hold"
+  },
+  {
+    "word": "frame",
+    "context": "She moved closer to frame the lighthouse against the sunset in her photograph.",
+    "sense": "compose an image in the viewfinder",
+    "gold": "decide"
+  },
+  {
+    "word": "screen",
+    "context": "The cinema will screen the documentary at seven tonight.",
+    "sense": "shield or hide",
+    "gold": "hold"
+  },
+  {
+    "word": "light",
+    "context": "this bag is super light, i can carry it with one finger lol",
+    "sense": "not heavy",
+    "gold": "decide"
+  },
+  {
+    "word": "ring",
+    "context": "give me a ring later, call me after dinner yeah",
+    "sense": "finger jewellery",
+    "gold": "hold"
+  },
+  {
+    "word": "eye",
+    "context": "Dust blew into her eye and made it water.",
+    "sense": "hole in a needle",
+    "gold": "hold"
+  },
+  {
+    "word": "fair",
+    "context": "teh ref was fair, both teams got teh same calls",
+    "sense": "just and equitable",
+    "gold": "decide"
+  },
+  {
+    "word": "eye",
+    "context": "The thread passed through the eye of the needle on her first try.",
+    "sense": "hole in a needle",
+    "gold": "decide"
+  },
+  {
+    "word": "bat",
+    "context": "nah he grabbed teh bat an smashed teh ball over teh fence",
+    "sense": "flying mammal",
+    "gold": "hold"
+  },
+  {
+    "word": "present",
+    "context": "wrap teh present quick, its her birthday in an hour",
+    "sense": "gift",
+    "gold": "decide"
+  },
+  {
+    "word": "trim",
+    "context": "He asked the barber to trim his beard, taking a little off the edges.",
+    "sense": "cut a small amount off",
+    "gold": "decide"
+  },
+  {
+    "word": "bat",
+    "context": "lol teh bat flew outta teh cave at dusk, wings flapping everywhere",
+    "sense": "flying mammal",
+    "gold": "decide"
+  },
+  {
+    "word": "joint",
+    "context": "His knee joint ached after the long run.",
+    "sense": "connection between pieces of wood",
+    "gold": "hold"
+  },
+  {
+    "word": "current",
+    "context": "in teh current situation rite now, nobody knows whats next",
+    "sense": "happening now",
+    "gold": "decide"
+  },
+  {
+    "word": "fair",
+    "context": "we went on teh rides at teh fair, candyfloss everywhere lol",
+    "sense": "just and equitable",
+    "gold": "hold"
+  },
+  {
+    "word": "fan",
+    "context": "turn teh fan on, its boiling in here lol",
+    "sense": "person who admires a team or celebrity",
+    "gold": "hold"
+  },
+  {
+    "word": "point",
+    "context": "whats teh point of doing it if nobody cares lol",
+    "sense": "sharp tip",
+    "gold": "hold"
+  },
+  {
+    "word": "wave",
+    "context": "A wave of relief swept through the crowd when the verdict was read.",
+    "sense": "sudden surge of feeling",
+    "gold": "decide"
+  },
+  {
+    "word": "graft",
+    "context": "The official was jailed for graft after taking bribes for contracts.",
+    "sense": "join plant tissue onto another plant",
+    "gold": "hold"
+  },
+  {
+    "word": "switch",
+    "context": "The switch diverted the train from the main line onto the siding.",
+    "sense": "movable rails that direct a train between tracks",
+    "gold": "decide"
+  },
+  {
+    "word": "bark",
+    "context": "dont touch teh tree bark, its rough an covered in moss lol",
+    "sense": "outer covering of a tree",
+    "gold": "decide"
+  },
+  {
+    "word": "foot",
+    "context": "They camped at the foot of the mountain before starting the climb.",
+    "sense": "base of a mountain",
+    "gold": "decide"
+  },
+  {
+    "word": "crane",
+    "context": "teh crane lifted teh steel beams up to teh roof of teh building site",
+    "sense": "tall wading bird",
+    "gold": "hold"
+  },
+  {
+    "word": "point",
+    "context": "careful, teh point of teh knife is mega sharp",
+    "sense": "sharp tip",
+    "gold": "decide"
+  },
+  {
+    "word": "cleave",
+    "context": "In the old vow, he promised to cleave to his wife through every hardship.",
+    "sense": "split apart",
+    "gold": "hold"
+  },
+  {
+    "word": "level",
+    "context": "Her office is on the third level of the building.",
+    "sense": "tool for checking whether a surface is horizontal",
+    "gold": "hold"
+  },
+  {
+    "word": "shoulder",
+    "context": "The bag strap dug into her shoulder as she carried it.",
+    "sense": "edge strip beside a road",
+    "gold": "hold"
+  },
+  {
+    "word": "capital",
+    "context": "Paris is the capital of France.",
+    "sense": "money or assets used for a business",
+    "gold": "hold"
+  },
+  {
+    "word": "frame",
+    "context": "The wooden frame around the painting was gilded.",
+    "sense": "compose an image in the viewfinder",
+    "gold": "hold"
+  },
+  {
+    "word": "spring",
+    "context": "spring is here finally, flowers everywhere an warmer days lol",
+    "sense": "metal coil",
+    "gold": "hold"
+  },
+  {
+    "word": "seed",
+    "context": "First seed the peppers, scooping out all the pips before chopping them.",
+    "sense": "plant seeds",
+    "gold": "hold"
+  },
+  {
+    "word": "match",
+    "context": "we won teh match 3-0, best game all season tbh",
+    "sense": "sports contest",
+    "gold": "decide"
+  },
+  {
+    "word": "charge",
+    "context": "theres a £5 charge for delivery, check teh reciept",
+    "sense": "fee charged for something",
+    "gold": "decide"
+  },
+  {
+    "word": "capital",
+    "context": "The company raised capital by selling shares to fund its expansion.",
+    "sense": "money or assets used for a business",
+    "gold": "decide"
+  },
+  {
+    "word": "exposure",
+    "context": "A longer exposure let more light reach the sensor, brightening the night photograph.",
+    "sense": "camera exposure to light",
+    "gold": "decide"
+  },
+  {
+    "word": "foot",
+    "context": "He stubbed his foot on the table leg and hopped in pain.",
+    "sense": "base of a mountain",
+    "gold": "hold"
+  },
+  {
+    "word": "park",
+    "context": "just park teh car over there by teh shop, engine off",
+    "sense": "leave a vehicle somewhere",
+    "gold": "decide"
+  },
+  {
+    "word": "mouth",
+    "context": "At the mouth of the river, fresh water poured into the sea.",
+    "sense": "opening where a river enters the sea",
+    "gold": "decide"
+  },
+  {
+    "word": "plot",
+    "context": "Each allotment plot is marked by a low fence, with rows of beans inside.",
+    "sense": "small piece of land for gardening",
+    "gold": "decide"
+  },
+  {
+    "word": "level",
+    "context": "Place the level on the shelf to check whether it is perfectly horizontal.",
+    "sense": "tool for checking whether a surface is horizontal",
+    "gold": "decide"
+  },
+  {
+    "word": "current",
+    "context": "teh river current dragged teh boat downstream fast lol",
+    "sense": "happening now",
+    "gold": "hold"
+  },
+  {
+    "word": "arm",
+    "context": "He rested his elbow on the arm of the chair.",
+    "sense": "side support of a chair",
+    "gold": "decide"
+  },
+  {
+    "word": "mouth",
+    "context": "She opened her mouth and took a bite of the apple.",
+    "sense": "opening where a river enters the sea",
+    "gold": "hold"
+  },
+  {
+    "word": "novel",
+    "context": "im halfway thru teh novel, chapter nine is wild",
+    "sense": "long fictional book",
+    "gold": "decide"
+  },
+  {
+    "word": "principal",
+    "context": "The school principal addressed the students at assembly.",
+    "sense": "original amount borrowed",
+    "gold": "hold"
+  },
+  {
+    "word": "bolt",
+    "context": "Startled by the thunder, the horse began to bolt across the field.",
+    "sense": "run away suddenly",
+    "gold": "decide"
+  },
+  {
+    "word": "graft",
+    "context": "They graft a branch from a sweet apple tree onto hardy rootstock.",
+    "sense": "join plant tissue onto another plant",
+    "gold": "decide"
+  },
+  {
+    "word": "park",
+    "context": "kids were playing on teh swings in teh park all afternoon",
+    "sense": "leave a vehicle somewhere",
+    "gold": "hold"
+  },
+  {
+    "word": "wave",
+    "context": "wave at ur mum from teh train window, not like an ocean wave lol",
+    "sense": "move a hand in greeting",
+    "gold": "decide"
+  },
+  {
+    "word": "head",
+    "context": "The beer was poured with a thick creamy head of foam.",
+    "sense": "leader of an organisation or department",
+    "gold": "hold"
+  },
+  {
+    "word": "present",
+    "context": "everyone was present in class today, nobody absent lol",
+    "sense": "gift",
+    "gold": "hold"
+  },
+  {
+    "word": "screen",
+    "context": "A row of trees will screen the house from the road, hiding it from view.",
+    "sense": "shield or hide",
+    "gold": "decide"
+  },
+  {
+    "word": "switch",
+    "context": "Flick the switch to turn off the kitchen light.",
+    "sense": "movable rails that direct a train between tracks",
+    "gold": "hold"
+  },
+  {
+    "word": "ring",
+    "context": "she said yes!! teh ring fits her finger perfect",
+    "sense": "finger jewellery",
+    "gold": "decide"
+  },
+  {
+    "word": "shoulder",
+    "context": "The driver pulled onto the shoulder of the road to change the tyre.",
+    "sense": "edge strip beside a road",
+    "gold": "decide"
+  },
+  {
+    "word": "dust",
+    "context": "The baker will dust the cake with icing sugar before serving it.",
+    "sense": "remove dust from a surface",
+    "gold": "hold"
+  },
+  {
+    "word": "clip",
+    "context": "Clip the badge to your jacket so the guard can see it.",
+    "sense": "cut off",
+    "gold": "hold"
+  },
+  {
+    "word": "plot",
+    "context": "The plot of the film twists when the sister returns.",
+    "sense": "small piece of land for gardening",
+    "gold": "hold"
+  },
+  {
+    "word": "light",
+    "context": "turn teh light on, its pitch black in here",
+    "sense": "not heavy",
+    "gold": "hold"
+  },
+  {
+    "word": "interest",
+    "context": "The bank pays interest on savings, adding a percentage to the balance each year.",
+    "sense": "money paid on savings or charged on loans",
+    "gold": "decide"
+  },
+  {
+    "word": "novel",
+    "context": "its a novel idea, nobody has tried it before tbh",
+    "sense": "long fictional book",
+    "gold": "hold"
+  },
+  {
+    "word": "interest",
+    "context": "She showed great interest in astronomy and read about stars nightly.",
+    "sense": "money paid on savings or charged on loans",
+    "gold": "hold"
+  },
+  {
+    "word": "bank",
+    "context": "its not teh river bank i mean, its where i keep my money",
+    "sense": "side of a river",
+    "gold": "hold"
+  },
+  {
+    "word": "prune",
+    "context": "He ate a prune with his breakfast cereal.",
+    "sense": "trim plant growth",
+    "gold": "hold"
+  },
+  {
+    "word": "wave",
+    "context": "A huge wave crashed over the rocks and soaked the pier.",
+    "sense": "sudden surge of feeling",
+    "gold": "hold"
+  },
+  {
+    "word": "tongue",
+    "context": "He pulled the tongue of his shoe forward before tying the laces.",
+    "sense": "flap under shoe laces",
+    "gold": "decide"
+  },
+  {
+    "word": "prune",
+    "context": "Prune the rose bush in winter, cutting back the dead stems.",
+    "sense": "trim plant growth",
+    "gold": "decide"
+  },
+  {
+    "word": "ground",
+    "context": "he fell on teh ground an scraped his knee, dirt everywhere",
+    "sense": "surface of the earth",
+    "gold": "decide"
+  },
+  {
+    "word": "neck",
+    "context": "The scarf was wrapped tightly around her neck against the cold.",
+    "sense": "narrow top part of a bottle",
+    "gold": "hold"
+  },
+  {
+    "word": "sanction",
+    "context": "The council voted to sanction the parade, giving it official permission to use the main road.",
+    "sense": "approve officially",
+    "gold": "decide"
+  },
+  {
+    "word": "bed",
+    "context": "She made the bed with clean sheets before the guests arrived.",
+    "sense": "layer of rock",
+    "gold": "hold"
+  },
+  {
+    "word": "charge",
+    "context": "teh soldiers began to charge at teh enemy line, shouting",
+    "sense": "fee charged for something",
+    "gold": "hold"
+  },
+  {
+    "word": "platform",
+    "context": "Passengers waited on the platform as the train pulled into the station.",
+    "sense": "raised area beside a railway track",
+    "gold": "decide"
+  },
+  {
+    "word": "tongue",
+    "context": "He burned his tongue on the hot soup.",
+    "sense": "flap under shoe laces",
+    "gold": "hold"
+  },
+  {
+    "word": "bed",
+    "context": "A bed of sandstone lies between two layers of shale in the cliff.",
+    "sense": "layer of rock",
+    "gold": "decide"
+  }
+]

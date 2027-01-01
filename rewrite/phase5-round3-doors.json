@@ -1,0 +1,602 @@
+[
+  {
+    "word": "pilot",
+    "context": "The pilot landed the aircraft smoothly despite the crosswind.",
+    "sense": "a person who flies an aircraft",
+    "gold": "decide"
+  },
+  {
+    "word": "wrench",
+    "context": "hand me that wrench so i can tighten teh nut on the bike wheel",
+    "sense": "a sudden feeling of grief at parting",
+    "gold": "hold"
+  },
+  {
+    "word": "thread",
+    "context": "Thread the needle with blue yarn before you start sewing the seam.",
+    "sense": "a thin strand of yarn used in sewing",
+    "gold": "decide"
+  },
+  {
+    "word": "weave",
+    "context": "The weaver wove the yarn into a tight fabric on the loom.",
+    "sense": "to dodge by moving from side to side",
+    "gold": "hold"
+  },
+  {
+    "word": "spring",
+    "context": "She stretched the steel spring and it snapped back to its original coil shape.",
+    "sense": "the season after winter",
+    "gold": "hold"
+  },
+  {
+    "word": "stage",
+    "context": "She crossed the stage to deliver her soliloquy under the spotlight.",
+    "sense": "a phase in a process",
+    "gold": "hold"
+  },
+  {
+    "word": "tap",
+    "context": "She turned off the kitchen tap to stop the dripping.",
+    "sense": "a light knock",
+    "gold": "hold"
+  },
+  {
+    "word": "sanction",
+    "context": "The committee sanctioned the plan, giving official permission for it to proceed.",
+    "sense": "to officially approve",
+    "gold": "decide"
+  },
+  {
+    "word": "match",
+    "context": "teh match ended 2-1 and the fans went wild",
+    "sense": "a sports contest",
+    "gold": "decide"
+  },
+  {
+    "word": "port",
+    "context": "The cargo ship docked at the port and unloaded its containers onto the quay.",
+    "sense": "a harbour where ships load and unload",
+    "gold": "decide"
+  },
+  {
+    "word": "bat",
+    "context": "The bat hung upside down in the cave all day, asleep.",
+    "sense": "a club used to hit a ball in baseball",
+    "gold": "hold"
+  },
+  {
+    "word": "wave",
+    "context": "he waved goodbye as the train pulled away",
+    "sense": "a ridge of water on the sea",
+    "gold": "hold"
+  },
+  {
+    "word": "bow",
+    "context": "Spray broke over the bow while the stern stayed comparatively dry.",
+    "sense": "a knot tied with two loops, as in a ribbon",
+    "gold": "hold"
+  },
+  {
+    "word": "star",
+    "context": "Through the telescope, the star twinkled beside a faint nebula.",
+    "sense": "a luminous ball of gas in space",
+    "gold": "decide"
+  },
+  {
+    "word": "deck",
+    "context": "The sailors scrubbed the ship's deck until the wooden planks gleamed.",
+    "sense": "the floor of a ship",
+    "gold": "decide"
+  },
+  {
+    "word": "bank",
+    "context": "He fished from the muddy bank while the river current tugged at his line.",
+    "sense": "a financial institution that holds money",
+    "gold": "hold"
+  },
+  {
+    "word": "pilot",
+    "context": "The pilot checked the instruments before taxiing the plane to the runway.",
+    "sense": "the first episode of a television series",
+    "gold": "hold"
+  },
+  {
+    "word": "foot",
+    "context": "The village lies at the foot of the hill, below the steepest part of the climb.",
+    "sense": "the body part at the end of the leg",
+    "gold": "hold"
+  },
+  {
+    "word": "stage",
+    "context": "The actors took their places on the stage as the curtain rose.",
+    "sense": "the raised platform where actors perform",
+    "gold": "decide"
+  },
+  {
+    "word": "bat",
+    "context": "At dusk a bat flew out of the cave, hunting insects in the dark.",
+    "sense": "a flying nocturnal mammal",
+    "gold": "decide"
+  },
+  {
+    "word": "head",
+    "context": "The head of the school welcomed the staff and set the term's priorities.",
+    "sense": "the body part containing the brain",
+    "gold": "hold"
+  },
+  {
+    "word": "park",
+    "context": "gonna park the car by the curb and walk in",
+    "sense": "to leave a vehicle in a place",
+    "gold": "decide"
+  },
+  {
+    "word": "seal",
+    "context": "seal teh envelope shut with glue before posting it",
+    "sense": "to close securely",
+    "gold": "decide"
+  },
+  {
+    "word": "sharp",
+    "context": "Her sharp mind solved the logic puzzle in minutes.",
+    "sense": "intelligent and quick to understand",
+    "gold": "decide"
+  },
+  {
+    "word": "right",
+    "context": "Your answer is right; every step of the calculation checks out.",
+    "sense": "correct",
+    "gold": "decide"
+  },
+  {
+    "word": "trim",
+    "context": "She trimmed the hedge by snipping off the long shoots that stuck out.",
+    "sense": "to decorate with ornaments",
+    "gold": "hold"
+  },
+  {
+    "word": "bow",
+    "context": "The bow of the ship cut through the waves as it left the harbour.",
+    "sense": "the front part of a ship",
+    "gold": "decide"
+  },
+  {
+    "word": "mouth",
+    "context": "The mouth of the river widens where it meets the sea.",
+    "sense": "the place where a river enters the sea",
+    "gold": "decide"
+  },
+  {
+    "word": "letter",
+    "context": "the postman deliverd a letter adressed to you this morning",
+    "sense": "a character of the alphabet",
+    "gold": "hold"
+  },
+  {
+    "word": "match",
+    "context": "our team won the match by a single goal",
+    "sense": "a small stick for lighting a fire",
+    "gold": "hold"
+  },
+  {
+    "word": "run",
+    "context": "She runs the bakery, hiring staff, ordering flour, and setting the schedule.",
+    "sense": "to manage a business",
+    "gold": "decide"
+  },
+  {
+    "word": "key",
+    "context": "keys, wallet, phone on the table — grab the keys to unlock the front door",
+    "sense": "a metal instrument for locking and unlocking",
+    "gold": "decide"
+  },
+  {
+    "word": "sanction",
+    "context": "The board sanctioned the proposal and authorised the team to begin.",
+    "sense": "to punish for breaking a rule",
+    "gold": "hold"
+  },
+  {
+    "word": "close",
+    "context": "kinda cold in here, close the window pls",
+    "sense": "to shut",
+    "gold": "decide"
+  },
+  {
+    "word": "letter",
+    "context": "did u recieve teh letter i sent in the mail yestarday",
+    "sense": "a written message sent by post",
+    "gold": "decide"
+  },
+  {
+    "word": "spring",
+    "context": "The metal spring in the pen compressed when he pressed the button.",
+    "sense": "a coiled metal device that expands after compression",
+    "gold": "decide"
+  },
+  {
+    "word": "wrench",
+    "context": "plz grab teh wrench frm the garage, this bolt is loose and needs tightening",
+    "sense": "a tool for turning bolts",
+    "gold": "decide"
+  },
+  {
+    "word": "wing",
+    "context": "The aircraft's wing flexed slightly as it climbed through turbulent air.",
+    "sense": "the flat structure on a plane that provides lift",
+    "gold": "decide"
+  },
+  {
+    "word": "strip",
+    "context": "strip teh paint off the door before repainting it",
+    "sense": "a long narrow piece of material",
+    "gold": "hold"
+  },
+  {
+    "word": "ring",
+    "context": "the ring on her finger sparkled in the sunlight",
+    "sense": "a circular band worn as jewellery",
+    "gold": "decide"
+  },
+  {
+    "word": "nail",
+    "context": "she filed her nails and painted them red",
+    "sense": "a metal spike hammered into wood",
+    "gold": "hold"
+  },
+  {
+    "word": "well",
+    "context": "feeling well again after that awful flu, thanks",
+    "sense": "healthy",
+    "gold": "decide"
+  },
+  {
+    "word": "trim",
+    "context": "He trimmed the hedge, cutting away the overgrown branches.",
+    "sense": "to cut away excess",
+    "gold": "decide"
+  },
+  {
+    "word": "play",
+    "context": "We saw a play at the theatre, a scripted tragedy performed by actors.",
+    "sense": "a dramatic work performed on stage",
+    "gold": "decide"
+  },
+  {
+    "word": "pipe",
+    "context": "A plumber replaced the corroded pipe behind the bathroom wall.",
+    "sense": "a tube with a bowl for smoking tobacco",
+    "gold": "hold"
+  },
+  {
+    "word": "park",
+    "context": "she parked her car in teh driveway and locked it",
+    "sense": "a public green space with grass and trees",
+    "gold": "hold"
+  },
+  {
+    "word": "cleave",
+    "context": "The axe cleaved the log cleanly in two.",
+    "sense": "to split apart",
+    "gold": "decide"
+  },
+  {
+    "word": "close",
+    "context": "close teh door behind u, the cat keeps escaping",
+    "sense": "near in distance",
+    "gold": "hold"
+  },
+  {
+    "word": "book",
+    "context": "yeah nah, book a table for two at that restaurant tonight",
+    "sense": "to reserve in advance",
+    "gold": "decide"
+  },
+  {
+    "word": "heart",
+    "context": "Their office is in the heart of the city, surrounded by the busiest streets.",
+    "sense": "the central part of a place",
+    "gold": "decide"
+  },
+  {
+    "word": "wing",
+    "context": "Ice formed on the plane's wing during the descent.",
+    "sense": "a section of a large building",
+    "gold": "hold"
+  },
+  {
+    "word": "fair",
+    "context": "The judge gave a fair decision, treating both sides equally.",
+    "sense": "just and impartial",
+    "gold": "decide"
+  },
+  {
+    "word": "current",
+    "context": "The ocean current carried the small boat far from the harbour.",
+    "sense": "a flow of water in the sea",
+    "gold": "decide"
+  },
+  {
+    "word": "thread",
+    "context": "The sewing thread snapped halfway along the hem.",
+    "sense": "an online discussion chain",
+    "gold": "hold"
+  },
+  {
+    "word": "wave",
+    "context": "she waved hi from across the street lol",
+    "sense": "to move a hand in greeting",
+    "gold": "decide"
+  },
+  {
+    "word": "head",
+    "context": "As head of the department, she manages a team of twelve people.",
+    "sense": "the leader of a group or organisation",
+    "gold": "decide"
+  },
+  {
+    "word": "mouse",
+    "context": "not the animal — it's a computer mouse, just click it",
+    "sense": "a computer pointing device",
+    "gold": "decide"
+  },
+  {
+    "word": "strip",
+    "context": "don't cut the wire, just strip the insulation off the end",
+    "sense": "to remove a covering",
+    "gold": "decide"
+  },
+  {
+    "word": "star",
+    "context": "Astronomers measured the star's brightness over several nights.",
+    "sense": "a famous celebrity",
+    "gold": "hold"
+  },
+  {
+    "word": "deck",
+    "context": "Passengers stood on deck watching the coastline recede.",
+    "sense": "a pack of playing cards",
+    "gold": "hold"
+  },
+  {
+    "word": "cold",
+    "context": "His cold reply, delivered icily with no hint of friendliness, ended the conversation.",
+    "sense": "having a low temperature",
+    "gold": "hold"
+  },
+  {
+    "word": "address",
+    "context": "teh adress on the envelope is wrong, rewrite it before posting",
+    "sense": "the written location for delivering mail",
+    "gold": "decide"
+  },
+  {
+    "word": "right",
+    "context": "The teacher marked the answer right because it matched the solution exactly.",
+    "sense": "the direction opposite to left",
+    "gold": "hold"
+  },
+  {
+    "word": "pipe",
+    "context": "The pipe under the sink is leaking and soaking the cabinet floor.",
+    "sense": "a tube that carries water",
+    "gold": "decide"
+  },
+  {
+    "word": "cast",
+    "context": "The cast of the play took a bow together after the final scene.",
+    "sense": "the group of actors in a play",
+    "gold": "decide"
+  },
+  {
+    "word": "jam",
+    "context": "the motorway jam added an hour to our trip",
+    "sense": "a sweet fruit preserve spread on toast",
+    "gold": "hold"
+  },
+  {
+    "word": "cleave",
+    "context": "With one blow he cleaved the firewood into separate pieces.",
+    "sense": "to adhere firmly to something",
+    "gold": "hold"
+  },
+  {
+    "word": "cold",
+    "context": "In the warm room she gave him a cold greeting, refusing to smile or shake his hand.",
+    "sense": "unfriendly and without warmth of manner",
+    "gold": "decide"
+  },
+  {
+    "word": "key",
+    "context": "i left my house key in my coat, cant get in lol",
+    "sense": "the tonality of a piece of music",
+    "gold": "hold"
+  },
+  {
+    "word": "cabin",
+    "context": "The cabin crew served drinks to everyone seated in the cabin.",
+    "sense": "a small log hut in the woods",
+    "gold": "hold"
+  },
+  {
+    "word": "light",
+    "context": "The box was light enough for her to lift with one hand.",
+    "sense": "not heavy",
+    "gold": "decide"
+  },
+  {
+    "word": "orbit",
+    "context": "The moon's orbit around Earth takes about a month.",
+    "sense": "the socket in the skull containing the eye",
+    "gold": "hold"
+  },
+  {
+    "word": "nail",
+    "context": "broke a painted nail opening a can, ugh",
+    "sense": "a fingernail",
+    "gold": "decide"
+  },
+  {
+    "word": "address",
+    "context": "write ur address on the parcel so it reaches your house",
+    "sense": "a formal speech",
+    "gold": "hold"
+  },
+  {
+    "word": "mouth",
+    "context": "Boats gather near the mouth of the estuary before heading out to sea.",
+    "sense": "the opening in the face used for eating and speaking",
+    "gold": "hold"
+  },
+  {
+    "word": "watch",
+    "context": "lets watch a movie tonight, popcorns on me",
+    "sense": "to look at for a period of time",
+    "gold": "decide"
+  },
+  {
+    "word": "light",
+    "context": "He carried the light suitcase upstairs without any strain.",
+    "sense": "illumination from a lamp or the sun",
+    "gold": "hold"
+  },
+  {
+    "word": "crane",
+    "context": "At the dockyard, someone said the word 'crane' but pointed at nothing and gave no further details.",
+    "sense": "a large wading bird with long legs",
+    "gold": "hold"
+  },
+  {
+    "word": "mouse",
+    "context": "move teh mouse and click the icon on the screen",
+    "sense": "a small rodent",
+    "gold": "hold"
+  },
+  {
+    "word": "dust",
+    "context": "He dusted the bookcase until the cloth came away grey and the shelves were clean.",
+    "sense": "to sprinkle powder over something",
+    "gold": "hold"
+  },
+  {
+    "word": "heart",
+    "context": "The new café sits in the heart of town, right at its centre.",
+    "sense": "the organ that pumps blood",
+    "gold": "hold"
+  },
+  {
+    "word": "foot",
+    "context": "We camped at the foot of the mountain, where the slope meets the valley floor.",
+    "sense": "the base of a mountain",
+    "gold": "decide"
+  },
+  {
+    "word": "play",
+    "context": "The play's second act ends with the heroine's farewell speech to the court.",
+    "sense": "informal recreation or a game",
+    "gold": "hold"
+  },
+  {
+    "word": "watch",
+    "context": "we watched teh game on tv til midnight",
+    "sense": "a small timepiece worn on the wrist",
+    "gold": "hold"
+  },
+  {
+    "word": "cast",
+    "context": "The whole cast rehearsed the musical number until every entrance was timed.",
+    "sense": "a plaster support for a broken bone",
+    "gold": "hold"
+  },
+  {
+    "word": "ring",
+    "context": "she wore a gold ring on her left hand",
+    "sense": "the sound a telephone makes",
+    "gold": "hold"
+  },
+  {
+    "word": "cabin",
+    "context": "Passengers returned to their seats in the aircraft cabin before landing.",
+    "sense": "the passenger compartment of an aircraft",
+    "gold": "decide"
+  },
+  {
+    "word": "well",
+    "context": "hes well enough to go back to work tomorow",
+    "sense": "a deep shaft for drawing water",
+    "gold": "hold"
+  },
+  {
+    "word": "current",
+    "context": "A strong current swept the raft downstream toward the estuary.",
+    "sense": "belonging to the present time",
+    "gold": "hold"
+  },
+  {
+    "word": "fair",
+    "context": "It was a fair ruling: each party received the same opportunity to be heard.",
+    "sense": "a carnival with rides and stalls",
+    "gold": "hold"
+  },
+  {
+    "word": "dust",
+    "context": "She dusted the shelves with a cloth, wiping every speck off the wood.",
+    "sense": "to remove dust from a surface",
+    "gold": "decide"
+  },
+  {
+    "word": "orbit",
+    "context": "The satellite completes one orbit of Earth every ninety minutes.",
+    "sense": "the curved path of an object around a planet",
+    "gold": "decide"
+  },
+  {
+    "word": "book",
+    "context": "can u book us seats on the friday train pls",
+    "sense": "a bound set of printed pages",
+    "gold": "hold"
+  },
+  {
+    "word": "sharp",
+    "context": "He has a sharp intellect and spots flaws in arguments instantly.",
+    "sense": "having a pointed edge",
+    "gold": "hold"
+  },
+  {
+    "word": "bank",
+    "context": "We sat on the grassy bank of the river and watched the water flow past.",
+    "sense": "the sloping land beside a river",
+    "gold": "decide"
+  },
+  {
+    "word": "weave",
+    "context": "On the loom, she learned to weave cloth by interlacing warp and weft threads.",
+    "sense": "to interlace threads to make cloth",
+    "gold": "decide"
+  },
+  {
+    "word": "jam",
+    "context": "stuck in a traffic jam, cars havent moved in ages",
+    "sense": "a blockage of traffic",
+    "gold": "decide"
+  },
+  {
+    "word": "tap",
+    "context": "Turn the tap and water will flow into the basin.",
+    "sense": "a faucet controlling water flow",
+    "gold": "decide"
+  },
+  {
+    "word": "run",
+    "context": "They run the café together, handling the accounts and supervising the waiters.",
+    "sense": "to jog for exercise",
+    "gold": "hold"
+  },
+  {
+    "word": "port",
+    "context": "Sailors tied the vessel up in port for the winter.",
+    "sense": "a socket for connecting a cable to a computer",
+    "gold": "hold"
+  }
+]

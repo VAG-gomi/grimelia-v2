@@ -1,0 +1,702 @@
+[
+  {
+    "word": "bank",
+    "context": "She deposited her paycheck at the bank before noon.",
+    "sense": "financial institution",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "bat",
+    "context": "The bat flew out of the cave at dusk.",
+    "sense": "flying mammal",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "crane",
+    "context": "The crane lifted steel beams onto the roof.",
+    "sense": "lifting machine",
+    "relation": "metaphorical_polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "spring",
+    "context": "Water bubbled from the spring between the rocks.",
+    "sense": "natural water source",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "match",
+    "context": "He struck a match to light the candle.",
+    "sense": "fire-starting stick",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "ring",
+    "context": "She wore a gold ring on her finger.",
+    "sense": "circular finger ornament",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "duck",
+    "context": "Sam said 'duck' and everyone reacted.",
+    "sense": "UNRESOLVED: water bird vs command to crouch down",
+    "relation": "insufficient_context",
+    "gold": "hold"
+  },
+  {
+    "word": "bark",
+    "context": "The dog's bark woke the neighbours.",
+    "sense": "dog vocal sound",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "fair",
+    "context": "They rode the Ferris wheel at the county fair.",
+    "sense": "carnival or exhibition",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "park",
+    "context": "Children played under the trees in the park.",
+    "sense": "public green space",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "watch",
+    "context": "His watch showed ten past three.",
+    "sense": "wrist timepiece",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "light",
+    "context": "She switched on the light in the hallway.",
+    "sense": "electric lamp",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "rock",
+    "context": "He threw a rock into the pond.",
+    "sense": "stone",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "wave",
+    "context": "A huge wave crashed onto the beach.",
+    "sense": "ocean swell",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "pitcher",
+    "context": "The pitcher threw a fastball for a strike.",
+    "sense": "baseball player who throws the ball",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "seal",
+    "context": "The seal balanced a ball on its nose at the aquarium.",
+    "sense": "marine mammal",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "jam",
+    "context": "She spread strawberry jam on toast.",
+    "sense": "fruit preserve",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "trunk",
+    "context": "The elephant sprayed water with its trunk.",
+    "sense": "elephant's long nose",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "mole",
+    "context": "She pointed at the mole and frowned.",
+    "sense": "UNRESOLVED: skin mark vs burrowing animal vs secret agent",
+    "relation": "insufficient_context",
+    "gold": "hold"
+  },
+  {
+    "word": "bow",
+    "context": "He tied the ribbon into a bow.",
+    "sense": "looped knot",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "tear",
+    "context": "A tear rolled down her cheek.",
+    "sense": "drop of eye fluid",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "wound",
+    "context": "The nurse cleaned the wound on his arm.",
+    "sense": "injury",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "lead",
+    "context": "The pipes were made of lead.",
+    "sense": "heavy metal element",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "row",
+    "context": "They sat in the front row of the theatre.",
+    "sense": "line of seats",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "bear",
+    "context": "The bear caught salmon in the river.",
+    "sense": "large mammal",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "capital",
+    "context": "Paris is the capital of France.",
+    "sense": "seat-of-government city",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "club",
+    "context": "He swung the golf club and hit the ball.",
+    "sense": "golf striking implement",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "date",
+    "context": "She ate a sweet date after dinner.",
+    "sense": "fruit of the date palm",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "fan",
+    "context": "The ceiling fan cooled the room.",
+    "sense": "rotating air-moving device",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "file",
+    "context": "She saved the document as a file on her computer.",
+    "sense": "digital document",
+    "relation": "metaphorical_polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "pitch",
+    "context": "They discussed the pitch for an hour.",
+    "sense": "UNRESOLVED: baseball throw vs sales presentation vs musical tone vs tar",
+    "relation": "insufficient_context",
+    "gold": "hold"
+  },
+  {
+    "word": "firm",
+    "context": "The law firm hired three new lawyers.",
+    "sense": "business company",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "fly",
+    "context": "A fly landed on the ripe banana.",
+    "sense": "winged insect",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "foot",
+    "context": "She hurt her foot while running.",
+    "sense": "body part below the ankle",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "grave",
+    "context": "Flowers were placed on the grave in the cemetery.",
+    "sense": "burial place",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "iron",
+    "context": "He pressed his shirt with a hot iron.",
+    "sense": "clothes-pressing appliance",
+    "relation": "metonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "kind",
+    "context": "What kind of tree is that?",
+    "sense": "type or category",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "left",
+    "context": "Turn left at the traffic light.",
+    "sense": "direction opposite right",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "letter",
+    "context": "She wrote a letter to her friend and mailed it.",
+    "sense": "written message",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "line",
+    "context": "Draw a straight line across the page.",
+    "sense": "long thin mark",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "mine",
+    "context": "Workers dug coal in the mine.",
+    "sense": "underground mineral excavation",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "nail",
+    "context": "He hammered a nail into the board.",
+    "sense": "metal fastener pin",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "novel",
+    "context": "She finished reading the novel in two days.",
+    "sense": "long fictional book",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "sole",
+    "context": "He examined the sole carefully.",
+    "sense": "UNRESOLVED: flat fish vs bottom of a shoe",
+    "relation": "insufficient_context",
+    "gold": "hold"
+  },
+  {
+    "word": "orange",
+    "context": "He peeled an orange for breakfast.",
+    "sense": "citrus fruit",
+    "relation": "metonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "organ",
+    "context": "The church organ filled the hall with music.",
+    "sense": "keyboard pipe instrument",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "palm",
+    "context": "She held the coin in her palm.",
+    "sense": "inner surface of the hand",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "panel",
+    "context": "The solar panel converted sunlight into electricity.",
+    "sense": "flat device section",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "patient",
+    "context": "The doctor examined the patient in room two.",
+    "sense": "person receiving medical care",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "peer",
+    "context": "She had to peer through the fog to see the road.",
+    "sense": "look closely",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "pen",
+    "context": "The pigs slept in a muddy pen.",
+    "sense": "animal enclosure",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "plant",
+    "context": "She watered the plant on the windowsill.",
+    "sense": "living vegetation",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "current",
+    "context": "The current was stronger than expected.",
+    "sense": "UNRESOLVED: flow of water vs flow of electricity",
+    "relation": "insufficient_context",
+    "gold": "hold"
+  },
+  {
+    "word": "point",
+    "context": "The pencil point broke while he was writing.",
+    "sense": "sharp tip",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "pound",
+    "context": "The recipe needs a pound of flour.",
+    "sense": "unit of weight",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "pupil",
+    "context": "The pupil raised her hand in class.",
+    "sense": "school student",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "racket",
+    "context": "She hit the tennis ball with her racket.",
+    "sense": "stringed sports implement",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "rest",
+    "context": "After lunch he took a short rest on the sofa.",
+    "sense": "period of relaxation",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "ruler",
+    "context": "Measure the line with a ruler.",
+    "sense": "straight measuring instrument",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "safe",
+    "context": "He kept the documents in a steel safe.",
+    "sense": "locked storage box",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "scale",
+    "context": "The fisherman weighed the fish on a scale.",
+    "sense": "weighing instrument",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "sink",
+    "context": "She washed the dishes in the sink.",
+    "sense": "basin for washing",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "space",
+    "context": "The astronaut travelled into space.",
+    "sense": "region beyond Earth's atmosphere",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "spot",
+    "context": "There is a coffee spot on his shirt.",
+    "sense": "stain or mark",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "stamp",
+    "context": "Put a stamp on the envelope before mailing it.",
+    "sense": "postage label",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "draw",
+    "context": "The draw surprised everyone.",
+    "sense": "UNRESOLVED: tied result vs lottery selection",
+    "relation": "insufficient_context",
+    "gold": "hold"
+  },
+  {
+    "word": "star",
+    "context": "A bright star appeared in the night sky.",
+    "sense": "celestial body",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "state",
+    "context": "Texas is a large state.",
+    "sense": "political division of a country",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "stick",
+    "context": "The dog fetched a stick from the yard.",
+    "sense": "thin piece of wood",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "still",
+    "context": "The lake was still at dawn, without a ripple.",
+    "sense": "motionless and calm",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "straw",
+    "context": "He drank juice through a straw.",
+    "sense": "drinking tube",
+    "relation": "metonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "suit",
+    "context": "He wore a dark suit to the interview.",
+    "sense": "matching jacket and trousers",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "table",
+    "context": "They ate dinner at the wooden table.",
+    "sense": "furniture with a flat top",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "hatch",
+    "context": "They watched the hatch in silence.",
+    "sense": "UNRESOLVED: eggs emerging vs opening door or cover",
+    "relation": "insufficient_context",
+    "gold": "hold"
+  },
+  {
+    "word": "tank",
+    "context": "The fish swam in a glass tank.",
+    "sense": "container holding water and fish",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "tap",
+    "context": "Turn off the tap after washing your hands.",
+    "sense": "faucet valve",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "tie",
+    "context": "He wore a blue tie with his shirt.",
+    "sense": "necktie garment",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "tip",
+    "context": "The tip of the knife is very sharp.",
+    "sense": "pointed end",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "tire",
+    "context": "The car tire went flat on the highway.",
+    "sense": "rubber wheel covering",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "train",
+    "context": "The train arrived at the station on time.",
+    "sense": "railway vehicle",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "trip",
+    "context": "They planned a trip to the mountains.",
+    "sense": "journey",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "vault",
+    "context": "The bank vault held gold bars.",
+    "sense": "secure storage room",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "mint",
+    "context": "The mint was fresh.",
+    "sense": "UNRESOLVED: herb or candy vs newly made coins",
+    "relation": "insufficient_context",
+    "gold": "hold"
+  },
+  {
+    "word": "well",
+    "context": "They drew water from the well.",
+    "sense": "shaft reaching underground water",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "yard",
+    "context": "The children played in the yard behind the house.",
+    "sense": "outdoor area beside a house",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "band",
+    "context": "The band played drums and guitars on stage.",
+    "sense": "music group",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "bill",
+    "context": "The platypus has a flat bill.",
+    "sense": "beak-like mouthpart",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "bolt",
+    "context": "Tighten the bolt with a wrench.",
+    "sense": "threaded metal fastener",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "box",
+    "context": "She packed books into a cardboard box.",
+    "sense": "container",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "bridge",
+    "context": "Cars crossed the bridge over the river.",
+    "sense": "structure spanning an obstacle",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "brush",
+    "context": "She cleaned the floor with a brush.",
+    "sense": "bristled cleaning tool",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "quarry",
+    "context": "They found the quarry at dawn.",
+    "sense": "UNRESOLVED: hunted prey vs stone excavation site",
+    "relation": "insufficient_context",
+    "gold": "hold"
+  },
+  {
+    "word": "bug",
+    "context": "A bug crawled across the leaf.",
+    "sense": "insect",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "calf",
+    "context": "The calf drank milk from its mother cow.",
+    "sense": "young cow",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "can",
+    "context": "He opened a can of soup.",
+    "sense": "metal food container",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "cap",
+    "context": "She wore a baseball cap in the sun.",
+    "sense": "soft hat with a peak",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "card",
+    "context": "He sent her a birthday card.",
+    "sense": "greeting card",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "cast",
+    "context": "The doctor put a cast on her broken arm.",
+    "sense": "rigid medical support",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "toast",
+    "context": "He raised the toast with a smile.",
+    "sense": "UNRESOLVED: slice of toasted bread vs celebratory speech or drink",
+    "relation": "conflicting_context",
+    "gold": "hold"
+  },
+  {
+    "word": "cell",
+    "context": "The prisoner sat alone in his cell.",
+    "sense": "small prison room",
+    "relation": "polysemy",
+    "gold": "decide"
+  }
+]

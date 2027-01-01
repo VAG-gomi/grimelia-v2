@@ -1,0 +1,502 @@
+[
+  {
+    "word": "bank",
+    "context": "We sat on the grassy bank watching the river flow past.",
+    "sense": "land alongside a river"
+  },
+  {
+    "word": "bat",
+    "context": "He swung the bat and hit the baseball over the fence.",
+    "sense": "club used to hit a ball in baseball"
+  },
+  {
+    "word": "crane",
+    "context": "The crane lifted steel beams onto the top of the building under construction.",
+    "sense": "machine for lifting heavy loads"
+  },
+  {
+    "word": "light",
+    "context": "The lamp cast a bright light across the dark room.",
+    "sense": "illumination that makes things visible"
+  },
+  {
+    "word": "match",
+    "context": "She struck a match and used its flame to light the candle.",
+    "sense": "small stick that produces a flame when struck"
+  },
+  {
+    "word": "ring",
+    "context": "He wore a gold ring on his finger.",
+    "sense": "circular band worn as jewellery on a finger"
+  },
+  {
+    "word": "bat",
+    "context": "He mentioned the bat yesterday.",
+    "sense": "flying mammal active at night"
+  },
+  {
+    "word": "spring",
+    "context": "Flowers bloom and trees grow new leaves in spring.",
+    "sense": "season between winter and summer"
+  },
+  {
+    "word": "bark",
+    "context": "The dog's loud bark woke the whole neighbourhood.",
+    "sense": "sharp sound made by a dog"
+  },
+  {
+    "word": "fair",
+    "context": "The judge gave a fair decision after hearing both sides equally.",
+    "sense": "impartial and just"
+  },
+  {
+    "word": "novel",
+    "context": "She finished reading the 300-page novel about a fictional sailor.",
+    "sense": "long fictional book"
+  },
+  {
+    "word": "watch",
+    "context": "His watch showed that it was nearly noon.",
+    "sense": "small timepiece worn on the wrist"
+  },
+  {
+    "word": "letter",
+    "context": "The word begins with the letter B.",
+    "sense": "character of the alphabet"
+  },
+  {
+    "word": "letter",
+    "context": "She mailed a letter to her friend in a sealed envelope.",
+    "sense": "written message sent by post"
+  },
+  {
+    "word": "point",
+    "context": "The sharp point of the needle pricked her fingertip.",
+    "sense": "tapered sharp end of something"
+  },
+  {
+    "word": "park",
+    "context": "Please park the car in the garage for the night.",
+    "sense": "leave a vehicle in a place"
+  },
+  {
+    "word": "park",
+    "context": "Children played on the swings and slides in the park.",
+    "sense": "public area of land for recreation"
+  },
+  {
+    "word": "crane",
+    "context": "The crane was visible in the distance.",
+    "sense": "tall wading bird with long legs and neck"
+  },
+  {
+    "word": "rock",
+    "context": "He threw a rock into the pond and watched it sink.",
+    "sense": "piece of stone"
+  },
+  {
+    "word": "rock",
+    "context": "The band played loud rock with electric guitars and drums.",
+    "sense": "popular music with a strong beat and electric guitars"
+  },
+  {
+    "word": "wave",
+    "context": "A huge ocean wave crashed onto the beach.",
+    "sense": "ridge of water moving across the sea"
+  },
+  {
+    "word": "wave",
+    "context": "She gave a friendly wave with her hand as the train left.",
+    "sense": "gesture of moving the hand in greeting or farewell"
+  },
+  {
+    "word": "duck",
+    "context": "A duck swam across the pond, quacking softly.",
+    "sense": "waterbird with a broad flat bill"
+  },
+  {
+    "word": "duck",
+    "context": "He had to duck under the low doorway to avoid hitting his head.",
+    "sense": "lower the head or body quickly to avoid something"
+  },
+  {
+    "word": "seal",
+    "context": "The seal clapped its flippers at the aquarium.",
+    "sense": "marine mammal with flippers"
+  },
+  {
+    "word": "seal",
+    "context": "Please seal the envelope shut with glue before posting it.",
+    "sense": "close something securely"
+  },
+  {
+    "word": "bear",
+    "context": "A large brown bear hibernated in the forest cave all winter.",
+    "sense": "large heavy mammal with thick fur"
+  },
+  {
+    "word": "bear",
+    "context": "She could not bear the loud noise any longer.",
+    "sense": "tolerate or endure"
+  },
+  {
+    "word": "light",
+    "context": "It was light.",
+    "sense": "not heavy in weight"
+  },
+  {
+    "word": "palm",
+    "context": "A tall palm with long fronds grew beside the tropical beach.",
+    "sense": "tropical tree with large fan-like leaves"
+  },
+  {
+    "word": "palm",
+    "context": "He held the coin in the palm of his hand, beneath his fingers.",
+    "sense": "inner surface of the hand"
+  },
+  {
+    "word": "date",
+    "context": "The date of the meeting is 5 June.",
+    "sense": "day of the month or year"
+  },
+  {
+    "word": "date",
+    "context": "She ate a sweet dried date as a snack.",
+    "sense": "sweet fruit of the date palm"
+  },
+  {
+    "word": "jam",
+    "context": "Cars were stuck for an hour in a traffic jam on the motorway.",
+    "sense": "congestion of vehicles unable to move freely"
+  },
+  {
+    "word": "jam",
+    "context": "He spread strawberry jam on his toast.",
+    "sense": "sweet fruit preserve spread on bread"
+  },
+  {
+    "word": "pen",
+    "context": "She wrote the note with a blue ink pen.",
+    "sense": "instrument for writing with ink"
+  },
+  {
+    "word": "pen",
+    "context": "The pigs were kept in a muddy pen behind the barn.",
+    "sense": "small enclosure for farm animals"
+  },
+  {
+    "word": "ruler",
+    "context": "Use a ruler to measure the line in centimetres.",
+    "sense": "straight strip marked for measuring length"
+  },
+  {
+    "word": "ruler",
+    "context": "The king was the ruler of the whole kingdom.",
+    "sense": "person who governs a country"
+  },
+  {
+    "word": "club",
+    "context": "They danced to loud music at the night club until midnight.",
+    "sense": "venue for dancing and music at night"
+  },
+  {
+    "word": "match",
+    "context": "They talked about the match.",
+    "sense": "sporting contest between teams or players"
+  },
+  {
+    "word": "club",
+    "context": "He swung the golf club and sent the ball down the fairway.",
+    "sense": "stick used to hit a golf ball"
+  },
+  {
+    "word": "club",
+    "context": "The chess club meets every Friday for members to play together.",
+    "sense": "association of people with a shared interest"
+  },
+  {
+    "word": "suit",
+    "context": "He wore a dark suit with a jacket and tie to the office.",
+    "sense": "matching jacket and trousers worn together"
+  },
+  {
+    "word": "tie",
+    "context": "He wore a red tie around his neck with his shirt.",
+    "sense": "strip of cloth worn around the neck under a collar"
+  },
+  {
+    "word": "tie",
+    "context": "Tie your shoelaces tightly so they do not come undone.",
+    "sense": "fasten with a knot or bow"
+  },
+  {
+    "word": "train",
+    "context": "The train arrived at the station and passengers stepped onto the platform.",
+    "sense": "railway vehicle carrying passengers"
+  },
+  {
+    "word": "train",
+    "context": "Athletes train every day by running to prepare for the marathon.",
+    "sense": "prepare through exercise and practice"
+  },
+  {
+    "word": "bow",
+    "context": "He gave a deep bow to the audience after the performance, bending from the waist.",
+    "sense": "bending of the head or body as a greeting or sign of respect"
+  },
+  {
+    "word": "bow",
+    "context": "She tied the ribbon into a neat bow on top of the gift box.",
+    "sense": "knot with two loops"
+  },
+  {
+    "word": "bow",
+    "context": "The archer aimed his bow and shot an arrow at the target.",
+    "sense": "weapon for shooting arrows"
+  },
+  {
+    "word": "tear",
+    "context": "A tear rolled down her cheek as she cried.",
+    "sense": "drop of liquid from the eye when crying"
+  },
+  {
+    "word": "ring",
+    "context": "I heard about the ring.",
+    "sense": "circular band worn as jewellery on a finger"
+  },
+  {
+    "word": "tear",
+    "context": "Tear the paper in half along the dotted line.",
+    "sense": "rip or pull apart"
+  },
+  {
+    "word": "lead",
+    "context": "Old water pipes made of lead are toxic because the heavy metal poisons drinking water.",
+    "sense": "heavy soft poisonous metal"
+  },
+  {
+    "word": "lead",
+    "context": "The captain will lead the team onto the field and guide them through the game.",
+    "sense": "guide or be in charge of others"
+  },
+  {
+    "word": "wind",
+    "context": "A strong wind blew the leaves off the trees.",
+    "sense": "moving air"
+  },
+  {
+    "word": "wind",
+    "context": "Wind the clock with its key to tighten the spring inside.",
+    "sense": "turn or tighten by twisting"
+  },
+  {
+    "word": "wound",
+    "context": "The deep wound on his arm was bleeding after the cut.",
+    "sense": "injury where the skin is cut or broken"
+  },
+  {
+    "word": "wound",
+    "context": "He wound the rope tightly around the spool.",
+    "sense": "wrapped or coiled around something"
+  },
+  {
+    "word": "close",
+    "context": "Close the door shut behind you when you leave.",
+    "sense": "shut something"
+  },
+  {
+    "word": "close",
+    "context": "She is a close friend whom she trusts with every secret.",
+    "sense": "intimate and dear in relationship"
+  },
+  {
+    "word": "present",
+    "context": "He wrapped a birthday present in colourful paper to give to his sister.",
+    "sense": "gift given to someone"
+  },
+  {
+    "word": "spring",
+    "context": "Spring is coming.",
+    "sense": "coil of metal that returns to shape after being pressed"
+  },
+  {
+    "word": "present",
+    "context": "All students were present in the classroom for the lesson.",
+    "sense": "in attendance at a place"
+  },
+  {
+    "word": "present",
+    "context": "Focus on the present, not on the past or the future.",
+    "sense": "current time"
+  },
+  {
+    "word": "object",
+    "context": "A small metal object lay on the table.",
+    "sense": "thing that can be seen or touched"
+  },
+  {
+    "word": "object",
+    "context": "Residents object to the plan and oppose building on the field.",
+    "sense": "express opposition or disapproval"
+  },
+  {
+    "word": "subject",
+    "context": "Mathematics is her favourite subject at school.",
+    "sense": "area of study taught in school"
+  },
+  {
+    "word": "minute",
+    "context": "Wait one minute, which is sixty seconds, before leaving.",
+    "sense": "unit of time equal to sixty seconds"
+  },
+  {
+    "word": "minute",
+    "context": "She noticed every minute crack in the tiny, detailed painting.",
+    "sense": "extremely small"
+  },
+  {
+    "word": "content",
+    "context": "The content of the box, all the items inside it, was listed on the label.",
+    "sense": "material contained inside something"
+  },
+  {
+    "word": "content",
+    "context": "He felt content with his life, satisfied and at peace.",
+    "sense": "satisfied and happy"
+  },
+  {
+    "word": "desert",
+    "context": "The hot desert was covered in sand and cactus plants with almost no rain.",
+    "sense": "dry sandy region with little rainfall"
+  },
+  {
+    "word": "desert",
+    "context": "Soldiers must not desert their post and abandon their duties.",
+    "sense": "abandon a place or duty without permission"
+  },
+  {
+    "word": "bark",
+    "context": "The bark was rough.",
+    "sense": "sharp sound made by a dog"
+  },
+  {
+    "word": "refuse",
+    "context": "She will refuse the offer and say no to the job.",
+    "sense": "decline or say no to something"
+  },
+  {
+    "word": "refuse",
+    "context": "Household refuse, including rubbish and waste, was collected by the truck.",
+    "sense": "rubbish or waste material"
+  },
+  {
+    "word": "produce",
+    "context": "Fresh produce, including vegetables and fruit from farms, filled the market stalls.",
+    "sense": "agricultural goods such as fruit and vegetables"
+  },
+  {
+    "word": "produce",
+    "context": "The factory will produce thousands of cars this year.",
+    "sense": "manufacture or make something"
+  },
+  {
+    "word": "record",
+    "context": "She played a vinyl record of her favourite song on the turntable.",
+    "sense": "disc storing recorded music"
+  },
+  {
+    "word": "record",
+    "context": "Record the meeting notes in writing so nothing is forgotten.",
+    "sense": "write down information for future reference"
+  },
+  {
+    "word": "address",
+    "context": "Write your home address, including street and house number, on the envelope.",
+    "sense": "details of where someone lives for postal delivery"
+  },
+  {
+    "word": "fair",
+    "context": "That was fair.",
+    "sense": "light in colour, as of hair or skin"
+  },
+  {
+    "word": "address",
+    "context": "The president will address the crowd and speak to the audience tonight.",
+    "sense": "speak formally to an audience"
+  },
+  {
+    "word": "charge",
+    "context": "Charge your phone by plugging it in so its battery fills.",
+    "sense": "supply electricity to a battery"
+  },
+  {
+    "word": "charge",
+    "context": "The shop will charge customers ten dollars as the price for the service.",
+    "sense": "ask an amount of money as a price"
+  },
+  {
+    "word": "change",
+    "context": "Change your wet clothes and put on a dry outfit.",
+    "sense": "replace with something different"
+  },
+  {
+    "word": "change",
+    "context": "She received coins as change after paying with a large banknote.",
+    "sense": "money returned after paying more than the price"
+  },
+  {
+    "word": "current",
+    "context": "The strong current of the river carried the boat downstream.",
+    "sense": "flow of water in a river or sea"
+  },
+  {
+    "word": "current",
+    "context": "Her current job, the one she holds now, is in a hospital.",
+    "sense": "belonging to the present time"
+  },
+  {
+    "word": "watch",
+    "context": "Watch it carefully.",
+    "sense": "small timepiece worn on the wrist"
+  },
+  {
+    "word": "type",
+    "context": "Type your password on the keyboard by pressing the keys.",
+    "sense": "write using a keyboard"
+  },
+  {
+    "word": "type",
+    "context": "This type of apple is a sweet variety of fruit.",
+    "sense": "category or kind of thing"
+  },
+  {
+    "word": "kind",
+    "context": "A kind person generously helps others in need.",
+    "sense": "generous and considerate"
+  },
+  {
+    "word": "kind",
+    "context": "What kind of tree has leaves shaped like hands?",
+    "sense": "category or sort of thing"
+  },
+  {
+    "word": "row",
+    "context": "A row of chairs stood in a straight line facing the stage.",
+    "sense": "line of things arranged side by side"
+  },
+  {
+    "word": "novel",
+    "context": "She read something novel.",
+    "sense": "long fictional book"
+  },
+  {
+    "word": "row",
+    "context": "Row the boat across the lake using the oars.",
+    "sense": "propel a boat with oars"
+  },
+  {
+    "word": "right",
+    "context": "Turn right at the corner, away from the left-hand road.",
+    "sense": "direction opposite to left"
+  }
+]

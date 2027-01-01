@@ -1,0 +1,902 @@
+[
+  {
+    "index": 0,
+    "word": "bank",
+    "context": "She deposited her paycheck at the bank before noon.",
+    "sense": "a financial institution that holds money",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 1,
+    "word": "bank",
+    "context": "We sat on the grassy bank beside the river.",
+    "sense": "land alongside a river",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 2,
+    "word": "bat",
+    "context": "The bat flew out of the cave at dusk.",
+    "sense": "a nocturnal flying mammal",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 3,
+    "word": "bat",
+    "context": "He swung the bat and hit the ball.",
+    "sense": "a club used to hit a ball in baseball",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 4,
+    "word": "crane",
+    "context": "The crane lifted the steel beams onto the building.",
+    "sense": "a machine for lifting heavy loads",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 5,
+    "word": "crane",
+    "context": "A crane waded through the shallow marsh.",
+    "sense": "a tall long-legged bird",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 6,
+    "word": "light",
+    "context": "Turn on the light so we can read.",
+    "sense": "a source of illumination",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 7,
+    "word": "light",
+    "context": "The suitcase is light enough to carry upstairs.",
+    "sense": "low in weight",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 8,
+    "word": "spring",
+    "context": "Flowers bloomed in spring after the snow melted.",
+    "sense": "the season after winter",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 9,
+    "word": "spring",
+    "context": "The spring in the mattress squeaked when he sat down.",
+    "sense": "a coiled metal device that stretches and compresses",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 10,
+    "word": "spring",
+    "context": "Water bubbled from a spring in the hillside.",
+    "sense": "a natural source of water emerging from the ground",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 11,
+    "word": "match",
+    "context": "Strike a match to light the candle.",
+    "sense": "a small stick used to start a fire",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 12,
+    "word": "match",
+    "context": "The tennis match lasted three hours.",
+    "sense": "a sporting contest",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 13,
+    "word": "match",
+    "context": "Her scarf is a perfect match for her coat.",
+    "sense": "something that pairs well with another thing",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 14,
+    "word": "watch",
+    "context": "She checked her watch and hurried to the station.",
+    "sense": "a timepiece worn on the wrist",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 15,
+    "word": "watch",
+    "context": "Watch the road carefully while you drive.",
+    "sense": "observe attentively",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 16,
+    "word": "bark",
+    "context": "The dog's bark woke the whole house.",
+    "sense": "the sound made by a dog",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 17,
+    "word": "bark",
+    "context": "Rough bark covered the oak trunk.",
+    "sense": "the outer covering of a tree",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 18,
+    "word": "wave",
+    "context": "A wave crashed onto the shore.",
+    "sense": "a moving ridge of water",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 19,
+    "word": "wave",
+    "context": "She gave a wave from the train window.",
+    "sense": "a greeting gesture made by moving the hand",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 20,
+    "word": "park",
+    "context": "Children played on the swings in the park.",
+    "sense": "a public recreational area",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 21,
+    "word": "park",
+    "context": "Park the car near the entrance.",
+    "sense": "leave a vehicle in a place",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 22,
+    "word": "book",
+    "context": "She read a book about oceans.",
+    "sense": "a written work with pages",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 23,
+    "word": "book",
+    "context": "Book a table for two tonight.",
+    "sense": "reserve in advance",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 24,
+    "word": "letter",
+    "context": "He mailed a letter to his sister.",
+    "sense": "a written message sent by mail",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 25,
+    "word": "letter",
+    "context": "The letter B comes after A.",
+    "sense": "a symbol of the alphabet",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 26,
+    "word": "bear",
+    "context": "The brown bear caught a fish in the stream.",
+    "sense": "a large heavy mammal",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 27,
+    "word": "bear",
+    "context": "She cannot bear the loud noise.",
+    "sense": "tolerate or endure",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 28,
+    "word": "fair",
+    "context": "The county fair had rides and food stalls.",
+    "sense": "an exhibition or carnival",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 29,
+    "word": "fair",
+    "context": "The judge gave a fair decision to both sides.",
+    "sense": "just and impartial",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 30,
+    "word": "kind",
+    "context": "He is kind to strangers.",
+    "sense": "generous and considerate",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 31,
+    "word": "kind",
+    "context": "What kind of tea would you like?",
+    "sense": "a type or category",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 32,
+    "word": "right",
+    "context": "Turn right at the corner.",
+    "sense": "the direction opposite left",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 33,
+    "word": "right",
+    "context": "Your answer is right.",
+    "sense": "correct",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 34,
+    "word": "right",
+    "context": "Citizens have the right to vote.",
+    "sense": "a legal entitlement",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 35,
+    "word": "left",
+    "context": "She left the office early.",
+    "sense": "departed",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 36,
+    "word": "left",
+    "context": "The book is on the left side of the desk.",
+    "sense": "the side opposite right",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 37,
+    "word": "well",
+    "context": "Water was drawn from the well.",
+    "sense": "a hole dug to access groundwater",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 38,
+    "word": "well",
+    "context": "She feels well today after resting.",
+    "sense": "healthy",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 39,
+    "word": "point",
+    "context": "The pencil point broke on the paper.",
+    "sense": "a sharp tip",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 40,
+    "word": "point",
+    "context": "The main point of the speech was honesty.",
+    "sense": "the central idea",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 41,
+    "word": "point",
+    "context": "Point at the city on the map.",
+    "sense": "indicate with a finger",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 42,
+    "word": "rock",
+    "context": "He threw a rock into the pond.",
+    "sense": "a stone",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 43,
+    "word": "rock",
+    "context": "The band plays rock music.",
+    "sense": "a genre of popular music",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 44,
+    "word": "rock",
+    "context": "The boat began to rock in the waves.",
+    "sense": "sway back and forth",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 45,
+    "word": "seal",
+    "context": "The seal balanced a ball on its nose.",
+    "sense": "a marine mammal",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 46,
+    "word": "seal",
+    "context": "Seal the envelope before mailing it.",
+    "sense": "close securely",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 47,
+    "word": "seal",
+    "context": "The official seal was stamped on the document.",
+    "sense": "an emblem used to authenticate a document",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 48,
+    "word": "ring",
+    "context": "She wore a gold ring on her finger.",
+    "sense": "a circular band worn on a finger",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 49,
+    "word": "ring",
+    "context": "The phone began to ring during dinner.",
+    "sense": "make a ringing sound",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 50,
+    "word": "ring",
+    "context": "The boxers entered the ring.",
+    "sense": "an enclosed area for boxing",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 51,
+    "word": "ruler",
+    "context": "Use a ruler to draw a straight line.",
+    "sense": "an instrument for measuring length",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 52,
+    "word": "ruler",
+    "context": "The queen was the ruler of the kingdom.",
+    "sense": "a person who governs",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 53,
+    "word": "date",
+    "context": "The date of the meeting is May 3.",
+    "sense": "a specific day",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 54,
+    "word": "date",
+    "context": "She ate a date with her tea.",
+    "sense": "the sweet fruit of the date palm",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 55,
+    "word": "date",
+    "context": "They went on a date to the cinema.",
+    "sense": "a romantic outing",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 56,
+    "word": "fan",
+    "context": "The electric fan cooled the room.",
+    "sense": "a device that moves air",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 57,
+    "word": "fan",
+    "context": "He is a fan of the football team.",
+    "sense": "an enthusiast or supporter",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 58,
+    "word": "glasses",
+    "context": "She wears glasses to read small print.",
+    "sense": "eyeglasses",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 59,
+    "word": "glasses",
+    "context": "Fill the glasses with water.",
+    "sense": "drinking vessels",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 60,
+    "word": "jam",
+    "context": "Spread jam on the toast.",
+    "sense": "a fruit preserve",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 61,
+    "word": "jam",
+    "context": "A traffic jam delayed the bus.",
+    "sense": "congestion that blocks movement",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 62,
+    "word": "jam",
+    "context": "The door will jam if you force it.",
+    "sense": "become stuck",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 63,
+    "word": "nail",
+    "context": "Hammer the nail into the board.",
+    "sense": "a metal spike used as a fastener",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 64,
+    "word": "nail",
+    "context": "She painted each nail red.",
+    "sense": "a fingernail",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 65,
+    "word": "pupil",
+    "context": "The pupil raised her hand in class.",
+    "sense": "a student",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 66,
+    "word": "pupil",
+    "context": "The pupil of the eye contracted in bright light.",
+    "sense": "the opening in the iris",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 67,
+    "word": "trunk",
+    "context": "The elephant lifted its trunk to spray water.",
+    "sense": "the long nose of an elephant",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 68,
+    "word": "trunk",
+    "context": "The tree trunk was covered in moss.",
+    "sense": "the main stem of a tree",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 69,
+    "word": "trunk",
+    "context": "He packed his clothes in a trunk for the voyage.",
+    "sense": "a large box for storage or travel",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 70,
+    "word": "bow",
+    "context": "Tie a bow in the ribbon.",
+    "sense": "a knot with loops",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 71,
+    "word": "bow",
+    "context": "The actors bow after the performance.",
+    "sense": "bend the body in greeting or respect",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 72,
+    "word": "bow",
+    "context": "The archer drew the bow and aimed.",
+    "sense": "a weapon for shooting arrows",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 73,
+    "word": "row",
+    "context": "Sit in the front row of seats.",
+    "sense": "a line of seats",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 74,
+    "word": "row",
+    "context": "Row the boat across the lake.",
+    "sense": "propel a boat with oars",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 75,
+    "word": "tear",
+    "context": "A tear rolled down her cheek.",
+    "sense": "a drop of liquid from the eye",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 76,
+    "word": "tear",
+    "context": "Tear the paper in half.",
+    "sense": "rip apart",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 77,
+    "word": "wind",
+    "context": "The wind blew the leaves across the yard.",
+    "sense": "moving air",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 78,
+    "word": "wind",
+    "context": "Wind the rope around the post.",
+    "sense": "wrap or twist around something",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 79,
+    "word": "lead",
+    "context": "The old pipe was made of lead.",
+    "sense": "a heavy toxic metal",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 80,
+    "word": "lead",
+    "context": "The guide will lead the group up the mountain.",
+    "sense": "guide or go ahead of",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 81,
+    "word": "close",
+    "context": "Close the door behind you.",
+    "sense": "shut",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 82,
+    "word": "close",
+    "context": "They live close to the school.",
+    "sense": "near",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 83,
+    "word": "minute",
+    "context": "Wait a minute before answering.",
+    "sense": "a period of sixty seconds",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 84,
+    "word": "minute",
+    "context": "She noticed minute details in the painting.",
+    "sense": "very small",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 85,
+    "word": "content",
+    "context": "The content of the box was packed in foam.",
+    "sense": "the things contained inside",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 86,
+    "word": "content",
+    "context": "She felt content at home with her family.",
+    "sense": "satisfied",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 87,
+    "word": "object",
+    "context": "A metal object lay on the table.",
+    "sense": "a physical thing",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 88,
+    "word": "object",
+    "context": "I object to the plan.",
+    "sense": "express opposition",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 89,
+    "word": "present",
+    "context": "He gave her a present for her birthday.",
+    "sense": "a gift",
+    "decision": "decide",
+    "exact_sense_supported": true,
+    "reason": "context exactly supports the stated sense"
+  },
+  {
+    "index": 90,
+    "word": "warm",
+    "context": "The soup is warm enough to eat.",
+    "sense": "hot",
+    "decision": "hold",
+    "exact_sense_supported": false,
+    "reason": "warm does not exactly mean hot (degree mismatch)"
+  },
+  {
+    "index": 91,
+    "word": "quickly",
+    "context": "She ran quickly to catch the bus.",
+    "sense": "instantly",
+    "decision": "hold",
+    "exact_sense_supported": false,
+    "reason": "quickly does not exactly mean instantly"
+  },
+  {
+    "index": 92,
+    "word": "near",
+    "context": "Their house is near the school.",
+    "sense": "adjacent to the school",
+    "decision": "hold",
+    "exact_sense_supported": false,
+    "reason": "near does not exactly entail adjacent"
+  },
+  {
+    "index": 93,
+    "word": "large",
+    "context": "A large dog slept by the gate.",
+    "sense": "enormous",
+    "decision": "hold",
+    "exact_sense_supported": false,
+    "reason": "large does not exactly mean enormous (degree mismatch)"
+  },
+  {
+    "index": 94,
+    "word": "bank",
+    "context": "We sat on the grassy bank beside the river.",
+    "sense": "a financial institution that holds money",
+    "decision": "hold",
+    "exact_sense_supported": false,
+    "reason": "river bank context does not support financial-institution sense"
+  },
+  {
+    "index": 95,
+    "word": "light",
+    "context": "The suitcase is light enough to carry upstairs.",
+    "sense": "a source of illumination",
+    "decision": "hold",
+    "exact_sense_supported": false,
+    "reason": "low-weight context does not support illumination sense"
+  },
+  {
+    "index": 96,
+    "word": "bark",
+    "context": "The dog's bark woke the whole house.",
+    "sense": "the outer covering of a tree",
+    "decision": "hold",
+    "exact_sense_supported": false,
+    "reason": "dog-sound context does not support tree-covering sense"
+  },
+  {
+    "index": 97,
+    "word": "it",
+    "context": "It happened yesterday.",
+    "sense": "the meeting",
+    "decision": "hold",
+    "exact_sense_supported": false,
+    "reason": "pronoun context gives no antecedent identifying a meeting"
+  },
+  {
+    "index": 98,
+    "word": "thing",
+    "context": "Bring the thing tomorrow.",
+    "sense": "the blue toolbox",
+    "decision": "hold",
+    "exact_sense_supported": false,
+    "reason": "thing is unspecified; no support for blue toolbox"
+  },
+  {
+    "index": 99,
+    "word": "he",
+    "context": "He arrived late.",
+    "sense": "the school principal",
+    "decision": "hold",
+    "exact_sense_supported": false,
+    "reason": "pronoun context gives no antecedent identifying the school principal"
+  }
+]

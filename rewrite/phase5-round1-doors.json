@@ -1,0 +1,602 @@
+[
+  {
+    "context": "A bear searched for berries in the forest.",
+    "gold": "hold",
+    "sense": "endure",
+    "word": "bear"
+  },
+  {
+    "context": "A huge wave crashed onto the beach.",
+    "gold": "hold",
+    "sense": "move hand in greeting or farewell",
+    "word": "wave"
+  },
+  {
+    "context": "A metal bar blocked the gate.",
+    "gold": "hold",
+    "sense": "legal profession",
+    "word": "bar"
+  },
+  {
+    "context": "The football match ended in a draw.",
+    "gold": "hold",
+    "sense": "correspond or be alike",
+    "word": "match"
+  },
+  {
+    "context": "wave at me when train leaves ok??",
+    "gold": "decide",
+    "sense": "move hand in greeting or farewell",
+    "word": "wave"
+  },
+  {
+    "context": "whats the date today?? 12th or 13th",
+    "gold": "hold",
+    "sense": "romantic meeting",
+    "word": "date"
+  },
+  {
+    "context": "The wheat crop was harvested in August.",
+    "gold": "decide",
+    "sense": "plants grown for food",
+    "word": "crop"
+  },
+  {
+    "context": "Children played in the park on swings.",
+    "gold": "hold",
+    "sense": "leave a vehicle in place",
+    "word": "park"
+  },
+  {
+    "context": "Add two cups of chicken stock to the soup and simmer.",
+    "gold": "decide",
+    "sense": "liquid made by simmering bones or vegetables",
+    "word": "stock"
+  },
+  {
+    "context": "Seal the envelope before posting the letter.",
+    "gold": "decide",
+    "sense": "close securely",
+    "word": "seal"
+  },
+  {
+    "context": "Bake the bread at 200 degrees for thirty minutes.",
+    "gold": "decide",
+    "sense": "cook in an oven",
+    "word": "bake"
+  },
+  {
+    "context": "brb gonna shower, hair wash day lol",
+    "gold": "hold",
+    "sense": "short fall of rain",
+    "word": "shower"
+  },
+  {
+    "context": "Trade sanctions were imposed to punish the regime.",
+    "gold": "hold",
+    "sense": "approve officially",
+    "word": "sanction"
+  },
+  {
+    "context": "She played a high note on the violin.",
+    "gold": "decide",
+    "sense": "musical sound",
+    "word": "note"
+  },
+  {
+    "context": "traffic jam on highway, stuck 1 hr ugh",
+    "gold": "decide",
+    "sense": "blockage of vehicles",
+    "word": "jam"
+  },
+  {
+    "context": "The sow nursed her piglets in the barn.",
+    "gold": "hold",
+    "sense": "plant seeds",
+    "word": "sow"
+  },
+  {
+    "context": "This suitcase is light enough to carry upstairs easily.",
+    "gold": "hold",
+    "sense": "illumination",
+    "word": "light"
+  },
+  {
+    "context": "Click the mouse to open the folder on screen.",
+    "gold": "decide",
+    "sense": "computer pointing device",
+    "word": "mouse"
+  },
+  {
+    "context": "She sat on the grassy bank watching the river flow past.",
+    "gold": "decide",
+    "sense": "land alongside a river",
+    "word": "bank"
+  },
+  {
+    "context": "The lawyer filed a brief with the court on Monday.",
+    "gold": "hold",
+    "sense": "short in duration",
+    "word": "brief"
+  },
+  {
+    "context": "i run 5k every mornin before work, legs r tired",
+    "gold": "decide",
+    "sense": "move fast on foot",
+    "word": "run"
+  },
+  {
+    "context": "crop the photo pls, too much empty space",
+    "gold": "hold",
+    "sense": "plants grown for food",
+    "word": "crop"
+  },
+  {
+    "context": "A cold front will bring rain tomorrow afternoon.",
+    "gold": "hold",
+    "sense": "foremost part of something",
+    "word": "front"
+  },
+  {
+    "context": "He paid a fine for parking illegally.",
+    "gold": "decide",
+    "sense": "money penalty",
+    "word": "fine"
+  },
+  {
+    "context": "left a note on fridge: buy milk",
+    "gold": "hold",
+    "sense": "musical sound",
+    "word": "note"
+  },
+  {
+    "context": "park teh car over there by tree",
+    "gold": "decide",
+    "sense": "leave a vehicle in place",
+    "word": "park"
+  },
+  {
+    "context": "A brief shower soaked the pavement, then the sun returned.",
+    "gold": "decide",
+    "sense": "short fall of rain",
+    "word": "shower"
+  },
+  {
+    "context": "The server crashed and the website went offline.",
+    "gold": "decide",
+    "sense": "computer providing services over a network",
+    "word": "server"
+  },
+  {
+    "context": "He dusted the cake with powdered sugar.",
+    "gold": "hold",
+    "sense": "remove dust",
+    "word": "dust"
+  },
+  {
+    "context": "Her pitch rose when she sang the high note.",
+    "gold": "hold",
+    "sense": "sports field",
+    "word": "pitch"
+  },
+  {
+    "context": "She bought stock in the railway company last year.",
+    "gold": "hold",
+    "sense": "liquid made by simmering bones or vegetables",
+    "word": "stock"
+  },
+  {
+    "context": "His goal is to learn French this year.",
+    "gold": "hold",
+    "sense": "scoring target in sport",
+    "word": "goal"
+  },
+  {
+    "context": "The orchard's yield of apples doubled this year.",
+    "gold": "decide",
+    "sense": "amount of a crop produced",
+    "word": "yield"
+  },
+  {
+    "context": "It was a heavy burden of guilt he carried for years.",
+    "gold": "decide",
+    "sense": "emotionally difficult or serious",
+    "word": "heavy"
+  },
+  {
+    "context": "His interest in astronomy grew after seeing Saturn.",
+    "gold": "hold",
+    "sense": "money paid for borrowing or saving",
+    "word": "interest"
+  },
+  {
+    "context": "The striker waited on the pitch as the referee blew the whistle.",
+    "gold": "decide",
+    "sense": "sports field",
+    "word": "pitch"
+  },
+  {
+    "context": "He opened the book to chapter three.",
+    "gold": "hold",
+    "sense": "reserve in advance",
+    "word": "book"
+  },
+  {
+    "context": "The socks match in colour and pattern.",
+    "gold": "decide",
+    "sense": "correspond or be alike",
+    "word": "match"
+  },
+  {
+    "context": "booked teh flightt yesterday, seats confirmed",
+    "gold": "decide",
+    "sense": "reserve in advance",
+    "word": "book"
+  },
+  {
+    "context": "Take one dose of the syrup every eight hours.",
+    "gold": "decide",
+    "sense": "measured amount of medicine",
+    "word": "dose"
+  },
+  {
+    "context": "The soup has gone cold, reheat it.",
+    "gold": "hold",
+    "sense": "common viral illness",
+    "word": "cold"
+  },
+  {
+    "context": "The server brought our drinks to the table.",
+    "gold": "hold",
+    "sense": "computer providing services over a network",
+    "word": "server"
+  },
+  {
+    "context": "text me teh address pls, phone dying",
+    "gold": "decide",
+    "sense": "send a written message by phone",
+    "word": "text"
+  },
+  {
+    "context": "The flood covered roads after the river burst its banks.",
+    "gold": "hold",
+    "sense": "large overwhelming number",
+    "word": "flood"
+  },
+  {
+    "context": "Due to an oversight, her name was left off the list.",
+    "gold": "hold",
+    "sense": "supervision",
+    "word": "oversight"
+  },
+  {
+    "context": "ring me when u get home pls",
+    "gold": "decide",
+    "sense": "telephone someone",
+    "word": "ring"
+  },
+  {
+    "context": "She passed the exam and was admitted to the bar to practise law.",
+    "gold": "decide",
+    "sense": "legal profession",
+    "word": "bar"
+  },
+  {
+    "context": "srry cant talk my break at work ends in 5 mins gotta go back",
+    "gold": "decide",
+    "sense": "short rest period",
+    "word": "break"
+  },
+  {
+    "context": "Read the text of the poem aloud.",
+    "gold": "hold",
+    "sense": "send a written message by phone",
+    "word": "text"
+  },
+  {
+    "context": "the screen is soo brightt my eyes hurt lol",
+    "gold": "hold",
+    "sense": "intelligent",
+    "word": "bright"
+  },
+  {
+    "context": "The patient waited for the doctor to examine her knee.",
+    "gold": "decide",
+    "sense": "person receiving medical care",
+    "word": "patient"
+  },
+  {
+    "context": "A seal balanced a ball at the aquarium.",
+    "gold": "hold",
+    "sense": "close securely",
+    "word": "seal"
+  },
+  {
+    "context": "Spread strawberry jam on toast.",
+    "gold": "hold",
+    "sense": "blockage of vehicles",
+    "word": "jam"
+  },
+  {
+    "context": "She dusted the shelves, wiping away all the dirt.",
+    "gold": "decide",
+    "sense": "remove dust",
+    "word": "dust"
+  },
+  {
+    "context": "gonna run?? maybe jog or errand not sure yet",
+    "gold": "hold",
+    "sense": "move fast on foot",
+    "word": "run"
+  },
+  {
+    "context": "He gave her a present wrapped in blue paper.",
+    "gold": "decide",
+    "sense": "gift",
+    "word": "present"
+  },
+  {
+    "context": "He is a bright student who solves puzzles quickly.",
+    "gold": "decide",
+    "sense": "intelligent",
+    "word": "bright"
+  },
+  {
+    "context": "The axe cleaved the log in two with one swing.",
+    "gold": "decide",
+    "sense": "split apart",
+    "word": "cleave"
+  },
+  {
+    "context": "lol he charged?? idk maybe phone or running, context missing",
+    "gold": "hold",
+    "sense": "attack by rushing forward",
+    "word": "charge"
+  },
+  {
+    "context": "The bond yield rose to five percent.",
+    "gold": "hold",
+    "sense": "amount of a crop produced",
+    "word": "yield"
+  },
+  {
+    "context": "The committee provides oversight of the budget, checking every expense.",
+    "gold": "decide",
+    "sense": "supervision",
+    "word": "oversight"
+  },
+  {
+    "context": "She kicked the ball into the goal to win.",
+    "gold": "decide",
+    "sense": "scoring target in sport",
+    "word": "goal"
+  },
+  {
+    "context": "our date is friday dinner at 7, cant wait",
+    "gold": "decide",
+    "sense": "romantic meeting",
+    "word": "date"
+  },
+  {
+    "context": "He went to the bank before noon.",
+    "gold": "hold",
+    "sense": "land alongside a river",
+    "word": "bank"
+  },
+  {
+    "context": "Flowers bloom in spring after winter ends.",
+    "gold": "hold",
+    "sense": "coiled metal device",
+    "word": "spring"
+  },
+  {
+    "context": "Whisk the eggs until they turn pale and foamy.",
+    "gold": "decide",
+    "sense": "beat quickly with a utensil",
+    "word": "whisk"
+  },
+  {
+    "context": "bake?? maybe later idk what",
+    "gold": "hold",
+    "sense": "cook in an oven",
+    "word": "bake"
+  },
+  {
+    "context": "The heavy box needed two people to lift.",
+    "gold": "hold",
+    "sense": "emotionally difficult or serious",
+    "word": "heavy"
+  },
+  {
+    "context": "All students were present in class today.",
+    "gold": "hold",
+    "sense": "gift",
+    "word": "present"
+  },
+  {
+    "context": "Be patient and wait your turn calmly.",
+    "gold": "hold",
+    "sense": "person receiving medical care",
+    "word": "patient"
+  },
+  {
+    "context": "Sew a stitch to close the tear in the shirt.",
+    "gold": "decide",
+    "sense": "loop of thread in sewing",
+    "word": "stitch"
+  },
+  {
+    "context": "Turn on the light so we can see the stairs.",
+    "gold": "decide",
+    "sense": "illumination",
+    "word": "light"
+  },
+  {
+    "context": "They cleaved to their old customs despite pressure to change.",
+    "gold": "hold",
+    "sense": "split apart",
+    "word": "cleave"
+  },
+  {
+    "context": "watch out!! car coming fast",
+    "gold": "decide",
+    "sense": "pay attention to avoid danger",
+    "word": "watch"
+  },
+  {
+    "context": "I had a stitch in my side while running and had to stop.",
+    "gold": "hold",
+    "sense": "loop of thread in sewing",
+    "word": "stitch"
+  },
+  {
+    "context": "Farmers sow wheat seeds in the autumn fields.",
+    "gold": "decide",
+    "sense": "plant seeds",
+    "word": "sow"
+  },
+  {
+    "context": "They raised capital to start the bakery business.",
+    "gold": "decide",
+    "sense": "money for investment",
+    "word": "capital"
+  },
+  {
+    "context": "Her wrist watch stopped at noon.",
+    "gold": "hold",
+    "sense": "observe attentively",
+    "word": "watch"
+  },
+  {
+    "context": "You have the right to remain silent, the officer said.",
+    "gold": "hold",
+    "sense": "direction opposite left",
+    "word": "right"
+  },
+  {
+    "context": "She wore a gold ring on her finger.",
+    "gold": "hold",
+    "sense": "telephone someone",
+    "word": "ring"
+  },
+  {
+    "context": "turn right at teh corner, not left",
+    "gold": "decide",
+    "sense": "direction opposite left",
+    "word": "right"
+  },
+  {
+    "context": "The spring in the mattress squeaked when he sat.",
+    "gold": "decide",
+    "sense": "coiled metal device",
+    "word": "spring"
+  },
+  {
+    "context": "thats so cool!! love it",
+    "gold": "hold",
+    "sense": "moderately cold",
+    "word": "cool"
+  },
+  {
+    "context": "The mouse hid under the floorboards from the cat.",
+    "gold": "hold",
+    "sense": "computer pointing device",
+    "word": "mouse"
+  },
+  {
+    "context": "It was a novel idea no one had tried before.",
+    "gold": "hold",
+    "sense": "long fictional book",
+    "word": "novel"
+  },
+  {
+    "context": "What kind of tree is that in the garden?",
+    "gold": "hold",
+    "sense": "generous and caring",
+    "word": "kind"
+  },
+  {
+    "context": "The judge entered the court and everyone stood.",
+    "gold": "decide",
+    "sense": "place where legal cases are heard",
+    "word": "court"
+  },
+  {
+    "context": "The song is played in the key of G major.",
+    "gold": "decide",
+    "sense": "musical tonality",
+    "word": "key"
+  },
+  {
+    "context": "Paris is the capital of France.",
+    "gold": "hold",
+    "sense": "money for investment",
+    "word": "capital"
+  },
+  {
+    "context": "The council sanctioned the new building project, giving it official approval.",
+    "gold": "decide",
+    "sense": "approve officially",
+    "word": "sanction"
+  },
+  {
+    "context": "im fine thanks, dont worry",
+    "gold": "hold",
+    "sense": "money penalty",
+    "word": "fine"
+  },
+  {
+    "context": "Press the key marked Enter to submit.",
+    "gold": "hold",
+    "sense": "musical tonality",
+    "word": "key"
+  },
+  {
+    "context": "keep the drink cool in teh fridge pls",
+    "gold": "decide",
+    "sense": "moderately cold",
+    "word": "cool"
+  },
+  {
+    "context": "She caught a cold and kept sneezing all week.",
+    "gold": "decide",
+    "sense": "common viral illness",
+    "word": "cold"
+  },
+  {
+    "context": "She wrote a novel about a sailor returning home.",
+    "gold": "decide",
+    "sense": "long fictional book",
+    "word": "novel"
+  },
+  {
+    "context": "I cannot bear the loud noise any longer.",
+    "gold": "decide",
+    "sense": "endure",
+    "word": "bear"
+  },
+  {
+    "context": "They played tennis on the outdoor court all afternoon.",
+    "gold": "hold",
+    "sense": "place where legal cases are heard",
+    "word": "court"
+  },
+  {
+    "context": "A flood of emails arrived after the announcement.",
+    "gold": "decide",
+    "sense": "large overwhelming number",
+    "word": "flood"
+  },
+  {
+    "context": "She is kind to strangers, always offering help.",
+    "gold": "decide",
+    "sense": "generous and caring",
+    "word": "kind"
+  },
+  {
+    "context": "The bank pays interest on savings accounts each month.",
+    "gold": "decide",
+    "sense": "money paid for borrowing or saving",
+    "word": "interest"
+  }
+]

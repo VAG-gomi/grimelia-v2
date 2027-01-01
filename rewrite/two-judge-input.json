@@ -1,0 +1,502 @@
+[
+  {
+    "word": "bank",
+    "context": "We spread a blanket on the grassy bank beside the slow river.",
+    "sense": "sloping land alongside a river"
+  },
+  {
+    "word": "bat",
+    "context": "She swung the bat and sent the baseball over the fence.",
+    "sense": "a club used to hit a ball in baseball"
+  },
+  {
+    "word": "crane",
+    "context": "The tower crane lifted the steel beams to the top of the building.",
+    "sense": "a machine for lifting and moving heavy loads"
+  },
+  {
+    "word": "spring",
+    "context": "Tulips bloomed in spring, after the last winter frost.",
+    "sense": "the season between winter and summer"
+  },
+  {
+    "word": "light",
+    "context": "The suitcase was light enough for the child to carry upstairs.",
+    "sense": "not heavy"
+  },
+  {
+    "word": "match",
+    "context": "The tennis match lasted three hours before a winner emerged.",
+    "sense": "a contest between players or teams"
+  },
+  {
+    "word": "fair",
+    "context": "The judge was fair, giving both sides equal time to speak.",
+    "sense": "just and impartial"
+  },
+  {
+    "word": "bark",
+    "context": "The rough bark of the oak protected the wood beneath it.",
+    "sense": "the outer covering of a tree trunk"
+  },
+  {
+    "word": "wave",
+    "context": "A tall wave crashed onto the rocks and soaked our shoes.",
+    "sense": "a moving ridge of water on the sea"
+  },
+  {
+    "word": "rock",
+    "context": "He picked up a smooth rock from the beach and put it in his pocket.",
+    "sense": "a piece of hard mineral material"
+  },
+  {
+    "word": "jam",
+    "context": "A traffic jam on the motorway delayed us for an hour.",
+    "sense": "a congestion of vehicles that cannot move freely"
+  },
+  {
+    "word": "park",
+    "context": "Please park the car in the marked space near the entrance.",
+    "sense": "to leave a vehicle in a particular place"
+  },
+  {
+    "word": "watch",
+    "context": "They sat together to watch the film from beginning to end.",
+    "sense": "to look at something attentively for a period of time"
+  },
+  {
+    "word": "novel",
+    "context": "Her novel approach to the problem surprised everyone on the team.",
+    "sense": "new and original"
+  },
+  {
+    "word": "current",
+    "context": "The newspaper reports current events from around the world.",
+    "sense": "happening or existing now"
+  },
+  {
+    "word": "present",
+    "context": "He wrapped the birthday present in blue paper and ribbon.",
+    "sense": "something given as a gift"
+  },
+  {
+    "word": "letter",
+    "context": "A letter from her sister arrived in the morning post.",
+    "sense": "a written message sent to someone"
+  },
+  {
+    "word": "capital",
+    "context": "Paris is the capital of France and the seat of its government.",
+    "sense": "the main city where a country's government is based"
+  },
+  {
+    "word": "date",
+    "context": "She circled the date of the exam on her calendar.",
+    "sense": "a particular day identified by day, month, and year"
+  },
+  {
+    "word": "palm",
+    "context": "He held the coin flat in the palm of his hand.",
+    "sense": "the inner surface of the hand"
+  },
+  {
+    "word": "trunk",
+    "context": "The elephant sprayed water over its back with its trunk.",
+    "sense": "the long flexible nose of an elephant"
+  },
+  {
+    "word": "ring",
+    "context": "We heard the church bell ring across the valley at noon.",
+    "sense": "to make a clear resonant sound"
+  },
+  {
+    "word": "sink",
+    "context": "The damaged boat began to sink below the surface of the lake.",
+    "sense": "to go down below the surface of water"
+  },
+  {
+    "word": "bear",
+    "context": "She could not bear the pain any longer and called the doctor.",
+    "sense": "to endure something unpleasant"
+  },
+  {
+    "word": "mint",
+    "context": "Fresh mint leaves gave the tea a cool, aromatic flavour.",
+    "sense": "an aromatic herb with cool-tasting leaves"
+  },
+  {
+    "word": "squash",
+    "context": "We roasted the squash with olive oil and served it for dinner.",
+    "sense": "a gourd vegetable eaten cooked"
+  },
+  {
+    "word": "seal",
+    "context": "Seal the envelope firmly before you put it in the postbox.",
+    "sense": "to close something securely"
+  },
+  {
+    "word": "nail",
+    "context": "He hammered a nail into the wooden board to hang the picture.",
+    "sense": "a metal spike driven into material to fasten things"
+  },
+  {
+    "word": "scale",
+    "context": "Each scale on the fish overlapped the next like a tiny tile.",
+    "sense": "a small flat plate covering the skin of a fish"
+  },
+  {
+    "word": "ruler",
+    "context": "Use a ruler to draw a straight line ten centimetres long.",
+    "sense": "a straight strip marked for measuring length"
+  },
+  {
+    "word": "point",
+    "context": "The point of the needle easily pierced the thin cloth.",
+    "sense": "the sharp tip of something"
+  },
+  {
+    "word": "well",
+    "context": "Villagers drew water from the deep well behind the houses.",
+    "sense": "a hole dug into the ground to reach water"
+  },
+  {
+    "word": "foot",
+    "context": "The village sits at the foot of the mountain, where the slope begins.",
+    "sense": "the base or lowest part of something"
+  },
+  {
+    "word": "head",
+    "context": "As head of the department, she approves every new hire.",
+    "sense": "the person in charge of an organisation or group"
+  },
+  {
+    "word": "arm",
+    "context": "He rested his elbow on the arm of the chair.",
+    "sense": "a side support of a chair for resting the arm"
+  },
+  {
+    "word": "eye",
+    "context": "Thread the cotton through the eye of the needle.",
+    "sense": "the hole in a needle through which thread passes"
+  },
+  {
+    "word": "mouth",
+    "context": "The port was built at the mouth of the river, where it meets the sea.",
+    "sense": "the place where a river enters the sea or a lake"
+  },
+  {
+    "word": "bridge",
+    "context": "Cars crossed the bridge over the river to reach the other town.",
+    "sense": "a structure carrying a road over a river or similar obstacle"
+  },
+  {
+    "word": "train",
+    "context": "Experienced nurses train new staff in safe patient care.",
+    "sense": "to teach someone the skills needed for a job or activity"
+  },
+  {
+    "word": "fly",
+    "context": "A fly landed on the rim of the glass and rubbed its legs.",
+    "sense": "a small winged insect"
+  },
+  {
+    "word": "duck",
+    "context": "Duck your head as you pass under the low branch.",
+    "sense": "to lower the head or body quickly to avoid something"
+  },
+  {
+    "word": "tie",
+    "context": "Tie your shoelaces tightly so they do not trip you.",
+    "sense": "to fasten something with a knot"
+  },
+  {
+    "word": "book",
+    "context": "I will book a table for two at the restaurant tonight.",
+    "sense": "to reserve something in advance"
+  },
+  {
+    "word": "check",
+    "context": "Check your answers carefully before handing in the test.",
+    "sense": "to examine something to verify it is correct"
+  },
+  {
+    "word": "charge",
+    "context": "Plug in the phone to charge its battery overnight.",
+    "sense": "to supply a battery with electrical energy"
+  },
+  {
+    "word": "draw",
+    "context": "The child used a pencil to draw a picture of a house.",
+    "sense": "to produce an image with a pencil or pen"
+  },
+  {
+    "word": "drop",
+    "context": "A single drop of rain fell on the open page.",
+    "sense": "a small round amount of liquid"
+  },
+  {
+    "word": "fall",
+    "context": "In autumn the leaves fall from the trees to the ground.",
+    "sense": "to move downward under gravity"
+  },
+  {
+    "word": "fire",
+    "context": "The company decided to fire the manager for repeated misconduct.",
+    "sense": "to dismiss someone from a job"
+  },
+  {
+    "word": "hand",
+    "context": "Please hand me the book from the top shelf.",
+    "sense": "to give or pass something to someone"
+  },
+  {
+    "word": "land",
+    "context": "The plane will land at the airport in twenty minutes.",
+    "sense": "to come down to the ground after flying"
+  },
+  {
+    "word": "lead",
+    "context": "She will lead the team through the final stage of the project.",
+    "sense": "to guide or be in charge of a group"
+  },
+  {
+    "word": "lift",
+    "context": "Lift the box onto the table using both hands.",
+    "sense": "to raise something to a higher position"
+  },
+  {
+    "word": "miss",
+    "context": "If we leave late, we will miss the last train home.",
+    "sense": "to fail to catch a vehicle or attend an event"
+  },
+  {
+    "word": "move",
+    "context": "They plan to move to a larger house near the school.",
+    "sense": "to change the place where one lives"
+  },
+  {
+    "word": "play",
+    "context": "He learned to play the piano as a young boy.",
+    "sense": "to perform music on an instrument"
+  },
+  {
+    "word": "post",
+    "context": "Post this letter today so it arrives before the weekend.",
+    "sense": "to send something by mail"
+  },
+  {
+    "word": "rest",
+    "context": "After the long hike, we sat down to rest in the shade.",
+    "sense": "to relax and stop activity for a while"
+  },
+  {
+    "word": "row",
+    "context": "They took turns to row the boat across the calm lake.",
+    "sense": "to propel a boat using oars"
+  },
+  {
+    "word": "run",
+    "context": "She and her brother run a small bakery in the town centre.",
+    "sense": "to manage or operate a business"
+  },
+  {
+    "word": "set",
+    "context": "Set the table with plates, glasses, and cutlery for six people.",
+    "sense": "to arrange items on a table ready for a meal"
+  },
+  {
+    "word": "sign",
+    "context": "Both parties will sign the contract to make the agreement official.",
+    "sense": "to write one's name to show agreement"
+  },
+  {
+    "word": "sit",
+    "context": "Please sit on the chair and make yourself comfortable.",
+    "sense": "to rest one's weight on a seat with the body upright"
+  },
+  {
+    "word": "stand",
+    "context": "We had to stand in the queue for nearly an hour.",
+    "sense": "to be upright on one's feet"
+  },
+  {
+    "word": "strike",
+    "context": "Strike the match against the box to light the candle.",
+    "sense": "to rub a match so that it ignites"
+  },
+  {
+    "word": "suit",
+    "context": "He wore a dark suit with a white shirt to the interview.",
+    "sense": "a set of matching jacket and trousers worn together"
+  },
+  {
+    "word": "switch",
+    "context": "Switch the lights off when you leave the room.",
+    "sense": "to operate a control to turn a device on or off"
+  },
+  {
+    "word": "tear",
+    "context": "Do not tear the page out of the notebook.",
+    "sense": "to rip something apart"
+  },
+  {
+    "word": "turn",
+    "context": "Turn the page to read the next chapter of the story.",
+    "sense": "to move something so another side faces up"
+  },
+  {
+    "word": "wake",
+    "context": "Farmers wake at dawn to begin work in the fields.",
+    "sense": "to stop sleeping"
+  },
+  {
+    "word": "warm",
+    "context": "The warm soup steamed gently in the bowl.",
+    "sense": "moderately hot in temperature"
+  },
+  {
+    "word": "bright",
+    "context": "The bright lamp lit every corner of the small room.",
+    "sense": "giving out a lot of light"
+  },
+  {
+    "word": "cold",
+    "context": "A cold wind blew across the frozen lake.",
+    "sense": "low in temperature"
+  },
+  {
+    "word": "sharp",
+    "context": "The sharp knife sliced through the tomato with ease.",
+    "sense": "having a fine cutting edge"
+  },
+  {
+    "word": "soft",
+    "context": "She sank into the soft pillow and closed her eyes.",
+    "sense": "not hard; yielding easily to pressure"
+  },
+  {
+    "word": "hard",
+    "context": "That was a hard problem, and nobody solved it quickly.",
+    "sense": "difficult to do or understand"
+  },
+  {
+    "word": "right",
+    "context": "You gave the right answer to the final question.",
+    "sense": "correct"
+  },
+  {
+    "word": "left",
+    "context": "Turn left at the corner, away from the main road.",
+    "sense": "the direction opposite to right"
+  },
+  {
+    "word": "free",
+    "context": "Children under five get a free ticket and pay nothing.",
+    "sense": "costing nothing"
+  },
+  {
+    "word": "open",
+    "context": "The shop is open until nine and welcomes customers all evening.",
+    "sense": "available for customers or visitors"
+  },
+  {
+    "word": "close",
+    "context": "She confides in her close friend about everything.",
+    "sense": "intimate and familiar in a relationship"
+  },
+  {
+    "word": "fine",
+    "context": "Fine sand slipped easily through her fingers at the beach.",
+    "sense": "consisting of very small particles"
+  },
+  {
+    "word": "plain",
+    "context": "He wore a plain shirt with no pattern or decoration.",
+    "sense": "simple and undecorated"
+  },
+  {
+    "word": "rich",
+    "context": "Vegetables grew well in the rich soil of the garden.",
+    "sense": "fertile and full of nutrients"
+  },
+  {
+    "word": "poor",
+    "context": "The poor quality of the recording made the voices hard to hear.",
+    "sense": "low in standard"
+  },
+  {
+    "word": "deep",
+    "context": "His deep voice rumbled at a low pitch across the hall.",
+    "sense": "low in pitch"
+  },
+  {
+    "word": "high",
+    "context": "The high price of the house put it beyond their budget.",
+    "sense": "large in amount"
+  },
+  {
+    "word": "low",
+    "context": "Keep the television at low volume so the baby stays asleep.",
+    "sense": "quiet; not loud"
+  },
+  {
+    "word": "strong",
+    "context": "The strong coffee had an intense, concentrated flavour.",
+    "sense": "concentrated and intense in flavour"
+  },
+  {
+    "word": "weak",
+    "context": "The weak tea tasted diluted, with barely any flavour.",
+    "sense": "diluted and not strong in flavour"
+  },
+  {
+    "word": "bright",
+    "context": "The bright student solved the puzzle faster than anyone else.",
+    "sense": "giving out a lot of light"
+  },
+  {
+    "word": "heavy",
+    "context": "Heavy rain flooded the streets within an hour.",
+    "sense": "weighing a great deal"
+  },
+  {
+    "word": "warm",
+    "context": "They gave the visitors a warm welcome at the door.",
+    "sense": "moderately hot in temperature"
+  },
+  {
+    "word": "sharp",
+    "context": "Her sharp mind noticed the flaw in the argument at once.",
+    "sense": "having a fine cutting edge"
+  },
+  {
+    "word": "sanction",
+    "context": "The committee voted to sanction the plan, approving it for funding.",
+    "sense": "to penalise someone for wrongdoing"
+  },
+  {
+    "word": "oversight",
+    "context": "Under the manager's oversight, every stage of the work was supervised.",
+    "sense": "a mistake caused by carelessness"
+  },
+  {
+    "word": "left",
+    "context": "She left the office early and went straight home.",
+    "sense": "remained in a place"
+  },
+  {
+    "word": "bat",
+    "context": "She saw a bat near the shed.",
+    "sense": "a flying mammal active at night"
+  },
+  {
+    "word": "fair",
+    "context": "It was fair.",
+    "sense": "just and impartial"
+  },
+  {
+    "word": "match",
+    "context": "He found a match.",
+    "sense": "a contest between players or teams"
+  }
+]

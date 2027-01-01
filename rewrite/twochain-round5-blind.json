@@ -1,0 +1,502 @@
+[
+  {
+    "word": "bank",
+    "context": "We sat on the grassy bank watching the river flow below.",
+    "sense": "land beside a river"
+  },
+  {
+    "word": "bat",
+    "context": "A bat flew out of the cave at dusk, flapping its wings.",
+    "sense": "flying mammal"
+  },
+  {
+    "word": "crane",
+    "context": "The crane waded through the marsh on long, thin legs.",
+    "sense": "tall wading bird"
+  },
+  {
+    "word": "light",
+    "context": "The empty cardboard box was light enough to lift with one hand.",
+    "sense": "low in weight"
+  },
+  {
+    "word": "match",
+    "context": "They talked briefly about the match.",
+    "sense": "contest between teams or players"
+  },
+  {
+    "word": "bark",
+    "context": "The rough bark protected the trunk of the oak tree.",
+    "sense": "outer covering of a tree"
+  },
+  {
+    "word": "wave",
+    "context": "A large wave crashed onto the beach and soaked our shoes.",
+    "sense": "moving ridge of water in the sea"
+  },
+  {
+    "word": "palm",
+    "context": "The palm tree swayed above the beach in the warm breeze.",
+    "sense": "tropical tree with large divided leaves"
+  },
+  {
+    "word": "ring",
+    "context": "She wore a gold ring on her finger.",
+    "sense": "circular band worn as jewellery"
+  },
+  {
+    "word": "rock",
+    "context": "We climbed onto a large rock beside the mountain path.",
+    "sense": "large piece of stone"
+  },
+  {
+    "word": "jam",
+    "context": "He spread strawberry jam on his toast.",
+    "sense": "sweet fruit preserve"
+  },
+  {
+    "word": "pitch",
+    "context": "The footballers warmed up on the pitch before the game.",
+    "sense": "sports playing field"
+  },
+  {
+    "word": "seal",
+    "context": "The seal swam through the cold water and climbed onto the ice.",
+    "sense": "sea mammal with flippers"
+  },
+  {
+    "word": "club",
+    "context": "She joined the chess club and met its members every Friday.",
+    "sense": "organised group with a shared interest"
+  },
+  {
+    "word": "bow",
+    "context": "She tied the ribbon into a neat bow on the gift box.",
+    "sense": "knot with two loops"
+  },
+  {
+    "word": "lead",
+    "context": "The old water pipes were made of lead.",
+    "sense": "heavy grey metal"
+  },
+  {
+    "word": "tear",
+    "context": "There was a small tear in the sleeve of his jacket.",
+    "sense": "rip in material"
+  },
+  {
+    "word": "spring",
+    "context": "The mattress spring squeaked whenever he sat down.",
+    "sense": "season after winter"
+  },
+  {
+    "word": "date",
+    "context": "She ate a sweet date with her tea.",
+    "sense": "sweet brown fruit of a palm tree"
+  },
+  {
+    "word": "fair",
+    "context": "The judge made a fair decision after hearing both sides.",
+    "sense": "just and reasonable"
+  },
+  {
+    "word": "duck",
+    "context": "The duck quacked as it swam across the pond.",
+    "sense": "waterbird with a broad flat bill"
+  },
+  {
+    "word": "watch",
+    "context": "We went to the park to watch birds through binoculars.",
+    "sense": "look at attentively"
+  },
+  {
+    "word": "letter",
+    "context": "The word begins with the letter B.",
+    "sense": "character of the alphabet"
+  },
+  {
+    "word": "mole",
+    "context": "She pointed toward the mole.",
+    "sense": "small burrowing mammal"
+  },
+  {
+    "word": "pupil",
+    "context": "The pupil of her eye narrowed in the bright light.",
+    "sense": "opening in the centre of the eye"
+  },
+  {
+    "word": "yard",
+    "context": "The children played in the yard behind the house.",
+    "sense": "ground around a house"
+  },
+  {
+    "word": "novel",
+    "context": "She read a long novel about a sea voyage.",
+    "sense": "long fictional story in book form"
+  },
+  {
+    "word": "mint",
+    "context": "Fresh mint leaves gave the tea a cool flavour.",
+    "sense": "aromatic herb"
+  },
+  {
+    "word": "rose",
+    "context": "A red rose bloomed beside the garden fence.",
+    "sense": "flower with layered petals and thorns"
+  },
+  {
+    "word": "can",
+    "context": "He opened a can of beans for dinner.",
+    "sense": "metal container for food or drink"
+  },
+  {
+    "word": "park",
+    "context": "Families picnicked in the park beside the lake.",
+    "sense": "public green space for recreation"
+  },
+  {
+    "word": "foot",
+    "context": "She hurt her foot while running barefoot on the stones.",
+    "sense": "body part at the end of the leg"
+  },
+  {
+    "word": "head",
+    "context": "The head of the department approved the new plan.",
+    "sense": "person in charge"
+  },
+  {
+    "word": "arm",
+    "context": "He raised his arm to wave at the train.",
+    "sense": "upper limb from shoulder to hand"
+  },
+  {
+    "word": "leg",
+    "context": "One leg of the table wobbled on the uneven floor.",
+    "sense": "supporting part of a table"
+  },
+  {
+    "word": "key",
+    "context": "She turned the key in the front-door lock.",
+    "sense": "metal tool for operating a lock"
+  },
+  {
+    "word": "note",
+    "context": "The singer held a high note at the end of the song.",
+    "sense": "musical sound of a particular pitch"
+  },
+  {
+    "word": "pen",
+    "context": "He signed the form with a blue pen.",
+    "sense": "instrument for writing with ink"
+  },
+  {
+    "word": "bear",
+    "context": "She could not bear the loud noise any longer.",
+    "sense": "large heavy mammal"
+  },
+  {
+    "word": "train",
+    "context": "The train arrived at the station ten minutes late.",
+    "sense": "railway vehicle carrying passengers"
+  },
+  {
+    "word": "tie",
+    "context": "He wore a striped tie around his neck with his suit.",
+    "sense": "narrow strip of cloth worn around the neck"
+  },
+  {
+    "word": "glass",
+    "context": "She filled a glass with cold water and drank it.",
+    "sense": "drinking vessel"
+  },
+  {
+    "word": "plate",
+    "context": "He put the cooked rice onto a clean plate.",
+    "sense": "flat dish for serving food"
+  },
+  {
+    "word": "current",
+    "context": "An electric current flowed through the wire to the lamp.",
+    "sense": "flow of electricity"
+  },
+  {
+    "word": "charge",
+    "context": "The delivery charge was five pounds.",
+    "sense": "amount of money asked for a service"
+  },
+  {
+    "word": "fine",
+    "context": "He paid a fine for parking in a restricted area.",
+    "sense": "money paid as a penalty"
+  },
+  {
+    "word": "sentence",
+    "context": "The sentence ended with a full stop.",
+    "sense": "grammatical unit expressing a complete thought"
+  },
+  {
+    "word": "subject",
+    "context": "History was her favourite subject at school.",
+    "sense": "area of study"
+  },
+  {
+    "word": "point",
+    "context": "The sharp point of the needle pricked her finger.",
+    "sense": "sharp tapered end"
+  },
+  {
+    "word": "port",
+    "context": "The port was mentioned in the letter.",
+    "sense": "harbour where ships dock"
+  },
+  {
+    "word": "bridge",
+    "context": "Cars crossed the bridge over the wide river.",
+    "sense": "structure carrying a road over an obstacle"
+  },
+  {
+    "word": "market",
+    "context": "Stalls at the market sold vegetables, bread, and flowers.",
+    "sense": "place where goods are bought and sold"
+  },
+  {
+    "word": "state",
+    "context": "The state of the old building was poor after years of neglect.",
+    "sense": "condition of something"
+  },
+  {
+    "word": "line",
+    "context": "We stood in line at the ticket counter for twenty minutes.",
+    "sense": "queue of people"
+  },
+  {
+    "word": "rule",
+    "context": "The rule forbids smoking inside the building.",
+    "sense": "regulation governing behaviour"
+  },
+  {
+    "word": "cast",
+    "context": "The cast of the play received loud applause from the audience.",
+    "sense": "actors in a play or film"
+  },
+  {
+    "word": "organ",
+    "context": "The heart is an organ that pumps blood around the body.",
+    "sense": "body part with a particular function"
+  },
+  {
+    "word": "cell",
+    "context": "Under the microscope, each cell had a visible nucleus.",
+    "sense": "smallest structural unit of a living organism"
+  },
+  {
+    "word": "coach",
+    "context": "The coach trained the athletes before the championship.",
+    "sense": "person who trains a sports team or athlete"
+  },
+  {
+    "word": "fan",
+    "context": "The electric fan blew cool air across the room.",
+    "sense": "device with rotating blades that moves air"
+  },
+  {
+    "word": "trip",
+    "context": "Our trip to the coast lasted three days.",
+    "sense": "journey to a place"
+  },
+  {
+    "word": "trunk",
+    "context": "He packed his clothes in a trunk for the journey.",
+    "sense": "elephant's long nose"
+  },
+  {
+    "word": "fall",
+    "context": "We watched a dry leaf fall slowly to the ground.",
+    "sense": "move downward"
+  },
+  {
+    "word": "drop",
+    "context": "A drop of rain landed on her cheek.",
+    "sense": "small rounded amount of liquid"
+  },
+  {
+    "word": "present",
+    "context": "She wrapped the present in bright paper for his birthday.",
+    "sense": "gift"
+  },
+  {
+    "word": "address",
+    "context": "Write your home address on the envelope.",
+    "sense": "details of where someone lives"
+  },
+  {
+    "word": "mine",
+    "context": "Workers extracted coal from deep inside the mine.",
+    "sense": "excavation for extracting minerals"
+  },
+  {
+    "word": "kind",
+    "context": "This kind of apple is sweet and crisp.",
+    "sense": "type or category"
+  },
+  {
+    "word": "sort",
+    "context": "What sort of fabric is this dress made from?",
+    "sense": "type or category"
+  },
+  {
+    "word": "row",
+    "context": "We sat in the front row of seats at the theatre.",
+    "sense": "line of seats"
+  },
+  {
+    "word": "set",
+    "context": "He asked about the set.",
+    "sense": "group of matching objects"
+  },
+  {
+    "word": "book",
+    "context": "Please book a table at the restaurant for Friday evening.",
+    "sense": "reserve in advance"
+  },
+  {
+    "word": "table",
+    "context": "We ate dinner at the wooden table in the kitchen.",
+    "sense": "furniture with a flat top and legs"
+  },
+  {
+    "word": "chair",
+    "context": "She sat on a chair beside the window.",
+    "sense": "seat with a back for one person"
+  },
+  {
+    "word": "mouse",
+    "context": "The mouse nibbled a piece of cheese in the corner.",
+    "sense": "small rodent with a long tail"
+  },
+  {
+    "word": "keyboard",
+    "context": "He typed the email on his computer keyboard.",
+    "sense": "set of keys for entering data into a computer"
+  },
+  {
+    "word": "screen",
+    "context": "The film appeared on the large screen at the front of the cinema.",
+    "sense": "flat surface where images are displayed"
+  },
+  {
+    "word": "file",
+    "context": "The file on her desk contained the signed contracts.",
+    "sense": "folder or collection of documents"
+  },
+  {
+    "word": "window",
+    "context": "She opened the window to let fresh air into the room.",
+    "sense": "opening in a wall fitted with glass"
+  },
+  {
+    "word": "door",
+    "context": "He opened the door and stepped into the hallway.",
+    "sense": "movable panel closing an entrance"
+  },
+  {
+    "word": "floor",
+    "context": "They walked across the wooden floor in bare feet.",
+    "sense": "surface of a room that is walked on"
+  },
+  {
+    "word": "ceiling",
+    "context": "A lamp hung from the ceiling above the dining table.",
+    "sense": "upper interior surface of a room"
+  },
+  {
+    "word": "story",
+    "context": "Grandmother told the children a story before bed.",
+    "sense": "tale of real or imaginary events"
+  },
+  {
+    "word": "chapter",
+    "context": "She finished the final chapter of the book last night.",
+    "sense": "main division of a book"
+  },
+  {
+    "word": "left",
+    "context": "He left the room before the meeting ended.",
+    "sense": "opposite direction from right"
+  },
+  {
+    "word": "right",
+    "context": "Her answer to the question was right.",
+    "sense": "correct"
+  },
+  {
+    "word": "second",
+    "context": "He finished in second place in the race.",
+    "sense": "ordinal number after first"
+  },
+  {
+    "word": "minute",
+    "context": "Wait one minute, which is sixty seconds.",
+    "sense": "unit of time equal to sixty seconds"
+  },
+  {
+    "word": "heat",
+    "context": "The heat from the fire warmed the whole room.",
+    "sense": "warmth or high temperature"
+  },
+  {
+    "word": "angle",
+    "context": "The angle between the two walls measured ninety degrees.",
+    "sense": "space between two intersecting lines"
+  },
+  {
+    "word": "circle",
+    "context": "She drew a circle with a compass on the paper.",
+    "sense": "round shape with a curved boundary"
+  },
+  {
+    "word": "square",
+    "context": "A square has four equal sides and four right angles.",
+    "sense": "shape with four equal sides"
+  },
+  {
+    "word": "triangle",
+    "context": "The triangle drawn on the board had three sides.",
+    "sense": "shape with three sides"
+  },
+  {
+    "word": "scale",
+    "context": "She weighed the flour on the kitchen scale.",
+    "sense": "instrument for weighing"
+  },
+  {
+    "word": "degree",
+    "context": "They discussed the degree for a moment.",
+    "sense": "university qualification"
+  },
+  {
+    "word": "energy",
+    "context": "Food gives the body energy to run and play.",
+    "sense": "power to do activity or work"
+  },
+  {
+    "word": "mass",
+    "context": "The mass of the object was measured in kilograms.",
+    "sense": "quantity of matter in an object"
+  },
+  {
+    "word": "force",
+    "context": "In physics, a force can push or pull an object.",
+    "sense": "push or pull acting on an object"
+  },
+  {
+    "word": "volume",
+    "context": "Please turn up the volume on the radio.",
+    "sense": "amount of space something occupies"
+  },
+  {
+    "word": "power",
+    "context": "The power supply to the house was cut during the storm.",
+    "sense": "electricity supply"
+  }
+]

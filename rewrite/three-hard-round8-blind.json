@@ -1,0 +1,502 @@
+[
+  {
+    "word": "wave",
+    "context": "A wave broke over the bow and soaked everyone on deck.",
+    "sense": "a moving ridge of water on the sea"
+  },
+  {
+    "word": "seal",
+    "context": "A seal pup nursed on the beach while its mother kept watch for orcas.",
+    "sense": "an emblem stamped to authenticate a document"
+  },
+  {
+    "word": "bat",
+    "context": "Jonah wrote the word bat in his notebook and underlined it twice.",
+    "sense": "a flying mammal active at night"
+  },
+  {
+    "word": "spring",
+    "context": "Clear water bubbled up from the spring between the rocks and formed a small pool.",
+    "sense": "a place where water rises naturally from the ground"
+  },
+  {
+    "word": "bank",
+    "context": "We spread the blanket on the grassy bank and dangled our feet above the slow river.",
+    "sense": "the land alongside a river"
+  },
+  {
+    "word": "thread",
+    "context": "Listeners lost the thread of his argument when he jumped between topics.",
+    "sense": "a thin strand of cotton or similar material used in sewing"
+  },
+  {
+    "word": "spring",
+    "context": "The spring inside the mattress had snapped, leaving a sharp coil poking through the fabric.",
+    "sense": "the season between winter and summer"
+  },
+  {
+    "word": "trim",
+    "context": "Gardeners trimmed the hedge, cutting back the overgrown branches.",
+    "sense": "to cut away excess"
+  },
+  {
+    "word": "root",
+    "context": "The root of the conflict was a decades-old dispute over land.",
+    "sense": "the underlying cause of something (figurative)"
+  },
+  {
+    "word": "trunk",
+    "context": "The elephant curled its trunk around a bundle of hay and lifted it to its mouth.",
+    "sense": "a large sturdy box for storing or transporting clothes"
+  },
+  {
+    "word": "anchor",
+    "context": "Sailors lowered the anchor until it caught on the seabed.",
+    "sense": "a person or thing providing stability and support (figurative)"
+  },
+  {
+    "word": "content",
+    "context": "After the meal, the cat lay content in the sun, purring with its eyes half closed.",
+    "sense": "satisfied and at ease"
+  },
+  {
+    "word": "crane",
+    "context": "The crane came up in conversation over coffee that morning.",
+    "sense": "a machine for lifting heavy loads"
+  },
+  {
+    "word": "bound",
+    "context": "The overnight train was bound for the capital, arriving at dawn.",
+    "sense": "heading toward a destination"
+  },
+  {
+    "word": "cage",
+    "context": "The parrot rattled the bars of its cage and demanded a cracker.",
+    "sense": "a structure of bars or wires for confining animals"
+  },
+  {
+    "word": "bridge",
+    "context": "Music became a bridge between the two communities, bringing former rivals together.",
+    "sense": "a physical structure built over a river, road, or gap"
+  },
+  {
+    "word": "trunk",
+    "context": "They carved their initials into the trunk of the old oak, just below the lowest branch.",
+    "sense": "the main stem of a tree"
+  },
+  {
+    "word": "bolt",
+    "context": "The deer bolted into the forest the moment the branch snapped.",
+    "sense": "to fasten securely with a bolt"
+  },
+  {
+    "word": "shadow",
+    "context": "A shadow of doubt hung over the verdict, even after the evidence was presented.",
+    "sense": "a lingering feeling of uncertainty or gloom (figurative)"
+  },
+  {
+    "word": "lead",
+    "context": "The old pipes were made of lead, heavy and dull grey.",
+    "sense": "a soft heavy grey metal"
+  },
+  {
+    "word": "bow",
+    "context": "He gave a short bow before leaving the stage to applause.",
+    "sense": "a bending of the body as a greeting or acknowledgment"
+  },
+  {
+    "word": "pitcher",
+    "context": "The pitcher was empty except for a few melting ice cubes at the bottom.",
+    "sense": "the player who throws the ball in baseball"
+  },
+  {
+    "word": "bat",
+    "context": "At dusk a bat slipped from the cave roof and fluttered over the pond catching insects.",
+    "sense": "a flying mammal active at night"
+  },
+  {
+    "word": "bolt",
+    "context": "Startled by the thunder, the horse bolted across the field.",
+    "sense": "to run away suddenly"
+  },
+  {
+    "word": "crane",
+    "context": "In the wetland at dawn, a crane lifted one leg and speared a frog with its beak.",
+    "sense": "a machine for lifting heavy loads"
+  },
+  {
+    "word": "thread",
+    "context": "The red thread snapped as she pulled the stitch tight.",
+    "sense": "a thin strand of cotton or similar material used in sewing"
+  },
+  {
+    "word": "sanction",
+    "context": "Regulators sanctioned the merger, giving it their formal approval.",
+    "sense": "to impose a penalty on"
+  },
+  {
+    "word": "table",
+    "context": "The committee tabled the proposal until next month, postponing any discussion.",
+    "sense": "to postpone consideration of a proposal"
+  },
+  {
+    "word": "table",
+    "context": "Lawmakers tabled the bill until the autumn session, delaying debate for months.",
+    "sense": "to present a proposal for immediate discussion"
+  },
+  {
+    "word": "novel",
+    "context": "His novel filled four hundred pages and took her a week to finish reading.",
+    "sense": "a long work of prose fiction"
+  },
+  {
+    "word": "flood",
+    "context": "Flood water from the swollen river inundated homes along the street.",
+    "sense": "a large overwhelming quantity arriving at once (figurative)"
+  },
+  {
+    "word": "fair",
+    "context": "Everyone agreed the decision was fair because the same rules had been applied to both teams.",
+    "sense": "a carnival or exhibition"
+  },
+  {
+    "word": "ring",
+    "context": "She slipped the gold ring onto her finger and admired the small stone.",
+    "sense": "a circular band worn as jewelry"
+  },
+  {
+    "word": "seal",
+    "context": "They talked about the seal for a minute, then moved on to other topics.",
+    "sense": "a marine mammal with flippers"
+  },
+  {
+    "word": "fire",
+    "context": "There was fire in her eyes as she vowed to win the rematch.",
+    "sense": "the flames and heat produced by burning"
+  },
+  {
+    "word": "refuse",
+    "context": "They refuse to sign until the terms are changed.",
+    "sense": "to decline to do something"
+  },
+  {
+    "word": "dust",
+    "context": "She dusted the shelves with a cloth until the wood shone.",
+    "sense": "to remove dust from a surface"
+  },
+  {
+    "word": "heart",
+    "context": "Their caf\u00e9 sits in the heart of the old town, surrounded by markets on every side.",
+    "sense": "the central part of a place (figurative)"
+  },
+  {
+    "word": "ring",
+    "context": "A ring was mentioned in the message she received at noon.",
+    "sense": "a circular band worn as jewelry"
+  },
+  {
+    "word": "flood",
+    "context": "A flood of complaints poured into the office after the announcement, overwhelming the staff.",
+    "sense": "a large overwhelming quantity arriving at once (figurative)"
+  },
+  {
+    "word": "screen",
+    "context": "A curtain screened the stage, hiding the set changes from the audience.",
+    "sense": "to show or display publicly"
+  },
+  {
+    "word": "fair",
+    "context": "They agreed the fair mattered and left it at that.",
+    "sense": "a carnival or exhibition"
+  },
+  {
+    "word": "shadow",
+    "context": "His shadow stretched across the pavement in the late afternoon sun.",
+    "sense": "a lingering feeling of uncertainty or gloom (figurative)"
+  },
+  {
+    "word": "cleave",
+    "context": "One swing of the axe cleaved the log cleanly in two.",
+    "sense": "to split apart"
+  },
+  {
+    "word": "letter",
+    "context": "The letter was brought up at lunch, briefly, between other topics.",
+    "sense": "a written message sent to someone"
+  },
+  {
+    "word": "spring",
+    "context": "She kept returning to the spring in her letter, page after page.",
+    "sense": "the season between winter and summer"
+  },
+  {
+    "word": "fast",
+    "context": "The boat was held fast by ropes so the tide could not move it.",
+    "sense": "firmly fixed and immovable"
+  },
+  {
+    "word": "overlook",
+    "context": "She overlooked the warning sign entirely and walked straight past it without seeing it.",
+    "sense": "to supervise or oversee"
+  },
+  {
+    "word": "cage",
+    "context": "He felt trapped in a cage of routine, repeating the same commute every day.",
+    "sense": "a structure of bars or wires for confining animals"
+  },
+  {
+    "word": "bark",
+    "context": "The bark was rough under her palm as she steadied herself against the oak.",
+    "sense": "the outer covering of a tree"
+  },
+  {
+    "word": "row",
+    "context": "Their row over the bill lasted all evening, voices rising behind the closed door.",
+    "sense": "a noisy quarrel"
+  },
+  {
+    "word": "cleave",
+    "context": "The blade cleaved the melon into two halves with one stroke.",
+    "sense": "to cling or adhere closely to"
+  },
+  {
+    "word": "mountain",
+    "context": "Snow covered the mountain peak long after the valley had turned green.",
+    "sense": "a large natural elevation of the earth's surface"
+  },
+  {
+    "word": "left",
+    "context": "Only two seats were left when we reached the front of the queue.",
+    "sense": "remaining after others have gone or been taken"
+  },
+  {
+    "word": "minute",
+    "context": "A minute crack, barely visible, ran across the corner of the screen.",
+    "sense": "very small"
+  },
+  {
+    "word": "clip",
+    "context": "She clipped the badge to her jacket so it would stay in place.",
+    "sense": "to cut off or trim away"
+  },
+  {
+    "word": "novel",
+    "context": "She shelved the novel between two other books she had borrowed from the library.",
+    "sense": "new and original"
+  },
+  {
+    "word": "light",
+    "context": "He mentioned the light before dinner, then fell silent.",
+    "sense": "illumination that makes things visible"
+  },
+  {
+    "word": "crane",
+    "context": "The crane stood motionless in the marsh, its long neck folded as it watched for fish.",
+    "sense": "a tall wading bird with a long neck"
+  },
+  {
+    "word": "overlook",
+    "context": "He overlooked a spelling error in the headline, and it went to print.",
+    "sense": "to fail to notice"
+  },
+  {
+    "word": "root",
+    "context": "Tree roots cracked the pavement as they spread beneath it.",
+    "sense": "the underlying cause of something (figurative)"
+  },
+  {
+    "word": "wind",
+    "context": "Wind the clock before bed so it keeps time through the night.",
+    "sense": "to turn or coil by twisting"
+  },
+  {
+    "word": "bank",
+    "context": "He sat on the bank with his fishing rod, watching the current slide past the reeds.",
+    "sense": "a financial institution that holds money"
+  },
+  {
+    "word": "sanction",
+    "context": "The board sanctioned the new budget after reviewing it in full.",
+    "sense": "to officially approve or authorize"
+  },
+  {
+    "word": "bridge",
+    "context": "Workers inspected the steel bridge spanning the gorge before reopening it to traffic.",
+    "sense": "a physical structure built over a river, road, or gap"
+  },
+  {
+    "word": "seed",
+    "context": "He seeded the peppers, scraping out every white seed from inside.",
+    "sense": "to remove the seeds from"
+  },
+  {
+    "word": "seed",
+    "context": "That conversation planted the seed of an idea that grew into a company.",
+    "sense": "the part of a plant from which a new plant grows"
+  },
+  {
+    "word": "left",
+    "context": "Three slices of cake were left on the plate after everyone had eaten.",
+    "sense": "departed or went away"
+  },
+  {
+    "word": "storm",
+    "context": "The storm tore tiles from roofs and flooded the coastal road overnight.",
+    "sense": "violent weather with strong wind and rain"
+  },
+  {
+    "word": "pitcher",
+    "context": "He poured lemonade from the pitcher into three glasses.",
+    "sense": "a container for pouring liquids"
+  },
+  {
+    "word": "seed",
+    "context": "She pressed each seed into the damp soil and covered it with a thin layer of earth.",
+    "sense": "the part of a plant from which a new plant grows"
+  },
+  {
+    "word": "ring",
+    "context": "The plain silver ring on his thumb had been his grandfather's.",
+    "sense": "the sound made by a bell"
+  },
+  {
+    "word": "clip",
+    "context": "She clipped the receipts together so none would be lost.",
+    "sense": "to fasten together"
+  },
+  {
+    "word": "fast",
+    "context": "The gate was fast shut, chained so firmly that no one could push it open.",
+    "sense": "moving or able to move quickly"
+  },
+  {
+    "word": "dust",
+    "context": "Before the guests arrived, he dusted the mantelpiece with a soft cloth, wiping it clean.",
+    "sense": "to sprinkle powder over a surface"
+  },
+  {
+    "word": "window",
+    "context": "Rain streaked the window as she looked out at the garden.",
+    "sense": "a limited period when something can be done (figurative)"
+  },
+  {
+    "word": "light",
+    "context": "This suitcase is light enough for the child to carry up the stairs alone.",
+    "sense": "not heavy"
+  },
+  {
+    "word": "heart",
+    "context": "The doctor listened as his heart beat steadily inside his chest.",
+    "sense": "the central part of a place (figurative)"
+  },
+  {
+    "word": "trunk",
+    "context": "The trunk was referred to twice during the call.",
+    "sense": "a large sturdy box for storing or transporting clothes"
+  },
+  {
+    "word": "match",
+    "context": "The tennis match lasted three sets and ended with a tiebreak.",
+    "sense": "a sporting contest"
+  },
+  {
+    "word": "bound",
+    "context": "The ferry was bound for the island, scheduled to dock before noon.",
+    "sense": "tied up or restrained"
+  },
+  {
+    "word": "bank",
+    "context": "On Tuesday, Mara mentioned the bank again before changing the subject.",
+    "sense": "a financial institution that holds money"
+  },
+  {
+    "word": "window",
+    "context": "The brief window of opportunity closed when the funding deadline passed.",
+    "sense": "a limited period when something can be done (figurative)"
+  },
+  {
+    "word": "mountain",
+    "context": "A mountain of paperwork waited on her desk after the holiday.",
+    "sense": "a large natural elevation of the earth's surface"
+  },
+  {
+    "word": "storm",
+    "context": "A storm of criticism followed the minister's remarks.",
+    "sense": "violent weather with strong wind and rain"
+  },
+  {
+    "word": "fair",
+    "context": "The judge was fair, hearing both sides fully before ruling against her own cousin.",
+    "sense": "just and impartial"
+  },
+  {
+    "word": "date",
+    "context": "She mentioned the date in passing and said nothing more about it.",
+    "sense": "a romantic meeting"
+  },
+  {
+    "word": "desert",
+    "context": "Soldiers must not desert their posts during the night watch.",
+    "sense": "to abandon a duty or post"
+  },
+  {
+    "word": "tear",
+    "context": "A tear opened along the seam when she lifted the heavy bag.",
+    "sense": "a rip or split in material"
+  },
+  {
+    "word": "match",
+    "context": "After losing the first set, she rallied to win the match in the final game.",
+    "sense": "a thin stick used to start a fire"
+  },
+  {
+    "word": "present",
+    "context": "She wrapped the present in blue paper for his birthday.",
+    "sense": "a gift"
+  },
+  {
+    "word": "anchor",
+    "context": "As team captain, she was the anchor who kept everyone calm during the crisis.",
+    "sense": "a person or thing providing stability and support (figurative)"
+  },
+  {
+    "word": "seal",
+    "context": "The seal hauled itself onto the ice and barked at the pups nearby.",
+    "sense": "a marine mammal with flippers"
+  },
+  {
+    "word": "trim",
+    "context": "He trimmed his beard, shaving away the uneven edges.",
+    "sense": "to decorate by adding ornaments"
+  },
+  {
+    "word": "yard",
+    "context": "He mentioned the yard twice and then changed the subject.",
+    "sense": "an area of ground beside a house"
+  },
+  {
+    "word": "produce",
+    "context": "Fresh produce filled the crates at the market, apples and greens stacked high.",
+    "sense": "agricultural goods, especially fruit and vegetables"
+  },
+  {
+    "word": "match",
+    "context": "The match was on her mind all morning.",
+    "sense": "a sporting contest"
+  },
+  {
+    "word": "light",
+    "context": "The parcel was so light that the courier balanced it on one hand.",
+    "sense": "illumination that makes things visible"
+  },
+  {
+    "word": "bat",
+    "context": "A bat hung upside down from the rafter, wrapped in its wings.",
+    "sense": "a club used to hit a ball in sports"
+  },
+  {
+    "word": "screen",
+    "context": "Tall hedges screened the garden from the road, hiding it from passersby.",
+    "sense": "to conceal or hide from view"
+  }
+]

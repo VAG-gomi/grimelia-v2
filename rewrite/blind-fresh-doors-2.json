@@ -1,0 +1,352 @@
+[
+  {
+    "word": "basket",
+    "context": "Basket container woven carried fruit.",
+    "sense": "Basket container woven carried fruit.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "castle",
+    "context": "Castle fortress towers royal guards.",
+    "sense": "Castle fortress towers royal guards.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "desert",
+    "context": "Desert dry sand barren land.",
+    "sense": "Desert dry sand barren land.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "engine",
+    "context": "Engine machine power train motion.",
+    "sense": "Engine machine power train motion.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "forest",
+    "context": "Forest trees woodland thick growth.",
+    "sense": "Forest trees woodland thick growth.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "garden",
+    "context": "Garden flowers plants soil grew.",
+    "sense": "Garden flowers plants soil grew.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "harbor",
+    "context": "Harbor port ships safe water.",
+    "sense": "Harbor port ships safe water.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "island",
+    "context": "Island land sea surrounded water.",
+    "sense": "Island land sea surrounded water.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "jacket",
+    "context": "Jacket coat clothing warm wore.",
+    "sense": "Jacket coat clothing warm wore.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "kitchen",
+    "context": "Kitchen cooking room food prepared.",
+    "sense": "Kitchen cooking room food prepared.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "ladder",
+    "context": "Ladder steps climb high reached.",
+    "sense": "Ladder steps climb high reached.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "market",
+    "context": "Market trade goods sellers bought.",
+    "sense": "Market trade goods sellers bought.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "needle",
+    "context": "Needle sewing thread sharp point.",
+    "sense": "Needle sewing thread sharp point.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "ocean",
+    "context": "Ocean sea salt water waves.",
+    "sense": "Ocean sea salt water waves.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "pencil",
+    "context": "Pencil writing lead marks paper.",
+    "sense": "Pencil writing lead marks paper.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "queen",
+    "context": "Queen royal monarch ruled kingdom.",
+    "sense": "Queen royal monarch ruled kingdom.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "river",
+    "context": "River stream water flowed sea.",
+    "sense": "River stream water flowed sea.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "stone",
+    "context": "Stone rock hard mineral heavy.",
+    "sense": "Stone rock hard mineral heavy.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "tiger",
+    "context": "Tiger wild cat animal stripes.",
+    "sense": "Tiger wild cat animal stripes.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "umbrella",
+    "context": "Umbrella rain shelter cover held.",
+    "sense": "Umbrella rain shelter cover held.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "village",
+    "context": "Village small town houses fields.",
+    "sense": "Village small town houses fields.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "window",
+    "context": "Window glass opening light entered.",
+    "sense": "Window glass opening light entered.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "yellow",
+    "context": "Yellow colour gold bright hue.",
+    "sense": "Yellow colour gold bright hue.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "zebra",
+    "context": "Zebra striped animal horse like.",
+    "sense": "Zebra striped animal horse like.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "anchor",
+    "context": "Anchor ship hold fast sea.",
+    "sense": "Anchor ship hold fast sea.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "bridge",
+    "context": "Bridge crossing river road span.",
+    "sense": "Bridge crossing river road span.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "candle",
+    "context": "Candle wax flame light burned.",
+    "sense": "Candle wax flame light burned.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "diamond",
+    "context": "Diamond gem precious stone sparkled.",
+    "sense": "Diamond gem precious stone sparkled.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "eagle",
+    "context": "Eagle bird prey wings flew.",
+    "sense": "Eagle bird prey wings flew.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "feather",
+    "context": "Feather bird plumage wing fell.",
+    "sense": "Feather bird plumage wing fell.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "guitar",
+    "context": "Guitar string instrument music played.",
+    "sense": "Guitar string instrument music played.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "hammer",
+    "context": "Hammer tool nail struck blow.",
+    "sense": "Hammer tool nail struck blow.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "ink",
+    "context": "Ink writing fluid pen black.",
+    "sense": "Ink writing fluid pen black.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "jungle",
+    "context": "Jungle dense forest tropical trees.",
+    "sense": "Jungle dense forest tropical trees.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "kite",
+    "context": "Kite flying toy wind string.",
+    "sense": "Kite flying toy wind string.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "lemon",
+    "context": "Lemon citrus fruit sour yellow.",
+    "sense": "Lemon citrus fruit sour yellow.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "mirror",
+    "context": "Mirror reflecting glass image face.",
+    "sense": "Mirror reflecting glass image face.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "notebook",
+    "context": "Notebook writing book pages notes.",
+    "sense": "Notebook writing book pages notes.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "orange",
+    "context": "Orange citrus fruit round sweet.",
+    "sense": "Orange citrus fruit round sweet.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "palace",
+    "context": "Palace royal residence king house.",
+    "sense": "Palace royal residence king house.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "quilt",
+    "context": "Quilt bed cover blanket warm.",
+    "sense": "Quilt bed cover blanket warm.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "rocket",
+    "context": "Rocket projectile space vehicle launched.",
+    "sense": "Rocket projectile space vehicle launched.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "sunset",
+    "context": "Sunset sun setting evening sky.",
+    "sense": "Sunset sun setting evening sky.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "temple",
+    "context": "Temple worship building sacred prayer.",
+    "sense": "Temple worship building sacred prayer.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "uncle",
+    "context": "Uncle father brother relative family.",
+    "sense": "Uncle father brother relative family.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "valley",
+    "context": "Valley low land hills between.",
+    "sense": "Valley low land hills between.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "walnut",
+    "context": "Walnut nut tree seed shell.",
+    "sense": "Walnut nut tree seed shell.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "xenon",
+    "context": "Xenon gas element lamp inert.",
+    "sense": "Xenon gas element lamp inert.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "yogurt",
+    "context": "Yogurt cultured milk food tangy.",
+    "sense": "Yogurt cultured milk food tangy.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "zipper",
+    "context": "Zipper fastener teeth closing bag.",
+    "sense": "Zipper fastener teeth closing bag.",
+    "relation": "definition",
+    "gold": "decide"
+  }
+]

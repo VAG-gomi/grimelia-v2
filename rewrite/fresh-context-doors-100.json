@@ -1,0 +1,800 @@
+[
+  {
+    "context": "She sat on the bank of the river watching water flow.",
+    "gold": "HOLD",
+    "relation": "related-not-synonym",
+    "sense": "Bank, n. Etym: [OE. banke; akin to E. bench, and prob. of Scand.",
+    "word": "bank",
+    "webster_gloss": "Bank, n. Etym: [OE. banke; akin to E. bench, and prob. of Scand."
+  },
+  {
+    "context": "He deposited money in the bank before noon.",
+    "gold": "decide",
+    "relation": "definition",
+    "sense": "Bank, n. Etym: [OE. banke; akin to E. bench, and prob. of Scand.",
+    "word": "bank",
+    "webster_gloss": "Bank, n. Etym: [OE. banke; akin to E. bench, and prob. of Scand."
+  },
+  {
+    "context": "The bright lamp lit the whole room.",
+    "gold": "decide",
+    "relation": "definition",
+    "sense": "Defn: See Brite, v. i.",
+    "word": "bright",
+    "webster_gloss": "Defn: See Brite, v. i."
+  },
+  {
+    "context": "She gave a bright answer in class.",
+    "gold": "decide",
+    "relation": "definition",
+    "sense": "Defn: See Brite, v. i.",
+    "word": "bright",
+    "webster_gloss": "Defn: See Brite, v. i."
+  },
+  {
+    "context": "The cold wind made his hands numb.",
+    "gold": "decide",
+    "relation": "definition",
+    "sense": "Cold, a. [Compar. Colder; superl. Coldest.] Etym: [OE. cold, cald,",
+    "word": "cold",
+    "webster_gloss": "Cold, a. [Compar. Colder; superl. Coldest.] Etym: [OE. cold, cald,"
+  },
+  {
+    "context": "Her cold reply ended the conversation.",
+    "gold": "decide",
+    "relation": "definition",
+    "sense": "Cold, a. [Compar. Colder; superl. Coldest.] Etym: [OE. cold, cald,",
+    "word": "cold",
+    "webster_gloss": "Cold, a. [Compar. Colder; superl. Coldest.] Etym: [OE. cold, cald,"
+  },
+  {
+    "context": "The bag is light enough for a child to carry.",
+    "gold": "decide",
+    "relation": "definition",
+    "sense": "Light, n. Etym: [OE.light, liht, AS. le\u00f3t; akin to OS. lioht, D. & G.",
+    "word": "light",
+    "webster_gloss": "Light, n. Etym: [OE.light, liht, AS. le\u00f3t; akin to OS. lioht, D. & G."
+  },
+  {
+    "context": "Turn on the light so we can read.",
+    "gold": "decide",
+    "relation": "definition",
+    "sense": "Light, n. Etym: [OE.light, liht, AS. le\u00f3t; akin to OS. lioht, D. & G.",
+    "word": "light",
+    "webster_gloss": "Light, n. Etym: [OE.light, liht, AS. le\u00f3t; akin to OS. lioht, D. & G."
+  },
+  {
+    "context": "We parked the meaning work until evidence improves.",
+    "gold": "decide",
+    "relation": "definition",
+    "sense": "Park, n. Etym: [AS. pearroc, or perh. rather fr. F. parc; both being",
+    "word": "park",
+    "webster_gloss": "Park, n. Etym: [AS. pearroc, or perh. rather fr. F. parc; both being"
+  },
+  {
+    "context": "Children played in the park after school.",
+    "gold": "decide",
+    "relation": "definition",
+    "sense": "Park, n. Etym: [AS. pearroc, or perh. rather fr. F. parc; both being",
+    "word": "park",
+    "webster_gloss": "Park, n. Etym: [AS. pearroc, or perh. rather fr. F. parc; both being"
+  },
+  {
+    "context": "Hold the proof until the judge checks it.",
+    "gold": "decide",
+    "relation": "definition",
+    "sense": "Hold, n. Etym: [D. hol hole, hollow. See Hole.] (Naut.)",
+    "word": "hold",
+    "webster_gloss": "Hold, n. Etym: [D. hol hole, hollow. See Hole.] (Naut.)"
+  },
+  {
+    "context": "She can hold the cup with one hand.",
+    "gold": "decide",
+    "relation": "definition",
+    "sense": "Hold, n. Etym: [D. hol hole, hollow. See Hole.] (Naut.)",
+    "word": "hold",
+    "webster_gloss": "Hold, n. Etym: [D. hol hole, hollow. See Hole.] (Naut.)"
+  },
+  {
+    "context": "The proof hash matched the ledger entry.",
+    "gold": "decide",
+    "relation": "definition",
+    "sense": "Proof, n. Etym: [OF. prove, proeve, F. preuve, fr. L. proba, fr.",
+    "word": "proof",
+    "webster_gloss": "Proof, n. Etym: [OF. prove, proeve, F. preuve, fr. L. proba, fr."
+  },
+  {
+    "context": "The sense of the word changed with context.",
+    "gold": "decide",
+    "relation": "definition",
+    "sense": "Sense, n. Etym: [L. sensus, from sentire, sensum, to perceive, to",
+    "word": "sense",
+    "webster_gloss": "Sense, n. Etym: [L. sensus, from sentire, sensum, to perceive, to"
+  },
+  {
+    "context": "Trace the wrong section before fixing code.",
+    "gold": "decide",
+    "relation": "definition",
+    "sense": "Trace, n. Etym: [F.trais. pl. of trait. See Trait.]",
+    "word": "trace",
+    "webster_gloss": "Trace, n. Etym: [F.trais. pl. of trait. See Trait.]"
+  },
+  {
+    "context": "Repair the wiring before release.",
+    "gold": "decide",
+    "relation": "definition",
+    "sense": "Re*pair\" (r-pr\"), v. i. Etym: [OE. repairen, OF. repairier to return,",
+    "word": "repair",
+    "webster_gloss": "Re*pair\" (r-pr\"), v. i. Etym: [OE. repairen, OF. repairier to return,"
+  },
+  {
+    "context": "The wiring connected guard to thinkers.",
+    "gold": "HOLD",
+    "relation": "related-not-synonym",
+    "sense": "1. The act of one that wires anything.",
+    "word": "wiring",
+    "webster_gloss": "1. The act of one that wires anything."
+  },
+  {
+    "context": "Do not release the package before proof passes.",
+    "gold": "decide",
+    "relation": "definition",
+    "sense": "Re*lease\" (r-ls\"), v. t. Etym: [Pref. re + lease to let.]",
+    "word": "release",
+    "webster_gloss": "Re*lease\" (r-ls\"), v. t. Etym: [Pref. re + lease to let.]"
+  },
+  {
+    "context": "The claim exceeded the evidence.",
+    "gold": "decide",
+    "relation": "definition",
+    "sense": "Claim (klam), v. [imp. & p. p. Claimed (klamd); p. pr. & vb. n.",
+    "word": "claim",
+    "webster_gloss": "Claim (klam), v. [imp. & p. p. Claimed (klamd); p. pr. & vb. n."
+  },
+  {
+    "context": "The result is unknown, so the guard held.",
+    "gold": "decide",
+    "relation": "definition",
+    "sense": "Defn: Not known; not apprehended.",
+    "word": "unknown",
+    "webster_gloss": "Defn: Not known; not apprehended."
+  },
+  {
+    "word": "time",
+    "context": "Time passed slowly during the long wait.",
+    "sense": "Time, n.; pl. Times. Etym: [OE. time, AS. tima, akin to tid time, and",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Time, n.; pl. Times. Etym: [OE. time, AS. tima, akin to tid time, and"
+  },
+  {
+    "word": "year",
+    "context": "This year brought many changes.",
+    "sense": "Year, n. Etym: [OE. yer, yeer, \u00fder, AS. ge\u00e1r; akin to OFries. i, g,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Year, n. Etym: [OE. yer, yeer, \u00fder, AS. ge\u00e1r; akin to OFries. i, g,"
+  },
+  {
+    "word": "people",
+    "context": "People gathered in the square at dawn.",
+    "sense": "Peo\"ple, n. Etym: [OE. peple, people, OF. pueple, F. peuple, fr. L.",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Peo\"ple, n. Etym: [OE. peple, people, OF. pueple, F. peuple, fr. L."
+  },
+  {
+    "word": "way",
+    "context": "This way leads to the river.",
+    "sense": "Way, adv. Etym: [Aphetic form of away.]",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Way, adv. Etym: [Aphetic form of away.]"
+  },
+  {
+    "word": "day",
+    "context": "The day began with bright sun.",
+    "sense": "Day, n. Etym: [OE. day, dai,, dei, AS. d\u00e6g; akin to OS., D., Dan., &",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Day, n. Etym: [OE. day, dai,, dei, AS. d\u00e6g; akin to OS., D., Dan., &"
+  },
+  {
+    "word": "man",
+    "context": "The man carried the heavy box.",
+    "sense": "Man, n.; pl. Men. Etym: [AS. mann, man, monn, mon; akin to OS., D., &",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Man, n.; pl. Men. Etym: [AS. mann, man, monn, mon; akin to OS., D., &"
+  },
+  {
+    "word": "thing",
+    "context": "That thing on the table is a key.",
+    "sense": "Thing, n. Etym: [AS. \u00feing a thing, cause, assembly, judicial",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Thing, n. Etym: [AS. \u00feing a thing, cause, assembly, judicial"
+  },
+  {
+    "word": "woman",
+    "context": "The woman wrote the letter carefully.",
+    "sense": "Wom\"an n.; pl. Women. Etym: [OE. woman, womman, wumman, wimman,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Wom\"an n.; pl. Women. Etym: [OE. woman, womman, wumman, wimman,"
+  },
+  {
+    "word": "life",
+    "context": "Life in the village was quiet.",
+    "sense": "Life, n.; pl. Lives. Etym: [AS. l; akin to D. lijf body, G. leib",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Life, n.; pl. Lives. Etym: [AS. l; akin to D. lijf body, G. leib"
+  },
+  {
+    "word": "child",
+    "context": "The child laughed at the story.",
+    "sense": "Child, n.; pl. Children. Etym: [AS. cild, pl. cildru; cf. Goth.",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Child, n.; pl. Children. Etym: [AS. cild, pl. cildru; cf. Goth."
+  },
+  {
+    "word": "world",
+    "context": "The world felt large and unknown.",
+    "sense": "World, n. Etym: [OE. world, werld, weorld, weoreld, AS. weorold,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "World, n. Etym: [OE. world, werld, weorld, weoreld, AS. weorold,"
+  },
+  {
+    "word": "school",
+    "context": "School starts early in the morning.",
+    "sense": "School, n. Etym: [For shool a crowd; prob. confuced with school for",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "School, n. Etym: [For shool a crowd; prob. confuced with school for"
+  },
+  {
+    "word": "state",
+    "context": "The state of the proof was unknown.",
+    "sense": "State, n. Etym: [OE. stat, OF. estat, F. \u00e9tat, fr. L. status a",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "State, n. Etym: [OE. stat, OF. estat, F. \u00e9tat, fr. L. status a"
+  },
+  {
+    "word": "family",
+    "context": "Her family ate dinner together.",
+    "sense": "Fam\"i*ly, n.; pl. Families. Etym: [L. familia, fr. famulus servant;",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Fam\"i*ly, n.; pl. Families. Etym: [L. familia, fr. famulus servant;"
+  },
+  {
+    "word": "student",
+    "context": "The student asked a clear question.",
+    "sense": "Stu\"dent, n. Etym: [L. studens, -entis, p.pr. of studere to study.",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Stu\"dent, n. Etym: [L. studens, -entis, p.pr. of studere to study."
+  },
+  {
+    "word": "group",
+    "context": "The group reached a decision together.",
+    "sense": "Group, n. Etym: [F groupe, It. gruppo, groppo, cluster, bunch,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Group, n. Etym: [F groupe, It. gruppo, groppo, cluster, bunch,"
+  },
+  {
+    "word": "country",
+    "context": "His country is Bangladesh.",
+    "sense": "Coun\"try (kn\"tr), n.; pl. Countries (-tr. Etym: [F. contr, LL.",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Coun\"try (kn\"tr), n.; pl. Countries (-tr. Etym: [F. contr, LL."
+  },
+  {
+    "word": "problem",
+    "context": "The problem was evidence supply.",
+    "sense": "Prob\"lem, n. Etym: [F. probl\u00e8me, L. problema, fr. Gr. Parable. ]",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Prob\"lem, n. Etym: [F. probl\u00e8me, L. problema, fr. Gr. Parable. ]"
+  },
+  {
+    "word": "hand",
+    "context": "She raised her hand to answer.",
+    "sense": "Hand, n. Etym: [AS. hand, hond; akin to D., G., & Sw. hand, OHG.",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Hand, n. Etym: [AS. hand, hond; akin to D., G., & Sw. hand, OHG."
+  },
+  {
+    "word": "part",
+    "context": "This part of the machine is broken.",
+    "sense": "Part, n. Etym: [F. part, L. pars, gen. partis; cf. parere to bring",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Part, n. Etym: [F. part, L. pars, gen. partis; cf. parere to bring"
+  },
+  {
+    "word": "place",
+    "context": "This place is safe for work.",
+    "sense": "Place, n. Etym: [F., fr. L. platea a street, an area, a courtyard,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Place, n. Etym: [F., fr. L. platea a street, an area, a courtyard,"
+  },
+  {
+    "word": "case",
+    "context": "In this case, hold the claim.",
+    "sense": "Case, n. Etym: [OF. casse, F. caisse (cf. It. cassa), fr. L. capsa",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Case, n. Etym: [OF. casse, F. caisse (cf. It. cassa), fr. L. capsa"
+  },
+  {
+    "word": "week",
+    "context": "Next week we review the ledger.",
+    "sense": "Week, n. Etym: [OE. weke, wike, woke, wuke AS. weocu, wicu, wucu;",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Week, n. Etym: [OE. weke, wike, woke, wuke AS. weocu, wicu, wucu;"
+  },
+  {
+    "word": "company",
+    "context": "The company hired two engineers.",
+    "sense": "Com\"pa*ny, n.; pl. Companies. Etym: [F. compagnie, fr. OF. compaing.",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Com\"pa*ny, n.; pl. Companies. Etym: [F. compagnie, fr. OF. compaing."
+  },
+  {
+    "word": "system",
+    "context": "The system detained the unsafe plan.",
+    "sense": "Sys\"tem, n. Etym: [L. systema, Gr. syst\u00e8me. See Stand.]",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Sys\"tem, n. Etym: [L. systema, Gr. syst\u00e8me. See Stand.]"
+  },
+  {
+    "word": "program",
+    "context": "The program printed the proof hash.",
+    "sense": "Defn: Same as Programme.",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Defn: Same as Programme."
+  },
+  {
+    "word": "question",
+    "context": "The question had no known answer.",
+    "sense": "Ques\"tion, n. Etym: [F., fr. L. quaestio, fr. quaerere, quaesitum, to",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Ques\"tion, n. Etym: [F., fr. L. quaestio, fr. quaerere, quaesitum, to"
+  },
+  {
+    "word": "work",
+    "context": "Work continued cycle by cycle.",
+    "sense": "Work, n. Etym: [OE. work, werk, weork, AS. weorc, worc; akin to",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Work, n. Etym: [OE. work, werk, weork, AS. weorc, worc; akin to"
+  },
+  {
+    "word": "government",
+    "context": "The government published the rule.",
+    "sense": "Gov\"ern*ment, n. Etym: [F. gouvernement. See Govern.]",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Gov\"ern*ment, n. Etym: [F. gouvernement. See Govern.]"
+  },
+  {
+    "word": "number",
+    "context": "The number was forty out of forty.",
+    "sense": "Num\"ber, n. Etym: [OE. nombre, F. nombre, L. numerus; akin to Gr.",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Num\"ber, n. Etym: [OE. nombre, F. nombre, L. numerus; akin to Gr."
+  },
+  {
+    "word": "night",
+    "context": "Night fell over the quiet town.",
+    "sense": "Night, n. Etym: [OE. night, niht, AS. neaht, niht; akin to D. nacht,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Night, n. Etym: [OE. night, niht, AS. neaht, niht; akin to D. nacht,"
+  },
+  {
+    "word": "point",
+    "context": "The point is evidence before claim.",
+    "sense": "Defn: To appoint. [Obs.] Spenser.",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Defn: To appoint. [Obs.] Spenser."
+  },
+  {
+    "word": "home",
+    "context": "Home is where the family waits.",
+    "sense": "context sense of home",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "water",
+    "context": "Water flowed under the bridge.",
+    "sense": "Wa\"ter, n. Etym: [AS. w\u00e6ter; akin to OS. watar, OFries. wetir, weter,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Wa\"ter, n. Etym: [AS. w\u00e6ter; akin to OS. watar, OFries. wetir, weter,"
+  },
+  {
+    "word": "room",
+    "context": "The room was small but bright.",
+    "sense": "Room, n. Etym: [OE. roum, rum, space, AS. rum; akin to OS., OFries. &",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Room, n. Etym: [OE. roum, rum, space, AS. rum; akin to OS., OFries. &"
+  },
+  {
+    "word": "mother",
+    "context": "His mother cooked rice for dinner.",
+    "sense": "Moth\"er, n. Etym: [OE. moder, AS. modor; akin to D. moeder, OS.",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Moth\"er, n. Etym: [OE. moder, AS. modor; akin to D. moeder, OS."
+  },
+  {
+    "word": "area",
+    "context": "This area needs more evidence.",
+    "sense": "A\"re*a, n.; pl. Areas . Etym: [L. area a broad piece of level groAre,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "A\"re*a, n.; pl. Areas . Etym: [L. area a broad piece of level groAre,"
+  },
+  {
+    "word": "money",
+    "context": "Money was preserved, not spent.",
+    "sense": "Mon\"ey, n.; pl. Moneys. Etym: [OE. moneie, OF. moneie, F. monnaie,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Mon\"ey, n.; pl. Moneys. Etym: [OE. moneie, OF. moneie, F. monnaie,"
+  },
+  {
+    "word": "story",
+    "context": "The story began with a lost key.",
+    "sense": "Sto\"ry, n.; pl. Stories. Etym: [OF. estor\u00e9, estor\u00e9e, built, erected,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Sto\"ry, n.; pl. Stories. Etym: [OF. estor\u00e9, estor\u00e9e, built, erected,"
+  },
+  {
+    "word": "fact",
+    "context": "That fact was verified by hash.",
+    "sense": "Fact, n. Etym: [L. factum, fr. facere to make or do. Cf. Feat,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Fact, n. Etym: [L. factum, fr. facere to make or do. Cf. Feat,"
+  },
+  {
+    "word": "month",
+    "context": "This month the package stayed local.",
+    "sense": "Month, n. Etym: [OE. month, moneth, AS. mon, mona; akin to mona moon,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Month, n. Etym: [OE. month, moneth, AS. mon, mona; akin to mona moon,"
+  },
+  {
+    "word": "lot",
+    "context": "A lot of work remains bounded.",
+    "sense": "Lot, n. Etym: [AS. hlot; akin to hle\u00f3tan to cast lots, OS. hl lot, D.",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Lot, n. Etym: [AS. hlot; akin to hle\u00f3tan to cast lots, OS. hl lot, D."
+  },
+  {
+    "word": "right",
+    "context": "The right answer needs proof.",
+    "sense": "Right, a. Etym: [OE. right, riht, AS. riht; akin to D. regt, OS. &",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Right, a. Etym: [OE. right, riht, AS. riht; akin to D. regt, OS. &"
+  },
+  {
+    "word": "study",
+    "context": "Study the ledger before fixing.",
+    "sense": "Stud\"y, n.; pl. Studies. Etym: [OE. studie, L. studium, akin to",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Stud\"y, n.; pl. Studies. Etym: [OE. studie, L. studium, akin to"
+  },
+  {
+    "word": "book",
+    "context": "The book contained old definitions.",
+    "sense": "Book, n. Etym: [OE. book, bok, AS. b; akin to Goth. b a letter, in",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Book, n. Etym: [OE. book, bok, AS. b; akin to Goth. b a letter, in"
+  },
+  {
+    "word": "eye",
+    "context": "Owner eye is final truth.",
+    "sense": "Eye, n. Etym: [Prob. fr. nye, an eye being for a nye. See Nye.]",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Eye, n. Etym: [Prob. fr. nye, an eye being for a nye. See Nye.]"
+  },
+  {
+    "word": "job",
+    "context": "The job was census, not scoring.",
+    "sense": "Job, n. Etym: [Prov. E. job, gob, n., a small piece of wood, v., to",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Job, n. Etym: [Prov. E. job, gob, n., a small piece of wood, v., to"
+  },
+  {
+    "word": "word",
+    "context": "Each word needs context sense.",
+    "sense": "Word, n. Etym: [AS. word; akin to OFries. & OS. word, D. woord, G.",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Word, n. Etym: [AS. word; akin to OFries. & OS. word, D. woord, G."
+  },
+  {
+    "word": "business",
+    "context": "The business stall sold fast food.",
+    "sense": "Busi\"ness, n.; pl. Businesses. Etym: [From Busy.]",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Busi\"ness, n.; pl. Businesses. Etym: [From Busy.]"
+  },
+  {
+    "word": "issue",
+    "context": "The issue was missing testimony.",
+    "sense": "Is\"sue, n. Etym: [OF. issue, eissue, F. issue, fr. OF. issir, eissir,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Is\"sue, n. Etym: [OF. issue, eissue, F. issue, fr. OF. issir, eissir,"
+  },
+  {
+    "word": "side",
+    "context": "Choose the safe side under failure.",
+    "sense": "Side, n. Etym: [AS. side; akin to D. zijde, G. seite, OHG. sita,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Side, n. Etym: [AS. side; akin to D. zijde, G. seite, OHG. sita,"
+  },
+  {
+    "word": "kind",
+    "context": "What kind of evidence is this?",
+    "sense": "Kind, a. [Compar. Kinder; superl. Kindest.] Etym: [AS. cynde,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Kind, a. [Compar. Kinder; superl. Kindest.] Etym: [AS. cynde,"
+  },
+  {
+    "word": "head",
+    "context": "The headword appeared in Webster.",
+    "sense": "Head, n. Etym: [OE. hed, heved, heaved, AS. he\u00e1fod; akin to D. hoofd,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Head, n. Etym: [OE. hed, heved, heaved, AS. he\u00e1fod; akin to D. hoofd,"
+  },
+  {
+    "word": "house",
+    "context": "The house stood near the road.",
+    "sense": "House, n.; pl. Houses. Etym: [OE. hous, hus, AS. h; akin to OS. &",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "House, n.; pl. Houses. Etym: [OE. hous, hus, AS. h; akin to OS. &"
+  },
+  {
+    "word": "service",
+    "context": "The service returned unknown.",
+    "sense": "Serv\"ice, n. Etym: [OE. servise, OF. servise, service, F. service,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Serv\"ice, n. Etym: [OE. servise, OF. servise, service, F. service,"
+  },
+  {
+    "word": "friend",
+    "context": "A friend helped carry the bag.",
+    "sense": "Friend, n. Etym: [OR. frend, freond, AS. fre\u00f3nd, prop. p. pr. of",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Friend, n. Etym: [OR. frend, freond, AS. fre\u00f3nd, prop. p. pr. of"
+  },
+  {
+    "word": "father",
+    "context": "Her father taught her maths.",
+    "sense": "Fa\"ther, n. Etym: [OE. fader, AS. f\u00e6der; akin to OS. fadar, D. vader,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Fa\"ther, n. Etym: [OE. fader, AS. f\u00e6der; akin to OS. fadar, D. vader,"
+  },
+  {
+    "word": "power",
+    "context": "Power without proof is danger.",
+    "sense": "Defn: Same as Poor, the fish.",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Defn: Same as Poor, the fish."
+  },
+  {
+    "word": "hour",
+    "context": "One hour passed in review.",
+    "sense": "Hour, n. Etym: [OE. hour, our, hore, ure, OF. hore, ore, ure, F.",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Hour, n. Etym: [OE. hour, our, hore, ure, OF. hore, ore, ure, F."
+  },
+  {
+    "word": "game",
+    "context": "The game ended with a draw.",
+    "sense": "Game, a. Etym: [Cf. W. cam crooked, and E. gambol, n.]",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Game, a. Etym: [Cf. W. cam crooked, and E. gambol, n.]"
+  },
+  {
+    "word": "line",
+    "context": "Read the line in context.",
+    "sense": "Line, n. Etym: [OE. lin. See Linen.]",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Line, n. Etym: [OE. lin. See Linen.]"
+  },
+  {
+    "word": "end",
+    "context": "The end is singularity loop.",
+    "sense": "End, n. Etym: [OE. & AS. ende; akin to OS. endi, D. einde, eind, OHG.",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "End, n. Etym: [OE. & AS. ende; akin to OS. endi, D. einde, eind, OHG."
+  },
+  {
+    "word": "member",
+    "context": "Each member voted once.",
+    "sense": "Mem\"ber, v. t. Etym: [See Remember.]",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Mem\"ber, v. t. Etym: [See Remember.]"
+  },
+  {
+    "word": "law",
+    "context": "Jerusalem law detains forbidden plans.",
+    "sense": "Law, n. Etym: [OE. lawe, laghe, AS. lagu, from the root of E. lie:",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Law, n. Etym: [OE. lawe, laghe, AS. lagu, from the root of E. lie:"
+  },
+  {
+    "word": "car",
+    "context": "The car stopped at the gate.",
+    "sense": "Car, n. Etym: [OF. car, char, F. cahr, fr. L. carrus, Wagon: a Celtic",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Car, n. Etym: [OF. car, char, F. cahr, fr. L. carrus, Wagon: a Celtic"
+  },
+  {
+    "word": "city",
+    "context": "The city lights shone at night.",
+    "sense": "Cit\"y (, n.; pl. Cities. Etym: [OE. cite, F. citcivitas citizenship,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Cit\"y (, n.; pl. Cities. Etym: [OE. cite, F. citcivitas citizenship,"
+  },
+  {
+    "word": "community",
+    "context": "The community shared the hall.",
+    "sense": "Com*mu\"ni*ty, n.; pl. Communities. Etym: [L. communitas: cf. OF.",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Com*mu\"ni*ty, n.; pl. Communities. Etym: [L. communitas: cf. OF."
+  },
+  {
+    "word": "name",
+    "context": "Name the wrong section first.",
+    "sense": "Name, n. Etym: [AS. nama; akin to D. naam, OS. & OHG. namo, G. name,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Name, n. Etym: [AS. nama; akin to D. naam, OS. & OHG. namo, G. name,"
+  },
+  {
+    "word": "team",
+    "context": "The team fixed only that section.",
+    "sense": "Team, n. Etym: [OE. tem, team, AS. te\u00e1m, offspring, progeny, race of",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Team, n. Etym: [OE. tem, team, AS. te\u00e1m, offspring, progeny, race of"
+  },
+  {
+    "word": "minute",
+    "context": "Wait one minute before deciding.",
+    "sense": "Min\"ute, n. Etym: [LL. minuta a small portion, small coin, fr. L.",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Min\"ute, n. Etym: [LL. minuta a small portion, small coin, fr. L."
+  },
+  {
+    "word": "idea",
+    "context": "The idea was foresight plus guard.",
+    "sense": "I*de\"a, n.; pl. Ideas. Etym: [L. idea, Gr. wit: cf. F. id\u00e9e. See",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "I*de\"a, n.; pl. Ideas. Etym: [L. idea, Gr. wit: cf. F. id\u00e9e. See"
+  },
+  {
+    "word": "body",
+    "context": "The body of evidence was thin.",
+    "sense": "Bod\"y, n.; pl. Bodies. Etym: [OE. bodi, AS. bodig; akin to OHG.",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Bod\"y, n.; pl. Bodies. Etym: [OE. bodi, AS. bodig; akin to OHG."
+  },
+  {
+    "word": "information",
+    "context": "Information without source is unknown.",
+    "sense": "In`for*ma\"tion, n. Etym: [F., fr. L. informatio representation,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "In`for*ma\"tion, n. Etym: [F., fr. L. informatio representation,"
+  },
+  {
+    "word": "back",
+    "context": "Go back to the first file.",
+    "sense": "Back, n. Etym: [F. bac: cf. Arm. bak tray, bowl.]",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Back, n. Etym: [F. bac: cf. Arm. bak tray, bowl.]"
+  },
+  {
+    "word": "parent",
+    "context": "The parent signed the form.",
+    "sense": "Par\"ent, n. Etym: [L. parens, -entis; akin to parere to bring forth;",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Par\"ent, n. Etym: [L. parens, -entis; akin to parere to bring forth;"
+  },
+  {
+    "word": "face",
+    "context": "Her face showed relief.",
+    "sense": "Face, n. Etym: [F., from L. facies form, shape, face, perh. from",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Face, n. Etym: [F., from L. facies form, shape, face, perh. from"
+  },
+  {
+    "word": "others",
+    "context": "Others waited outside the room.",
+    "sense": "context sense of others",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "level",
+    "context": "Phase four level is eighty percent.",
+    "sense": "Lev\"el, n. Etym: [OE. level, livel, OF. livel, F. niveau, fr. L.",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Lev\"el, n. Etym: [OE. level, livel, OF. livel, F. niveau, fr. L."
+  },
+  {
+    "word": "office",
+    "context": "The office opened at nine.",
+    "sense": "Of\"fice, n. Etym: [F., fr. L. officium, for opificium; ops ability,",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Of\"fice, n. Etym: [F., fr. L. officium, for opificium; ops ability,"
+  },
+  {
+    "word": "door",
+    "context": "Open the door to the library.",
+    "sense": "Door, n. Etym: [OE. dore, dure, AS. duru; akin to OS. dura, dor, D.",
+    "relation": "definition",
+    "gold": "decide",
+    "webster_gloss": "Door, n. Etym: [OE. dore, dure, AS. duru; akin to OS. dura, dor, D."
+  }
+]

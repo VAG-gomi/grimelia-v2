@@ -1,0 +1,502 @@
+[
+  {
+    "word": "flood",
+    "context": "The river flood covered the streets with water.",
+    "sense": "an overflow of water onto normally dry land"
+  },
+  {
+    "word": "flood",
+    "context": "A flood of emails arrived after the announcement.",
+    "sense": "an overflow of water onto normally dry land"
+  },
+  {
+    "word": "rock",
+    "context": "She kicked a small rock along the path.",
+    "sense": "a hard piece of stone"
+  },
+  {
+    "word": "trim",
+    "context": "He will trim the hedge by cutting back the overgrown branches.",
+    "sense": "to cut away excess"
+  },
+  {
+    "word": "burn",
+    "context": "Dry paper will burn quickly in the fireplace.",
+    "sense": "to be consumed by fire"
+  },
+  {
+    "word": "sharp",
+    "context": "The sharp student solved the puzzle in minutes.",
+    "sense": "having a thin cutting edge"
+  },
+  {
+    "word": "interest",
+    "context": "The bank charges interest on the loan each month.",
+    "sense": "money paid for borrowing money"
+  },
+  {
+    "word": "fast",
+    "context": "He held fast to the rope so it would not slip.",
+    "sense": "moving quickly"
+  },
+  {
+    "word": "sanction",
+    "context": "The committee sanctioned the plan, giving it official approval.",
+    "sense": "to approve or authorize"
+  },
+  {
+    "word": "bat",
+    "context": "He swung the bat and hit the baseball over the fence.",
+    "sense": "a wooden club used to hit a ball in sports"
+  },
+  {
+    "word": "line",
+    "context": "He drew attention to the line.",
+    "sense": "a queue of people"
+  },
+  {
+    "word": "screen",
+    "context": "They will screen the film for the public on Friday.",
+    "sense": "to show a film"
+  },
+  {
+    "word": "letter",
+    "context": "He mentioned the letter in passing.",
+    "sense": "a written message sent by mail"
+  },
+  {
+    "word": "case",
+    "context": "The judge will hear the court case tomorrow.",
+    "sense": "a legal proceeding in court"
+  },
+  {
+    "word": "address",
+    "context": "She mentioned the address during the conversation.",
+    "sense": "the location where someone lives or receives mail"
+  },
+  {
+    "word": "case",
+    "context": "They discussed the case at length.",
+    "sense": "a legal proceeding in court"
+  },
+  {
+    "word": "practice",
+    "context": "He talked about practice for a while.",
+    "sense": "repeated rehearsal to improve a skill"
+  },
+  {
+    "word": "order",
+    "context": "She placed an order for coffee and toast at the cafe.",
+    "sense": "a request for food or goods"
+  },
+  {
+    "word": "heavy",
+    "context": "They discussed a heavy topic that left everyone silent.",
+    "sense": "having great weight"
+  },
+  {
+    "word": "bright",
+    "context": "The bright child learned to read very early.",
+    "sense": "emitting or reflecting much light"
+  },
+  {
+    "word": "cold",
+    "context": "She gave him a cold stare and walked away without speaking.",
+    "sense": "having a low temperature"
+  },
+  {
+    "word": "heart",
+    "context": "The doctor listened to her heart with a stethoscope.",
+    "sense": "the organ that pumps blood through the body"
+  },
+  {
+    "word": "cleave",
+    "context": "The axe can cleave the log into two pieces.",
+    "sense": "to split apart"
+  },
+  {
+    "word": "burn",
+    "context": "His witty comeback was such a burn that everyone laughed.",
+    "sense": "to be consumed by fire"
+  },
+  {
+    "word": "bound",
+    "context": "The train is bound for the coast.",
+    "sense": "tied up"
+  },
+  {
+    "word": "bank",
+    "context": "She deposited her paycheck at the bank and asked for a receipt.",
+    "sense": "a financial institution where money is deposited"
+  },
+  {
+    "word": "address",
+    "context": "She wrote the mailing address on the envelope.",
+    "sense": "the location where someone lives or receives mail"
+  },
+  {
+    "word": "light",
+    "context": "The bag was light enough to carry with one hand.",
+    "sense": "not heavy"
+  },
+  {
+    "word": "issue",
+    "context": "They talked about the issue yesterday.",
+    "sense": "a problem or matter for discussion"
+  },
+  {
+    "word": "dust",
+    "context": "Dust the cake with powdered sugar before serving.",
+    "sense": "to remove dust from a surface"
+  },
+  {
+    "word": "warm",
+    "context": "The soup was still warm when she served it.",
+    "sense": "moderately hot in temperature"
+  },
+  {
+    "word": "seed",
+    "context": "Farmers seed the field with wheat in autumn.",
+    "sense": "to remove seeds from fruit or vegetables"
+  },
+  {
+    "word": "warm",
+    "context": "They gave the visitors a warm welcome at the door.",
+    "sense": "moderately hot in temperature"
+  },
+  {
+    "word": "point",
+    "context": "He mentioned the point again.",
+    "sense": "an argument or idea being made"
+  },
+  {
+    "word": "sweet",
+    "context": "The honey tasted sweet on the toast.",
+    "sense": "having a sugary taste"
+  },
+  {
+    "word": "fair",
+    "context": "The judge gave a fair decision after hearing both sides.",
+    "sense": "just and impartial"
+  },
+  {
+    "word": "bank",
+    "context": "We sat on the grassy bank and watched the river flow past.",
+    "sense": "a financial institution where money is deposited"
+  },
+  {
+    "word": "weather",
+    "context": "The small boat weathered the storm and reached harbor safely.",
+    "sense": "to withstand a difficulty successfully"
+  },
+  {
+    "word": "practice",
+    "context": "Her daily piano practice improved her playing.",
+    "sense": "repeated rehearsal to improve a skill"
+  },
+  {
+    "word": "point",
+    "context": "The sharp point of the needle pricked her finger.",
+    "sense": "the tapered tip of something"
+  },
+  {
+    "word": "oversight",
+    "context": "A simple oversight caused the error in the report.",
+    "sense": "supervision or watchful management"
+  },
+  {
+    "word": "trim",
+    "context": "She used lace to trim the dress along its edges.",
+    "sense": "to cut away excess"
+  },
+  {
+    "word": "fall",
+    "context": "Dry leaves fall from the tree in the wind.",
+    "sense": "to descend from a higher position"
+  },
+  {
+    "word": "rock",
+    "context": "The band played rock music until midnight.",
+    "sense": "a hard piece of stone"
+  },
+  {
+    "word": "watch",
+    "context": "They sat quietly to watch the birds at the feeder.",
+    "sense": "to observe something attentively"
+  },
+  {
+    "word": "oversight",
+    "context": "Her oversight of the project meant she monitored every stage.",
+    "sense": "supervision or watchful management"
+  },
+  {
+    "word": "form",
+    "context": "They looked at the form together.",
+    "sense": "a document with spaces to complete"
+  },
+  {
+    "word": "current",
+    "context": "The current manager started the job last month and still holds it.",
+    "sense": "happening or existing now"
+  },
+  {
+    "word": "bitter",
+    "context": "The unsweetened coffee tasted bitter.",
+    "sense": "having a sharp, unpleasant taste"
+  },
+  {
+    "word": "break",
+    "context": "Let's take a short break before the next meeting.",
+    "sense": "to fracture or shatter"
+  },
+  {
+    "word": "left",
+    "context": "Only two tickets are left for tonight's show.",
+    "sense": "departed from a place"
+  },
+  {
+    "word": "letter",
+    "context": "The letter B comes after A in the alphabet.",
+    "sense": "a character of the alphabet"
+  },
+  {
+    "word": "sanction",
+    "context": "The government imposed a sanction to punish the violation.",
+    "sense": "to approve or authorize"
+  },
+  {
+    "word": "rise",
+    "context": "Prices rise whenever demand increases.",
+    "sense": "to move physically upward"
+  },
+  {
+    "word": "line",
+    "context": "A line of people waited outside the ticket office.",
+    "sense": "a queue of people"
+  },
+  {
+    "word": "bat",
+    "context": "A bat flew out of the cave at dusk, hunting insects.",
+    "sense": "a wooden club used to hit a ball in sports"
+  },
+  {
+    "word": "novel",
+    "context": "He read a long novel about a sea voyage.",
+    "sense": "new and unusual"
+  },
+  {
+    "word": "sharp",
+    "context": "The knife was sharp enough to slice the tomato cleanly.",
+    "sense": "having a thin cutting edge"
+  },
+  {
+    "word": "novel",
+    "context": "Her novel approach solved a problem nobody else could.",
+    "sense": "new and unusual"
+  },
+  {
+    "word": "crane",
+    "context": "A tall crane waded through the marsh on long legs.",
+    "sense": "a machine for lifting heavy objects"
+  },
+  {
+    "word": "capital",
+    "context": "Paris is the capital city where France's government sits.",
+    "sense": "the seat of a country's government"
+  },
+  {
+    "word": "capital",
+    "context": "They discussed capital during the lesson.",
+    "sense": "the seat of a country's government"
+  },
+  {
+    "word": "charge",
+    "context": "Plug in the phone to charge its battery.",
+    "sense": "to supply a battery with electricity"
+  },
+  {
+    "word": "bitter",
+    "context": "He remained bitter about losing the promotion.",
+    "sense": "having a sharp, unpleasant taste"
+  },
+  {
+    "word": "screen",
+    "context": "Tall hedges screen the porch from the street's view.",
+    "sense": "to show a film"
+  },
+  {
+    "word": "spring",
+    "context": "A broken spring in the mattress squeaked whenever he moved.",
+    "sense": "the season between winter and summer"
+  },
+  {
+    "word": "rent",
+    "context": "The nail rent the sleeve, tearing a long split in the fabric.",
+    "sense": "to tear or split"
+  },
+  {
+    "word": "apology",
+    "context": "He offered an apology because he regretted hurting her feelings.",
+    "sense": "a formal defense or justification"
+  },
+  {
+    "word": "crane",
+    "context": "The construction crane lifted the steel beam to the top floor.",
+    "sense": "a machine for lifting heavy objects"
+  },
+  {
+    "word": "light",
+    "context": "He switched on the light so we could read.",
+    "sense": "not heavy"
+  },
+  {
+    "word": "left",
+    "context": "She left the house before sunrise.",
+    "sense": "departed from a place"
+  },
+  {
+    "word": "fast",
+    "context": "The fast runner finished well ahead of the others.",
+    "sense": "moving quickly"
+  },
+  {
+    "word": "seed",
+    "context": "Seed the peppers by removing all the seeds inside.",
+    "sense": "to remove seeds from fruit or vegetables"
+  },
+  {
+    "word": "fair",
+    "context": "We rode the Ferris wheel at the county fair.",
+    "sense": "just and impartial"
+  },
+  {
+    "word": "heavy",
+    "context": "The heavy box needed two people to lift it.",
+    "sense": "having great weight"
+  },
+  {
+    "word": "cleave",
+    "context": "She will cleave to her beliefs despite pressure to abandon them.",
+    "sense": "to split apart"
+  },
+  {
+    "word": "park",
+    "context": "We had a picnic in the park under the oak trees.",
+    "sense": "a public recreational area with grass and trees"
+  },
+  {
+    "word": "interest",
+    "context": "They mentioned interest during the talk.",
+    "sense": "curiosity or attention toward something"
+  },
+  {
+    "word": "bright",
+    "context": "The bright lamp lit up the whole room.",
+    "sense": "emitting or reflecting much light"
+  },
+  {
+    "word": "match",
+    "context": "She won the tennis match in straight sets.",
+    "sense": "a contest between players or teams"
+  },
+  {
+    "word": "apology",
+    "context": "Plato's Apology is Socrates' formal defense of himself at trial.",
+    "sense": "a formal defense or justification"
+  },
+  {
+    "word": "park",
+    "context": "Please park the car in the marked space.",
+    "sense": "a public recreational area with grass and trees"
+  },
+  {
+    "word": "issue",
+    "context": "The latest issue of the magazine arrived today.",
+    "sense": "one edition of a magazine"
+  },
+  {
+    "word": "match",
+    "context": "He struck a match to light the candle.",
+    "sense": "a contest between players or teams"
+  },
+  {
+    "word": "heart",
+    "context": "His cruel words broke her heart.",
+    "sense": "the organ that pumps blood through the body"
+  },
+  {
+    "word": "bound",
+    "context": "His hands were bound tightly with rope.",
+    "sense": "tied up"
+  },
+  {
+    "word": "form",
+    "context": "Fill in the form with your name and date of birth.",
+    "sense": "a document with spaces to complete"
+  },
+  {
+    "word": "weather",
+    "context": "Over centuries, the exposed rocks weathered and crumbled away.",
+    "sense": "to withstand a difficulty successfully"
+  },
+  {
+    "word": "fall",
+    "context": "In the fall, the maple leaves turn red and gold.",
+    "sense": "to descend from a higher position"
+  },
+  {
+    "word": "bark",
+    "context": "The dog's loud bark woke the whole street.",
+    "sense": "the outer covering of a tree trunk"
+  },
+  {
+    "word": "bark",
+    "context": "The rough bark of the oak was covered in moss.",
+    "sense": "the outer covering of a tree trunk"
+  },
+  {
+    "word": "set",
+    "context": "She mentioned the set before leaving.",
+    "sense": "a collection of related items"
+  },
+  {
+    "word": "charge",
+    "context": "He discussed the charge with the others.",
+    "sense": "a formal accusation of a crime"
+  },
+  {
+    "word": "order",
+    "context": "She mentioned the order during the meeting.",
+    "sense": "the sequence in which things are arranged"
+  },
+  {
+    "word": "cold",
+    "context": "The ice felt cold against her skin.",
+    "sense": "having a low temperature"
+  },
+  {
+    "word": "spring",
+    "context": "Tulips bloom in spring after the last frost melts.",
+    "sense": "the season between winter and summer"
+  },
+  {
+    "word": "sweet",
+    "context": "Our sweet neighbor always helps carry groceries.",
+    "sense": "having a sugary taste"
+  },
+  {
+    "word": "dust",
+    "context": "Please dust the shelves to remove the gray layer.",
+    "sense": "to remove dust from a surface"
+  },
+  {
+    "word": "watch",
+    "context": "His watch stopped at noon, so he missed the train.",
+    "sense": "to observe something attentively"
+  },
+  {
+    "word": "break",
+    "context": "The thin glass will break if you drop it.",
+    "sense": "to fracture or shatter"
+  }
+]

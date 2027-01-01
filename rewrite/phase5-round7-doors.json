@@ -1,0 +1,602 @@
+[
+  {
+    "word": "log",
+    "context": "A fallen log rotted slowly on the forest floor, covered in moss.",
+    "sense": "written record",
+    "gold": "hold"
+  },
+  {
+    "word": "nail",
+    "context": "no cap, she nailed the exam and got every single answer right",
+    "sense": "perform excellently (informal)",
+    "gold": "decide"
+  },
+  {
+    "word": "act",
+    "context": "The first act ended with the chorus singing as the curtain fell.",
+    "sense": "behave in a particular way",
+    "gold": "hold"
+  },
+  {
+    "word": "score",
+    "context": "The conductor opened the score showing every orchestral part on the page.",
+    "sense": "points gained in a game",
+    "gold": "hold"
+  },
+  {
+    "word": "buckle",
+    "context": "He buckled his belt tightly around his waist.",
+    "sense": "fasten with a buckle",
+    "gold": "decide"
+  },
+  {
+    "word": "thinning",
+    "context": "Forestry thinning removed selected pines so the remaining trees had room to grow.",
+    "sense": "selective removal of trees",
+    "gold": "decide"
+  },
+  {
+    "word": "tumbler",
+    "context": "The locksmith drank water from a tumbler on the bench between jobs.",
+    "sense": "rotating part inside a lock",
+    "gold": "hold"
+  },
+  {
+    "word": "spring",
+    "context": "The metal spring compressed under the weight, then bounced back.",
+    "sense": "coiled elastic device",
+    "gold": "decide"
+  },
+  {
+    "word": "point",
+    "context": "the point of the needle pricked her finger, ouch",
+    "sense": "purpose or main idea",
+    "gold": "hold"
+  },
+  {
+    "word": "blank",
+    "context": "The locksmith chose a blank and cut grooves into it to match the customer's key.",
+    "sense": "uncut key ready for cutting",
+    "gold": "decide"
+  },
+  {
+    "word": "seed",
+    "context": "The cook seeded the chillies by scraping out every pip.",
+    "sense": "remove seeds from",
+    "gold": "decide"
+  },
+  {
+    "word": "fly",
+    "context": "a fly landed on the jam sandwich, buzzing round it",
+    "sense": "travel through the air",
+    "gold": "hold"
+  },
+  {
+    "word": "pit",
+    "context": "The orchestra sat in the pit below the front of the stage.",
+    "sense": "area for the orchestra in a theatre",
+    "gold": "decide"
+  },
+  {
+    "word": "resistor",
+    "context": "A resistor in the circuit limited the current flowing to the LED.",
+    "sense": "component that opposes electric current",
+    "gold": "decide"
+  },
+  {
+    "word": "ward",
+    "context": "A ward inside the old lock blocked any key with the wrong notch pattern.",
+    "sense": "internal obstruction in a lock that a key must pass",
+    "gold": "decide"
+  },
+  {
+    "word": "cleave",
+    "context": "One swing of the axe cleaved the log into two halves.",
+    "sense": "split apart",
+    "gold": "decide"
+  },
+  {
+    "word": "stand",
+    "context": "A dense stand of birches covered the hillside above the stream.",
+    "sense": "rise to one's feet",
+    "gold": "hold"
+  },
+  {
+    "word": "wound",
+    "context": "She wound the clock key until the spring was tight.",
+    "sense": "an injury",
+    "gold": "hold"
+  },
+  {
+    "word": "canopy",
+    "context": "The canopy of oak crowns shaded the forest floor below.",
+    "sense": "upper layer of tree crowns",
+    "gold": "decide"
+  },
+  {
+    "word": "dust",
+    "context": "She dusted the bookshelves with a dry cloth, wiping away the grey film.",
+    "sense": "remove dust from",
+    "gold": "decide"
+  },
+  {
+    "word": "bound",
+    "context": "The prisoner was bound with rope so he could not move.",
+    "sense": "heading towards a place",
+    "gold": "hold"
+  },
+  {
+    "word": "rent",
+    "context": "he didn't buy a car; he rented the van for the weekend and returned it Monday",
+    "sense": "hire for temporary use",
+    "gold": "decide"
+  },
+  {
+    "word": "tire",
+    "context": "bike tire went flat, puncture from a nail in the road",
+    "sense": "become exhausted",
+    "gold": "hold"
+  },
+  {
+    "word": "content",
+    "context": "The content of the box was a bundle of old letters.",
+    "sense": "satisfied",
+    "gold": "hold"
+  },
+  {
+    "word": "left",
+    "context": "The train left the station at dawn and headed north.",
+    "sense": "departed from",
+    "gold": "decide"
+  },
+  {
+    "word": "oversight",
+    "context": "An oversight in the accounts meant the invoice was missed entirely.",
+    "sense": "supervision or management",
+    "gold": "hold"
+  },
+  {
+    "word": "libretto",
+    "context": "The libretto printed every word the singers would sing.",
+    "sense": "text of an opera",
+    "gold": "decide"
+  },
+  {
+    "word": "lead",
+    "context": "The captain will lead the team onto the pitch.",
+    "sense": "a heavy metal",
+    "gold": "hold"
+  },
+  {
+    "word": "park",
+    "context": "just park the car behind the shop n come straight in",
+    "sense": "leave a vehicle in a place",
+    "gold": "decide"
+  },
+  {
+    "word": "letter",
+    "context": "the letter B comes after A in the alphabet",
+    "sense": "written message sent by post",
+    "gold": "hold"
+  },
+  {
+    "word": "desert",
+    "context": "A cactus survived alone in the hot desert.",
+    "sense": "abandon",
+    "gold": "hold"
+  },
+  {
+    "word": "current",
+    "context": "dont touch that wire btw, the current is still flowing thru it",
+    "sense": "flow of electricity",
+    "gold": "decide"
+  },
+  {
+    "word": "novel",
+    "context": "It was a novel approach that nobody had tried before.",
+    "sense": "new and original",
+    "gold": "decide"
+  },
+  {
+    "word": "book",
+    "context": "booked a table for 8 and the restaurant confirmed it by text",
+    "sense": "reserve in advance",
+    "gold": "decide"
+  },
+  {
+    "word": "light",
+    "context": "this bag is lite af, barely weighs anything at all",
+    "sense": "not heavy",
+    "gold": "decide"
+  },
+  {
+    "word": "weather",
+    "context": "The harbour wall weathered decades of storms without collapsing.",
+    "sense": "withstand or endure",
+    "gold": "decide"
+  },
+  {
+    "word": "bat",
+    "context": "lol a bat swooped outta the cave at dusk, wings flapping everywhere",
+    "sense": "flying mammal",
+    "gold": "decide"
+  },
+  {
+    "word": "brush",
+    "context": "Brush and brambles choked the path between the pines.",
+    "sense": "tool for grooming hair",
+    "gold": "hold"
+  },
+  {
+    "word": "sick",
+    "context": "that skateboard trick was sick, he landed it totally clean",
+    "sense": "impressive (slang)",
+    "gold": "decide"
+  },
+  {
+    "word": "box",
+    "context": "cardboard box full of books, way too heavy to lift",
+    "sense": "fight with fists in sport",
+    "gold": "hold"
+  },
+  {
+    "word": "rose",
+    "context": "red rose in the vase smelled sweet all evening",
+    "sense": "stood up",
+    "gold": "hold"
+  },
+  {
+    "word": "mean",
+    "context": "the mean of 4, 6 and 8 is 6, maths homework done",
+    "sense": "unkind",
+    "gold": "hold"
+  },
+  {
+    "word": "match",
+    "context": "The final match ended 2-1 after extra time.",
+    "sense": "sporting contest",
+    "gold": "decide"
+  },
+  {
+    "word": "foot",
+    "context": "The foot of the vase was trimmed into a neat ring base.",
+    "sense": "body part at the end of the leg",
+    "gold": "hold"
+  },
+  {
+    "word": "belay",
+    "context": "Her partner belayed the climber, feeding rope through the device to catch any fall.",
+    "sense": "secure a climber with a rope",
+    "gold": "decide"
+  },
+  {
+    "word": "lock",
+    "context": "pls lock ur bike to the rail, chain thru the wheel so nobody takes it",
+    "sense": "secure with a lock",
+    "gold": "decide"
+  },
+  {
+    "word": "bank",
+    "context": "Reeds grew along the muddy bank of the river.",
+    "sense": "land beside a river",
+    "gold": "decide"
+  },
+  {
+    "word": "can",
+    "context": "opened a can of beans for tea, tin opener was broken tho",
+    "sense": "be able to",
+    "gold": "hold"
+  },
+  {
+    "word": "bark",
+    "context": "the dog barked at the postman thru the fence all morning",
+    "sense": "make a dog's sharp cry",
+    "gold": "decide"
+  },
+  {
+    "word": "clip",
+    "context": "The barber clipped the hair shorter around his ears.",
+    "sense": "attach with a clip",
+    "gold": "hold"
+  },
+  {
+    "word": "cell",
+    "context": "A single AA cell powered the torch for the whole night.",
+    "sense": "small prison room",
+    "gold": "hold"
+  },
+  {
+    "word": "project",
+    "context": "They will project the film onto the white wall.",
+    "sense": "a planned piece of work",
+    "gold": "hold"
+  },
+  {
+    "word": "fire",
+    "context": "The pots were fired in the kiln until the clay hardened.",
+    "sense": "dismiss an employee",
+    "gold": "hold"
+  },
+  {
+    "word": "note",
+    "context": "The tenor held the high note for eight beats before the orchestra returned.",
+    "sense": "short written message",
+    "gold": "hold"
+  },
+  {
+    "word": "watch",
+    "context": "his watch stopped, hands stuck at six all day",
+    "sense": "observe attentively",
+    "gold": "hold"
+  },
+  {
+    "word": "fast",
+    "context": "The sprinter ran fast and won by a clear metre.",
+    "sense": "firmly fixed in place",
+    "gold": "hold"
+  },
+  {
+    "word": "wave",
+    "context": "she waved bye from the train window until we couldn't see her",
+    "sense": "move a hand in greeting or farewell",
+    "gold": "decide"
+  },
+  {
+    "word": "cool",
+    "context": "those trainers are so cool, everyone at school wants a pair",
+    "sense": "fashionable or impressive (slang)",
+    "gold": "decide"
+  },
+  {
+    "word": "short",
+    "context": "Frayed wires touched, causing a short that blew the fuse.",
+    "sense": "unintended low-resistance electrical connection",
+    "gold": "decide"
+  },
+  {
+    "word": "aria",
+    "context": "The soprano sang her aria alone while the orchestra fell quiet.",
+    "sense": "solo song in an opera",
+    "gold": "decide"
+  },
+  {
+    "word": "minute",
+    "context": "Wait a minute before knocking on the door.",
+    "sense": "extremely small",
+    "gold": "hold"
+  },
+  {
+    "word": "trip",
+    "context": "road trip tomorow, driving to the coast with mates",
+    "sense": "a journey",
+    "gold": "decide"
+  },
+  {
+    "word": "right",
+    "context": "Her answer was right, exactly matching the answer key.",
+    "sense": "correct",
+    "gold": "decide"
+  },
+  {
+    "word": "pitch",
+    "context": "The second pitch of the climb ended at a ledge where they set up a belay.",
+    "sense": "section of a climb between belay points",
+    "gold": "decide"
+  },
+  {
+    "word": "snag",
+    "context": "Woodpeckers nested in the snag, a dead trunk still standing among the pines.",
+    "sense": "standing dead tree",
+    "gold": "decide"
+  },
+  {
+    "word": "miss",
+    "context": "Miss Patel took the register this morning as usual",
+    "sense": "fail to hit or reach",
+    "gold": "hold"
+  },
+  {
+    "word": "crane",
+    "context": "She craned her neck to see over the fence.",
+    "sense": "stretch out (one's neck)",
+    "gold": "decide"
+  },
+  {
+    "word": "wind",
+    "context": "Wind the rope around the post several times to secure it.",
+    "sense": "moving air",
+    "gold": "hold"
+  },
+  {
+    "word": "charge",
+    "context": "plug ur phone in overnight to charge the battery fully",
+    "sense": "replenish a battery",
+    "gold": "decide"
+  },
+  {
+    "word": "terminal",
+    "context": "The screw terminal clamped the copper wire firmly to the board.",
+    "sense": "fatal",
+    "gold": "hold"
+  },
+  {
+    "word": "bolt",
+    "context": "The startled horse bolted across the field, away from the gate.",
+    "sense": "run away suddenly",
+    "gold": "decide"
+  },
+  {
+    "word": "throw",
+    "context": "She learned to throw a tall vase on the spinning wheel, shaping the wet clay with her hands.",
+    "sense": "shape clay on a potter's wheel",
+    "gold": "decide"
+  },
+  {
+    "word": "saw",
+    "context": "the saw cut thru the plank, teeth biting into the wood",
+    "sense": "past tense of see",
+    "gold": "hold"
+  },
+  {
+    "word": "date",
+    "context": "ate sticky sweet dates and spat out the pits",
+    "sense": "fruit of the date palm",
+    "gold": "decide"
+  },
+  {
+    "word": "tear",
+    "context": "A tear rolled down her cheek as she cried.",
+    "sense": "a rip",
+    "gold": "hold"
+  },
+  {
+    "word": "fair",
+    "context": "we rode the ferris wheel at the county fair, so fun",
+    "sense": "just and impartial",
+    "gold": "hold"
+  },
+  {
+    "word": "fine",
+    "context": "The fine silk thread was thinner than a human hair.",
+    "sense": "thin or delicate",
+    "gold": "decide"
+  },
+  {
+    "word": "summit",
+    "context": "The team reached the summit and touched the cairn at the top of the peak.",
+    "sense": "meeting of heads of government",
+    "gold": "hold"
+  },
+  {
+    "word": "jam",
+    "context": "massive traffic jam on the motorway, cars bumper to bumper for miles",
+    "sense": "congestion of vehicles",
+    "gold": "decide"
+  },
+  {
+    "word": "bear",
+    "context": "The bridge can bear the weight of loaded lorries.",
+    "sense": "support or endure weight",
+    "gold": "decide"
+  },
+  {
+    "word": "screen",
+    "context": "The committee screened the applicants and rejected half of them.",
+    "sense": "show a film",
+    "gold": "hold"
+  },
+  {
+    "word": "row",
+    "context": "A row of chairs faced the stage in a straight line.",
+    "sense": "a quarrel",
+    "gold": "hold"
+  },
+  {
+    "word": "anchor",
+    "context": "The climbers built an anchor from cams in a crack to secure the rope.",
+    "sense": "heavy device dropped from a ship to hold it in place",
+    "gold": "hold"
+  },
+  {
+    "word": "kind",
+    "context": "what kind of tea is this, mint or ginger?",
+    "sense": "compassionate",
+    "gold": "hold"
+  },
+  {
+    "word": "ground",
+    "context": "The electrician connected the green wire to a ground rod driven into the earth.",
+    "sense": "earth connection for electrical safety",
+    "gold": "decide"
+  },
+  {
+    "word": "train",
+    "context": "the train pulled into the station and passengers got off",
+    "sense": "teach a skill",
+    "gold": "hold"
+  },
+  {
+    "word": "lead",
+    "context": "The red lead connected the battery terminal to the circuit board.",
+    "sense": "be ahead of others",
+    "gold": "hold"
+  },
+  {
+    "word": "last",
+    "context": "last bus leaves at midnight, none after that so dont miss it",
+    "sense": "continue or endure",
+    "gold": "hold"
+  },
+  {
+    "word": "slip",
+    "context": "The potter painted slip, liquid clay, onto the rim of the bowl.",
+    "sense": "slide and fall accidentally",
+    "gold": "hold"
+  },
+  {
+    "word": "close",
+    "context": "The shop is close to the station, only two minutes' walk away.",
+    "sense": "shut",
+    "gold": "hold"
+  },
+  {
+    "word": "present",
+    "context": "All the students were present when the register was called.",
+    "sense": "in attendance",
+    "gold": "decide"
+  },
+  {
+    "word": "glaze",
+    "context": "The potter dipped the bowl in glaze that fired to a glossy blue coating.",
+    "sense": "glassy coating on pottery",
+    "gold": "decide"
+  },
+  {
+    "word": "ring",
+    "context": "ring me when u get home so i know ur safe",
+    "sense": "telephone someone",
+    "gold": "decide"
+  },
+  {
+    "word": "refuse",
+    "context": "They refuse to sell the house at any price.",
+    "sense": "rubbish or waste",
+    "gold": "hold"
+  },
+  {
+    "word": "sanction",
+    "context": "The committee sanctioned the charity run, granting permission for it to use the park.",
+    "sense": "approve or authorise",
+    "gold": "decide"
+  },
+  {
+    "word": "bolt",
+    "context": "The locksmith slid the bolt across the door to lock it for the night.",
+    "sense": "flash of lightning",
+    "gold": "hold"
+  },
+  {
+    "word": "well",
+    "context": "bucket lowered into the well to draw up water",
+    "sense": "in good health",
+    "gold": "hold"
+  },
+  {
+    "word": "key",
+    "context": "The locksmith inserted the key and turned the deadbolt to open the door.",
+    "sense": "explanation of symbols on a map",
+    "gold": "hold"
+  },
+  {
+    "word": "object",
+    "context": "A small object lay on the table beside the lamp.",
+    "sense": "protest against",
+    "gold": "hold"
+  },
+  {
+    "word": "pin",
+    "context": "A tiny pin inside the lock cylinder rose as the correct key was inserted.",
+    "sense": "small cylindrical component in a lock mechanism",
+    "gold": "decide"
+  }
+]

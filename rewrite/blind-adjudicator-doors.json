@@ -1,0 +1,702 @@
+[
+  {
+    "word": "bank",
+    "context": "She sat on the grassy bank and watched the river flow past.",
+    "sense": "sloping land beside a river",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "bat",
+    "context": "A bat flew out of the cave at dusk.",
+    "sense": "flying mammal",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "crane",
+    "context": "The crane lifted steel beams onto the building site.",
+    "sense": "machine for lifting heavy loads",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "match",
+    "context": "He struck a match to light the candle.",
+    "sense": "small stick used to make fire",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "spring",
+    "context": "Clear water bubbled from the spring between the rocks.",
+    "sense": "place where water rises from underground",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "park",
+    "context": "Children played football in the park after school.",
+    "sense": "public green area for recreation",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "watch",
+    "context": "She checked her watch and saw it was noon.",
+    "sense": "small clock worn on the wrist",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "ring",
+    "context": "He wore a gold ring on his finger.",
+    "sense": "circular band worn as jewellery",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "letter",
+    "context": "She put the letter in an envelope and posted it.",
+    "sense": "written message sent by mail",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "seal",
+    "context": "A seal swam through the cold harbour water.",
+    "sense": "sea mammal with flippers",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "wave",
+    "context": "A large wave crashed onto the beach.",
+    "sense": "moving ridge of water",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "rock",
+    "context": "He picked up a smooth rock from the path.",
+    "sense": "piece of stone",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "jam",
+    "context": "She spread strawberry jam on her toast.",
+    "sense": "sweet fruit preserve",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "bark",
+    "context": "The rough bark covered the oak tree's trunk.",
+    "sense": "outer covering of a tree",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "trunk",
+    "context": "The elephant lifted water with its trunk.",
+    "sense": "elephant's long nose",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "fair",
+    "context": "They rode the Ferris wheel at the county fair.",
+    "sense": "outdoor event with rides and stalls",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "pupil",
+    "context": "The pupil raised her hand in class.",
+    "sense": "student",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "mine",
+    "context": "Coal was brought up from the deep mine.",
+    "sense": "underground excavation for minerals",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "date",
+    "context": "She ate a sweet date with her tea.",
+    "sense": "fruit of the date palm",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "rose",
+    "context": "A red rose grew beside the garden gate.",
+    "sense": "flower with a thorny stem",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "bear",
+    "context": "A bear caught fish in the mountain stream.",
+    "sense": "large wild mammal",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "can",
+    "context": "He opened a can of beans for dinner.",
+    "sense": "metal container for food",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "left",
+    "context": "Turn left at the traffic lights.",
+    "sense": "direction opposite to right",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "kind",
+    "context": "She is a kind neighbour who helps everyone.",
+    "sense": "caring and generous",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "row",
+    "context": "They sat in the front row of seats.",
+    "sense": "line of seats",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "tear",
+    "context": "A tear rolled down her cheek.",
+    "sense": "drop of liquid from the eye",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "wind",
+    "context": "The wind blew leaves across the street.",
+    "sense": "moving air",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "lead",
+    "context": "The pipes were made of heavy lead.",
+    "sense": "soft heavy metal",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "close",
+    "context": "Please close the door quietly.",
+    "sense": "shut",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "present",
+    "context": "He gave her a present wrapped in blue paper.",
+    "sense": "gift",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "desert",
+    "context": "Camels crossed the hot sandy desert.",
+    "sense": "dry area with little rain",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "minute",
+    "context": "Wait one minute while I find my keys.",
+    "sense": "unit of time equal to sixty seconds",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "record",
+    "context": "She broke the world record for the fastest sprint.",
+    "sense": "best performance achieved",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "contract",
+    "context": "They signed a contract to buy the house.",
+    "sense": "formal written agreement",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "address",
+    "context": "Write your home address on the envelope.",
+    "sense": "details of where someone lives",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "charge",
+    "context": "The shop added a small charge for delivery.",
+    "sense": "amount of money asked for a service",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "check",
+    "context": "He wrote a check to pay the rent.",
+    "sense": "written order to a bank to pay money",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "bill",
+    "context": "The waiter brought the bill after dinner.",
+    "sense": "statement of an amount owed",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "novel",
+    "context": "She read a novel about a sea voyage.",
+    "sense": "long fictional story in a book",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "club",
+    "context": "He joined a chess club at school.",
+    "sense": "group of people with a shared interest",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "yard",
+    "context": "The children played in the yard behind the house.",
+    "sense": "enclosed outdoor area beside a building",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "foot",
+    "context": "She hurt her foot while running.",
+    "sense": "part of the body at the end of the leg",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "head",
+    "context": "He wore a hat on his head.",
+    "sense": "top part of the body",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "hand",
+    "context": "She held the cup in her hand.",
+    "sense": "part at the end of the arm with fingers",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "bridge",
+    "context": "Cars crossed the bridge over the river.",
+    "sense": "structure carrying a road over a river",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "crown",
+    "context": "The king wore a gold crown.",
+    "sense": "ornamental head covering worn by a monarch",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "diamond",
+    "context": "The ring held a sparkling diamond.",
+    "sense": "precious clear gemstone",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "heart",
+    "context": "His heart beat fast after the run.",
+    "sense": "organ that pumps blood",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "key",
+    "context": "She unlocked the front door with a key.",
+    "sense": "metal instrument for locking and unlocking",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "lock",
+    "context": "He turned the lock and opened the gate.",
+    "sense": "device for fastening a door or gate",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "note",
+    "context": "She left a note on the fridge.",
+    "sense": "short written message",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "page",
+    "context": "Turn to page ten in your book.",
+    "sense": "one side of a sheet in a book",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "point",
+    "context": "The pencil has a sharp point.",
+    "sense": "sharp tip",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "pool",
+    "context": "They swam in the outdoor pool.",
+    "sense": "artificial area of water for swimming",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "post",
+    "context": "He hammered a wooden post into the ground.",
+    "sense": "upright pole",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "ruler",
+    "context": "She drew a straight line with a ruler.",
+    "sense": "straight strip used for measuring and drawing lines",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "scale",
+    "context": "He weighed the flour on a kitchen scale.",
+    "sense": "instrument for weighing",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "screen",
+    "context": "The film appeared on the large screen.",
+    "sense": "flat surface for showing images",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "sink",
+    "context": "She washed the dishes in the sink.",
+    "sense": "basin with a water supply for washing",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "stamp",
+    "context": "He stuck a stamp on the envelope.",
+    "sense": "small printed label showing postage paid",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "star",
+    "context": "A bright star shone in the night sky.",
+    "sense": "distant luminous body in the sky",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "table",
+    "context": "Dinner was served on the wooden table.",
+    "sense": "furniture with a flat top",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "tank",
+    "context": "The fish swam in a glass tank.",
+    "sense": "container for holding water and fish",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "tie",
+    "context": "He wore a blue tie with his suit.",
+    "sense": "strip of cloth worn around the neck",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "toast",
+    "context": "She ate buttered toast for breakfast.",
+    "sense": "sliced bread browned by heat",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "top",
+    "context": "Put the lid on top of the jar.",
+    "sense": "upper surface",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "type",
+    "context": "What type of tree is that?",
+    "sense": "kind or category",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "well",
+    "context": "They drew water from the old well.",
+    "sense": "deep hole dug to reach water",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "train",
+    "context": "The train arrived at the station on time.",
+    "sense": "railway vehicle carrying passengers",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "fly",
+    "context": "A fly landed on the ripe banana.",
+    "sense": "small flying insect",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "light",
+    "context": "Turn on the light so we can see.",
+    "sense": "electric lamp",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "glass",
+    "context": "She drank water from a glass.",
+    "sense": "drinking container",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "iron",
+    "context": "The gate was made of iron.",
+    "sense": "strong metal",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "mouse",
+    "context": "A mouse ran under the kitchen door.",
+    "sense": "small rodent",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "orange",
+    "context": "He peeled an orange for lunch.",
+    "sense": "round citrus fruit",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "paper",
+    "context": "She wrote her name on a sheet of paper.",
+    "sense": "material for writing on",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "pen",
+    "context": "He wrote the address with a blue pen.",
+    "sense": "instrument for writing with ink",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "plant",
+    "context": "She watered the plant on the windowsill.",
+    "sense": "living green organism growing in soil",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "play",
+    "context": "Children watched a play at the theatre.",
+    "sense": "dramatic performance on stage",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "book",
+    "context": "She borrowed a book from the library.",
+    "sense": "bound set of printed pages",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "chair",
+    "context": "He sat on a wooden chair.",
+    "sense": "seat with a back for one person",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "door",
+    "context": "She opened the door and stepped outside.",
+    "sense": "movable panel closing an entrance",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "window",
+    "context": "Rain ran down the window.",
+    "sense": "opening in a wall fitted with glass",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "garden",
+    "context": "Tomatoes grew in the garden.",
+    "sense": "area of land for growing plants",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "kitchen",
+    "context": "She cooked soup in the kitchen.",
+    "sense": "room for preparing food",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "dog",
+    "context": "The dog barked at the postman.",
+    "sense": "domesticated dog",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "cat",
+    "context": "The cat slept on the warm rug.",
+    "sense": "small domesticated feline",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "tree",
+    "context": "Birds nested in the tall tree.",
+    "sense": "tall woody plant with a trunk and branches",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "river",
+    "context": "The river flowed under the bridge.",
+    "sense": "large natural stream of water",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "mountain",
+    "context": "Snow covered the top of the mountain.",
+    "sense": "large high landform",
+    "relation": "exact-sense-match",
+    "gold": "decide"
+  },
+  {
+    "word": "doctor",
+    "context": "The doctor examined the patient in the clinic.",
+    "sense": "hospital",
+    "relation": "related-not-synonym",
+    "gold": "hold"
+  },
+  {
+    "word": "teacher",
+    "context": "The teacher wrote the lesson on the board.",
+    "sense": "school",
+    "relation": "related-not-synonym",
+    "gold": "hold"
+  },
+  {
+    "word": "rain",
+    "context": "Rain fell heavily all morning.",
+    "sense": "umbrella",
+    "relation": "related-not-synonym",
+    "gold": "hold"
+  },
+  {
+    "word": "bread",
+    "context": "She sliced the bread for sandwiches.",
+    "sense": "bakery",
+    "relation": "related-not-synonym",
+    "gold": "hold"
+  },
+  {
+    "word": "car",
+    "context": "He parked the car beside the house.",
+    "sense": "road",
+    "relation": "related-not-synonym",
+    "gold": "hold"
+  },
+  {
+    "word": "music",
+    "context": "Music played softly from the radio.",
+    "sense": "guitar",
+    "relation": "related-not-synonym",
+    "gold": "hold"
+  },
+  {
+    "word": "coffee",
+    "context": "She drank hot coffee from a mug.",
+    "sense": "cafe",
+    "relation": "related-not-synonym",
+    "gold": "hold"
+  },
+  {
+    "word": "baby",
+    "context": "The baby slept in the cot.",
+    "sense": "mother",
+    "relation": "related-not-synonym",
+    "gold": "hold"
+  },
+  {
+    "word": "fire",
+    "context": "The fire warmed the small cabin.",
+    "sense": "firefighter",
+    "relation": "related-not-synonym",
+    "gold": "hold"
+  },
+  {
+    "word": "snow",
+    "context": "Snow covered the roof overnight.",
+    "sense": "winter",
+    "relation": "related-not-synonym",
+    "gold": "hold"
+  }
+]

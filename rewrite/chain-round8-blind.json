@@ -1,0 +1,502 @@
+[
+  {
+    "word": "bank",
+    "context": "She sat on the grassy bank watching the river flow past.",
+    "sense": "the land alongside a river"
+  },
+  {
+    "word": "bat",
+    "context": "The bat flew out of the cave at dusk to hunt insects.",
+    "sense": "a flying mammal active at night"
+  },
+  {
+    "word": "crane",
+    "context": "A tall crane lifted steel beams onto the building site.",
+    "sense": "a machine for lifting heavy loads"
+  },
+  {
+    "word": "spring",
+    "context": "Flowers bloomed everywhere in spring after the winter thaw.",
+    "sense": "the season between winter and summer"
+  },
+  {
+    "word": "match",
+    "context": "He struck a match to light the candle.",
+    "sense": "a small stick used to start a fire"
+  },
+  {
+    "word": "fair",
+    "context": "The judge gave both sides a fair hearing before deciding.",
+    "sense": "just and impartial"
+  },
+  {
+    "word": "park",
+    "context": "Please park the car in the driveway before dinner.",
+    "sense": "to leave a vehicle in a place"
+  },
+  {
+    "word": "watch",
+    "context": "He wore a watch on his wrist to check the time.",
+    "sense": "a small clock worn on the wrist"
+  },
+  {
+    "word": "address",
+    "context": "He wrote the address down before leaving.",
+    "sense": "a speech delivered to an audience"
+  },
+  {
+    "word": "ring",
+    "context": "She wore a gold ring on her finger.",
+    "sense": "a circular band worn as jewelry"
+  },
+  {
+    "word": "light",
+    "context": "The bag was light enough for a child to carry easily.",
+    "sense": "not heavy"
+  },
+  {
+    "word": "wave",
+    "context": "A huge wave crashed onto the shore and soaked the rocks.",
+    "sense": "a moving ridge of water on the sea"
+  },
+  {
+    "word": "bark",
+    "context": "The dog began to bark loudly at the stranger at the gate.",
+    "sense": "to make the loud sound a dog makes"
+  },
+  {
+    "word": "seal",
+    "context": "A seal balanced a ball on its nose at the aquarium show.",
+    "sense": "a marine mammal with flippers"
+  },
+  {
+    "word": "trunk",
+    "context": "The elephant sprayed water with its trunk.",
+    "sense": "the long nose of an elephant"
+  },
+  {
+    "word": "pupil",
+    "context": "The pupil raised her hand to answer the teacher's question.",
+    "sense": "a student in a school"
+  },
+  {
+    "word": "novel",
+    "context": "She read a novel about a sea voyage over the weekend.",
+    "sense": "a long fictional book"
+  },
+  {
+    "word": "current",
+    "context": "The river current carried the leaf downstream quickly.",
+    "sense": "the flow of water in a river or sea"
+  },
+  {
+    "word": "pitch",
+    "context": "The singer hit a very high pitch at the end of the song.",
+    "sense": "the highness or lowness of a sound"
+  },
+  {
+    "word": "foot",
+    "context": "She injured her foot while running and could not walk.",
+    "sense": "the part of the body at the end of the leg"
+  },
+  {
+    "word": "date",
+    "context": "He ate a sweet date after dinner.",
+    "sense": "a sweet brown fruit from a palm tree"
+  },
+  {
+    "word": "jam",
+    "context": "She spread strawberry jam on her toast.",
+    "sense": "a sweet fruit preserve"
+  },
+  {
+    "word": "band",
+    "context": "She joined the band last year.",
+    "sense": "a strip of material that holds things together"
+  },
+  {
+    "word": "mint",
+    "context": "The tea tasted fresh because it contained mint leaves.",
+    "sense": "an aromatic herb with fresh-tasting leaves"
+  },
+  {
+    "word": "rock",
+    "context": "He threw a rock into the pond and watched the ripples.",
+    "sense": "a stone"
+  },
+  {
+    "word": "ruler",
+    "context": "She used a ruler to draw a straight line.",
+    "sense": "a straight strip used for measuring"
+  },
+  {
+    "word": "letter",
+    "context": "She wrote a letter to her friend and mailed it.",
+    "sense": "a written message sent to someone"
+  },
+  {
+    "word": "key",
+    "context": "He turned the key in the lock and opened the door.",
+    "sense": "a metal instrument for locking and unlocking"
+  },
+  {
+    "word": "point",
+    "context": "The pencil has a sharp point that writes thin lines.",
+    "sense": "the sharp end of something"
+  },
+  {
+    "word": "train",
+    "context": "The train arrived at the station ten minutes late.",
+    "sense": "a vehicle that travels on railway tracks"
+  },
+  {
+    "word": "capital",
+    "context": "He visited the capital last summer.",
+    "sense": "money used for investment"
+  },
+  {
+    "word": "club",
+    "context": "He hit the golf ball with a club.",
+    "sense": "a stick used to hit a golf ball"
+  },
+  {
+    "word": "bowl",
+    "context": "She poured soup into a bowl and ate it with a spoon.",
+    "sense": "a round dish for food"
+  },
+  {
+    "word": "glass",
+    "context": "He drank water from a glass on the table.",
+    "sense": "a container for drinking"
+  },
+  {
+    "word": "nail",
+    "context": "She hammered a nail into the wooden board.",
+    "sense": "a small metal spike driven into wood"
+  },
+  {
+    "word": "pound",
+    "context": "She bought a pound of apples at the market.",
+    "sense": "a unit of weight"
+  },
+  {
+    "word": "duck",
+    "context": "A duck swam across the pond with its ducklings.",
+    "sense": "a water bird with a flat bill"
+  },
+  {
+    "word": "fly",
+    "context": "A fly landed on the fruit and buzzed around it.",
+    "sense": "a small winged insect"
+  },
+  {
+    "word": "mouse",
+    "context": "The computer mouse moved the cursor across the screen.",
+    "sense": "a handheld device for controlling a computer cursor"
+  },
+  {
+    "word": "bridge",
+    "context": "They crossed the bridge over the wide river.",
+    "sense": "a structure built over a river or road"
+  },
+  {
+    "word": "arm",
+    "context": "She broke her arm and wore it in a cast.",
+    "sense": "the upper limb of the human body"
+  },
+  {
+    "word": "hand",
+    "context": "He raised his hand to wave goodbye.",
+    "sense": "the part of the body at the end of the arm"
+  },
+  {
+    "word": "head",
+    "context": "She nodded her head to say yes.",
+    "sense": "the top part of the body containing the brain"
+  },
+  {
+    "word": "eye",
+    "context": "Dust got into her eye and made it water.",
+    "sense": "the organ used for seeing"
+  },
+  {
+    "word": "mouth",
+    "context": "He opened his mouth to take a bite of the apple.",
+    "sense": "the opening in the face used for eating and speaking"
+  },
+  {
+    "word": "tongue",
+    "context": "She burned her tongue on the hot soup.",
+    "sense": "the movable organ in the mouth used for tasting"
+  },
+  {
+    "word": "draft",
+    "context": "She saw the draft on the desk.",
+    "sense": "a current of air in a room"
+  },
+  {
+    "word": "ear",
+    "context": "He whispered into her ear so no one else could hear.",
+    "sense": "the organ used for hearing"
+  },
+  {
+    "word": "neck",
+    "context": "She wore a scarf around her neck to stay warm.",
+    "sense": "the part of the body connecting the head and shoulders"
+  },
+  {
+    "word": "chest",
+    "context": "He felt pain in his chest and went to the doctor.",
+    "sense": "the front part of the body between the neck and stomach"
+  },
+  {
+    "word": "back",
+    "context": "She carried the backpack on her back.",
+    "sense": "the rear part of the human body"
+  },
+  {
+    "word": "leg",
+    "context": "He stretched his leg after the long run.",
+    "sense": "a limb used for walking"
+  },
+  {
+    "word": "shoulder",
+    "context": "She rested her head on his shoulder.",
+    "sense": "the part of the body where the arm joins"
+  },
+  {
+    "word": "star",
+    "context": "A bright star shone in the night sky.",
+    "sense": "a distant ball of burning gas visible at night"
+  },
+  {
+    "word": "scale",
+    "context": "She weighed the flour on a kitchen scale.",
+    "sense": "an instrument for weighing"
+  },
+  {
+    "word": "yard",
+    "context": "The house had a large yard with a lawn behind it.",
+    "sense": "an area of ground around a house"
+  },
+  {
+    "word": "well",
+    "context": "They drew water from the well with a bucket.",
+    "sense": "a deep hole dug for water"
+  },
+  {
+    "word": "file",
+    "context": "He put it in the file yesterday.",
+    "sense": "a tool for smoothing surfaces"
+  },
+  {
+    "word": "kind",
+    "context": "She is a kind person who always helps her neighbors.",
+    "sense": "friendly and generous"
+  },
+  {
+    "word": "mean",
+    "context": "The mean teacher shouted at students for small mistakes.",
+    "sense": "unkind or cruel"
+  },
+  {
+    "word": "right",
+    "context": "Turn right at the corner to reach the station.",
+    "sense": "toward the side opposite the left"
+  },
+  {
+    "word": "left",
+    "context": "He turned left at the traffic light.",
+    "sense": "toward the side opposite the right"
+  },
+  {
+    "word": "last",
+    "context": "This is the last chapter of the book.",
+    "sense": "final in a series"
+  },
+  {
+    "word": "present",
+    "context": "She gave him a present for his birthday.",
+    "sense": "a gift"
+  },
+  {
+    "word": "content",
+    "context": "The content of the box was a set of old photographs.",
+    "sense": "what is contained inside something"
+  },
+  {
+    "word": "horn",
+    "context": "He heard the horn in the distance.",
+    "sense": "a hard growth on an animal's head"
+  },
+  {
+    "word": "object",
+    "context": "She held a small round object in her hand.",
+    "sense": "a physical thing"
+  },
+  {
+    "word": "subject",
+    "context": "Mathematics is her favorite subject at school.",
+    "sense": "an area of study"
+  },
+  {
+    "word": "produce",
+    "context": "The farm sells fresh produce at the market.",
+    "sense": "agricultural products, especially fruits and vegetables"
+  },
+  {
+    "word": "record",
+    "context": "She kept a record of every expense in a notebook.",
+    "sense": "a written account of events or information"
+  },
+  {
+    "word": "desert",
+    "context": "Camels crossed the hot desert with little water.",
+    "sense": "a dry area of land with little rain"
+  },
+  {
+    "word": "minute",
+    "context": "Wait a minute while I get my coat.",
+    "sense": "a unit of time equal to sixty seconds"
+  },
+  {
+    "word": "tear",
+    "context": "A tear rolled down her cheek as she cried.",
+    "sense": "a drop of liquid from the eye"
+  },
+  {
+    "word": "bow",
+    "context": "She tied a bow in her hair with a ribbon.",
+    "sense": "a knot with loops"
+  },
+  {
+    "word": "row",
+    "context": "They sat in the front row of the theater.",
+    "sense": "a line of seats or people"
+  },
+  {
+    "word": "lead",
+    "context": "The metal lead is heavy and toxic.",
+    "sense": "a heavy soft metal"
+  },
+  {
+    "word": "close",
+    "context": "Please close the door quietly behind you.",
+    "sense": "to shut"
+  },
+  {
+    "word": "bass",
+    "context": "He plays bass guitar in the band.",
+    "sense": "a low-pitched guitar"
+  },
+  {
+    "word": "iron",
+    "context": "She used the iron this morning.",
+    "sense": "a metal element"
+  },
+  {
+    "word": "dove",
+    "context": "A white dove flew over the square.",
+    "sense": "a bird often symbolizing peace"
+  },
+  {
+    "word": "wound",
+    "context": "The wound on his leg needed stitches.",
+    "sense": "an injury to the body"
+  },
+  {
+    "word": "sow",
+    "context": "Farmers sow seeds in the fields in spring.",
+    "sense": "to plant seeds"
+  },
+  {
+    "word": "charge",
+    "context": "The shop will charge ten dollars for delivery.",
+    "sense": "to ask for payment"
+  },
+  {
+    "word": "log",
+    "context": "He checked the log after lunch.",
+    "sense": "a piece of cut wood"
+  },
+  {
+    "word": "check",
+    "context": "She wrote a check to pay the rent.",
+    "sense": "a written order to a bank to pay money"
+  },
+  {
+    "word": "coach",
+    "context": "The coach trained the football team every day.",
+    "sense": "a person who trains athletes"
+  },
+  {
+    "word": "court",
+    "context": "The judge entered the court to hear the case.",
+    "sense": "a place where legal cases are heard"
+  },
+  {
+    "word": "deck",
+    "context": "Passengers stood on the deck of the ship.",
+    "sense": "the floor of a ship"
+  },
+  {
+    "word": "fan",
+    "context": "She turned on the fan to cool the room.",
+    "sense": "a device that moves air"
+  },
+  {
+    "word": "harbor",
+    "context": "Ships anchored in the harbor for the night.",
+    "sense": "a sheltered area of water for ships"
+  },
+  {
+    "word": "organ",
+    "context": "She studied the organ for years.",
+    "sense": "a musical instrument with pipes"
+  },
+  {
+    "word": "issue",
+    "context": "The latest issue of the magazine arrived today.",
+    "sense": "a particular edition of a publication"
+  },
+  {
+    "word": "jar",
+    "context": "She stored jam in a glass jar.",
+    "sense": "a container with a lid for food"
+  },
+  {
+    "word": "knot",
+    "context": "He tied a knot in the rope to secure it.",
+    "sense": "a fastening made by tying rope"
+  },
+  {
+    "word": "lap",
+    "context": "The cat slept on her lap while she read.",
+    "sense": "the top of the thighs when sitting"
+  },
+  {
+    "word": "mine",
+    "context": "Workers dug coal in the mine underground.",
+    "sense": "a place where minerals are dug from the earth"
+  },
+  {
+    "word": "post",
+    "context": "He saw the post on his way home.",
+    "sense": "a job or position"
+  },
+  {
+    "word": "net",
+    "context": "The fisherman cast his net into the sea.",
+    "sense": "a mesh material used to catch fish"
+  },
+  {
+    "word": "palm",
+    "context": "She held the coin in the palm of her hand.",
+    "sense": "the inner surface of the hand"
+  },
+  {
+    "word": "pen",
+    "context": "She wrote with a pen in blue ink.",
+    "sense": "an instrument for writing with ink"
+  }
+]

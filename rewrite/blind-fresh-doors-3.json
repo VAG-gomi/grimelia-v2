@@ -1,0 +1,359 @@
+[
+  {
+    "word": "actor",
+    "context": "Actor theatre stage performed play.",
+    "sense": "Actor theatre stage performed play.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "baker",
+    "context": "Baker bread oven baked loaves.",
+    "sense": "Baker bread oven baked loaves.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "camera",
+    "context": "Camera photograph lens image captured.",
+    "sense": "Camera photograph lens image captured.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "doctor",
+    "context": "Doctor medicine patient treated illness.",
+    "sense": "Doctor medicine patient treated illness.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "electric",
+    "context": "Electric current light power flowed.",
+    "sense": "Electric current light power flowed.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "farmer",
+    "context": "Farmer crop field planted rice.",
+    "sense": "Farmer crop field planted rice.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "glass",
+    "context": "Glass transparent window pane broke.",
+    "sense": "Glass transparent window pane broke.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "hotel",
+    "context": "Hotel lodging travellers rooms slept.",
+    "sense": "Hotel lodging travellers rooms slept.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "iron",
+    "context": "Iron metal hard gate rusted.",
+    "sense": "Iron metal hard gate rusted.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "jewel",
+    "context": "Jewel gem precious ornament shone.",
+    "sense": "Jewel gem precious ornament shone.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "king",
+    "context": "King royal monarch kingdom ruled.",
+    "sense": "King royal monarch kingdom ruled.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "lamp",
+    "context": "Lamp light flame room lit.",
+    "sense": "Lamp light flame room lit.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "mountain",
+    "context": "Mountain peak high snow rose.",
+    "sense": "Mountain peak high snow rose.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "nurse",
+    "context": "Nurse patient care medicine helped.",
+    "sense": "Nurse patient care medicine helped.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "office",
+    "context": "Office workplace desk business papers.",
+    "sense": "Office workplace desk business papers.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "paint",
+    "context": "Paint colour wall coating covered.",
+    "sense": "Paint colour wall coating covered.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "quiet",
+    "context": "Quiet silence calm still rested.",
+    "sense": "Quiet silence calm still rested.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "radio",
+    "context": "Radio broadcast sound music receiver.",
+    "sense": "Radio broadcast sound music receiver.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "silver",
+    "context": "Silver metal white shiny coin.",
+    "sense": "Silver metal white shiny coin.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "train",
+    "context": "Train railway locomotive carriages travelled.",
+    "sense": "Train railway locomotive carriages travelled.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "unit",
+    "context": "Unit single measure part counted.",
+    "sense": "Unit single measure part counted.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "voice",
+    "context": "Voice sound speech words spoke.",
+    "sense": "Voice sound speech words spoke.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "winter",
+    "context": "Winter cold snow season froze.",
+    "sense": "Winter cold snow season froze.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "zoo",
+    "context": "Zoo animals exhibition park cages.",
+    "sense": "Zoo animals exhibition park cages.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "arrow",
+    "context": "Arrow bow projectile target shot.",
+    "sense": "Arrow bow projectile target shot.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "beach",
+    "context": "Beach shore sand sea waves.",
+    "sense": "Beach shore sand sea waves.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "cloud",
+    "context": "Cloud sky vapour rain floated.",
+    "sense": "Cloud sky vapour rain floated.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "dance",
+    "context": "Dance rhythm steps music moved.",
+    "sense": "Dance rhythm steps music moved.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "earth",
+    "context": "Earth planet soil ground round.",
+    "sense": "Earth planet soil ground round.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "fire",
+    "context": "Fire flame combustion wood burned.",
+    "sense": "Fire flame combustion wood burned.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "gold",
+    "context": "Gold yellow metal precious coin.",
+    "sense": "Gold yellow metal precious coin.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "horse",
+    "context": "Horse animal quadruped galloped field.",
+    "sense": "Horse animal quadruped galloped field.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "ice",
+    "context": "Ice frozen water solid cold.",
+    "sense": "Ice frozen water solid cold.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "jump",
+    "context": "Jump leap spring feet air.",
+    "sense": "Jump leap spring feet air.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "knife",
+    "context": "Knife blade cutting sharp edge.",
+    "sense": "Knife blade cutting sharp edge.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "leaf",
+    "context": "Leaf plant tree green fell.",
+    "sense": "Leaf plant tree green fell.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "mouse",
+    "context": "Mouse small rodent animal cheese.",
+    "sense": "Mouse small rodent animal cheese.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "nose",
+    "context": "Nose smell breathing face organ.",
+    "sense": "Nose smell breathing face organ.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "open",
+    "context": "Open unclosed door enter admitted.",
+    "sense": "Open unclosed door enter admitted.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "paper",
+    "context": "Paper sheet writing page white.",
+    "sense": "Paper sheet writing page white.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "rain",
+    "context": "Rain water falling drops sky.",
+    "sense": "Rain water falling drops sky.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "ship",
+    "context": "Ship vessel sea sailing waves.",
+    "sense": "Ship vessel sea sailing waves.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "table",
+    "context": "Table furniture flat top desk.",
+    "sense": "Table furniture flat top desk.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "under",
+    "context": "Under below beneath lower hidden.",
+    "sense": "Under below beneath lower hidden.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "wind",
+    "context": "Wind air moving breeze blew.",
+    "sense": "Wind air moving breeze blew.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "yard",
+    "context": "Yard ground garden house enclosure.",
+    "sense": "Yard ground garden house enclosure.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "zero",
+    "context": "Zero nothing number cipher empty.",
+    "sense": "Zero nothing number cipher empty.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "computer",
+    "context": "Computer electronic data machine processed.",
+    "sense": "Computer electronic data machine processed.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "internet",
+    "context": "Internet network web communication connected.",
+    "sense": "Internet network web communication connected.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "phone",
+    "context": "Phone telephone call communication device.",
+    "sense": "Phone telephone call communication device.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "bicycle",
+    "context": "Bicycle pedal wheels ride road.",
+    "sense": "Bicycle pedal wheels ride road.",
+    "relation": "definition",
+    "gold": "decide"
+  }
+]

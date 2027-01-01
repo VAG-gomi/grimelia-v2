@@ -1,0 +1,502 @@
+[
+  {
+    "word": "bank",
+    "context": "She deposited her paycheck into her savings account at the bank.",
+    "sense": "a financial institution that holds money"
+  },
+  {
+    "word": "apple",
+    "context": "He bit into the crisp red apple and tasted its sweet juice.",
+    "sense": "a round fruit with red, green, or yellow skin"
+  },
+  {
+    "word": "bridge",
+    "context": "Cars crossed the steel bridge over the wide river.",
+    "sense": "a structure built over a river or road for crossing"
+  },
+  {
+    "word": "candle",
+    "context": "She lit the candle and its flame flickered in the dark room.",
+    "sense": "a stick of wax with a wick that burns for light"
+  },
+  {
+    "word": "desert",
+    "context": "Camels crossed the hot, sandy desert under a blazing sun.",
+    "sense": "a dry area of land with little rain"
+  },
+  {
+    "word": "eagle",
+    "context": "The eagle soared high above the cliffs on broad wings.",
+    "sense": "a large bird of prey with strong talons"
+  },
+  {
+    "word": "fabric",
+    "context": "The dress was made of soft cotton fabric.",
+    "sense": "cloth or material made by weaving threads"
+  },
+  {
+    "word": "garden",
+    "context": "Tomatoes and herbs grew in rows in her sunny garden.",
+    "sense": "a plot of land where plants are grown"
+  },
+  {
+    "word": "bat",
+    "context": "He swung the wooden bat and hit the baseball into the outfield.",
+    "sense": "a flying mammal active at night"
+  },
+  {
+    "word": "harbor",
+    "context": "Fishing boats were anchored safely in the harbor.",
+    "sense": "a sheltered area of water where ships dock"
+  },
+  {
+    "word": "island",
+    "context": "The small island was surrounded on all sides by ocean.",
+    "sense": "land completely surrounded by water"
+  },
+  {
+    "word": "jacket",
+    "context": "He put on a warm jacket before going out into the snow.",
+    "sense": "a short coat worn on the upper body"
+  },
+  {
+    "word": "kitchen",
+    "context": "She cooked soup on the stove in the kitchen.",
+    "sense": "a room where food is prepared and cooked"
+  },
+  {
+    "word": "ladder",
+    "context": "He climbed the ladder to reach the roof.",
+    "sense": "a structure with rungs used for climbing up or down"
+  },
+  {
+    "word": "mirror",
+    "context": "She checked her reflection in the bathroom mirror.",
+    "sense": "a smooth surface that reflects images"
+  },
+  {
+    "word": "crane",
+    "context": "The construction crane lifted steel beams to the top of the building.",
+    "sense": "a tall wading bird with long legs and neck"
+  },
+  {
+    "word": "needle",
+    "context": "She threaded the needle to sew the button back on.",
+    "sense": "a thin pointed tool used for sewing"
+  },
+  {
+    "word": "ocean",
+    "context": "Waves rolled across the vast ocean toward the shore.",
+    "sense": "a very large body of salt water"
+  },
+  {
+    "word": "pencil",
+    "context": "He wrote his name with a sharpened pencil.",
+    "sense": "a writing tool with a graphite core in wood"
+  },
+  {
+    "word": "queen",
+    "context": "The queen wore a crown and ruled the kingdom.",
+    "sense": "a female monarch"
+  },
+  {
+    "word": "river",
+    "context": "The river flowed between green banks toward the sea.",
+    "sense": "a large natural stream of flowing water"
+  },
+  {
+    "word": "saddle",
+    "context": "She tightened the saddle on the horse before riding.",
+    "sense": "a seat placed on a horse for a rider"
+  },
+  {
+    "word": "tunnel",
+    "context": "The train passed through a dark tunnel under the mountain.",
+    "sense": "an underground passageway"
+  },
+  {
+    "word": "umbrella",
+    "context": "He opened his umbrella to stay dry in the rain.",
+    "sense": "a folding canopy held over the head against rain"
+  },
+  {
+    "word": "valley",
+    "context": "A small village sat in the valley between two mountains.",
+    "sense": "low land between hills or mountains"
+  },
+  {
+    "word": "window",
+    "context": "Sunlight streamed through the open window into the room.",
+    "sense": "an opening in a wall fitted with glass"
+  },
+  {
+    "word": "yellow",
+    "context": "The ripe banana had turned bright yellow.",
+    "sense": "the color of ripe lemons or egg yolks"
+  },
+  {
+    "word": "spring",
+    "context": "She looked at the spring for a moment.",
+    "sense": "the season between winter and summer"
+  },
+  {
+    "word": "zebra",
+    "context": "The zebra grazed on the savanna, its black and white stripes distinct.",
+    "sense": "an African wild horse with black and white stripes"
+  },
+  {
+    "word": "anchor",
+    "context": "The ship dropped its anchor to stay in place in the bay.",
+    "sense": "a heavy device lowered to hold a ship in place"
+  },
+  {
+    "word": "basket",
+    "context": "She carried apples home in a woven basket.",
+    "sense": "a container made of woven material for carrying things"
+  },
+  {
+    "word": "castle",
+    "context": "The medieval castle had tall stone towers and a moat.",
+    "sense": "a large fortified building where royalty or nobles lived"
+  },
+  {
+    "word": "dolphin",
+    "context": "The dolphin leapt out of the water and splashed back down.",
+    "sense": "an intelligent marine mammal with a beak-like snout"
+  },
+  {
+    "word": "match",
+    "context": "He struck a match to light the campfire.",
+    "sense": "a contest or game between opponents"
+  },
+  {
+    "word": "engine",
+    "context": "The car's engine roared when he turned the key.",
+    "sense": "a machine that converts fuel into motion"
+  },
+  {
+    "word": "forest",
+    "context": "Tall pine trees filled the dense forest.",
+    "sense": "a large area covered chiefly with trees"
+  },
+  {
+    "word": "guitar",
+    "context": "He strummed the guitar and sang a folk song.",
+    "sense": "a stringed musical instrument played by plucking or strumming"
+  },
+  {
+    "word": "hammer",
+    "context": "She used a hammer to drive the nail into the wood.",
+    "sense": "a tool with a heavy head used for driving nails"
+  },
+  {
+    "word": "insect",
+    "context": "The insect had six legs and transparent wings.",
+    "sense": "a small animal with six legs and three body parts"
+  },
+  {
+    "word": "jungle",
+    "context": "Monkeys swung through the dense tropical jungle.",
+    "sense": "a dense tropical forest"
+  },
+  {
+    "word": "kettle",
+    "context": "The kettle whistled when the water began to boil.",
+    "sense": "a container used for boiling water"
+  },
+  {
+    "word": "lemon",
+    "context": "She squeezed a lemon over the fish for its sour juice.",
+    "sense": "a yellow citrus fruit with sour juice"
+  },
+  {
+    "word": "mountain",
+    "context": "Snow covered the peak of the tall mountain.",
+    "sense": "a large natural elevation of the earth's surface"
+  },
+  {
+    "word": "notebook",
+    "context": "He wrote his lecture notes in a spiral notebook.",
+    "sense": "a book of blank or lined pages for writing notes"
+  },
+  {
+    "word": "orange",
+    "context": "She peeled the orange and ate its juicy segments.",
+    "sense": "a round citrus fruit with orange skin"
+  },
+  {
+    "word": "penguin",
+    "context": "The penguin waddled across the ice on its short legs.",
+    "sense": "a flightless seabird of cold southern regions"
+  },
+  {
+    "word": "ring",
+    "context": "She noticed the ring.",
+    "sense": "a circular band worn on a finger as jewelry"
+  },
+  {
+    "word": "rabbit",
+    "context": "The rabbit hopped across the field, its long ears upright.",
+    "sense": "a small mammal with long ears that hops"
+  },
+  {
+    "word": "sailboat",
+    "context": "The sailboat glided across the lake with its white sail full of wind.",
+    "sense": "a boat propelled by sails"
+  },
+  {
+    "word": "tiger",
+    "context": "The tiger prowled through the grass, its orange coat striped with black.",
+    "sense": "a large wild cat with orange fur and black stripes"
+  },
+  {
+    "word": "violin",
+    "context": "She drew the bow across the violin strings to play a melody.",
+    "sense": "a small four-stringed instrument played with a bow"
+  },
+  {
+    "word": "whale",
+    "context": "The huge whale surfaced and spouted water from its blowhole.",
+    "sense": "a very large marine mammal"
+  },
+  {
+    "word": "airplane",
+    "context": "The airplane took off from the runway and climbed into the clouds.",
+    "sense": "a powered flying vehicle with wings"
+  },
+  {
+    "word": "butterfly",
+    "context": "The butterfly fluttered from flower to flower on colorful wings.",
+    "sense": "an insect with large colorful wings"
+  },
+  {
+    "word": "bark",
+    "context": "The dog's loud bark woke the neighbors at dawn.",
+    "sense": "the outer covering of a tree trunk"
+  },
+  {
+    "word": "camera",
+    "context": "He took a photograph of the sunset with his camera.",
+    "sense": "a device for taking photographs"
+  },
+  {
+    "word": "diamond",
+    "context": "The diamond sparkled brilliantly in the ring on her finger.",
+    "sense": "a hard precious stone made of crystallized carbon"
+  },
+  {
+    "word": "elephant",
+    "context": "The elephant used its long trunk to spray water over its back.",
+    "sense": "a very large mammal with a trunk and tusks"
+  },
+  {
+    "word": "feather",
+    "context": "A soft white feather drifted down from the bird's wing.",
+    "sense": "one of the light growths covering a bird's body"
+  },
+  {
+    "word": "glacier",
+    "context": "The massive glacier slowly moved down the valley, carving the rock.",
+    "sense": "a large slow-moving mass of ice"
+  },
+  {
+    "word": "honey",
+    "context": "Bees made sweet honey in the hive.",
+    "sense": "a sweet sticky substance made by bees"
+  },
+  {
+    "word": "iceberg",
+    "context": "Most of the iceberg was hidden beneath the ocean surface.",
+    "sense": "a large floating mass of ice detached from a glacier"
+  },
+  {
+    "word": "jewel",
+    "context": "The crown was decorated with a sparkling red jewel.",
+    "sense": "a precious stone"
+  },
+  {
+    "word": "koala",
+    "context": "The koala clung to the eucalyptus tree and ate its leaves.",
+    "sense": "an Australian marsupial that feeds on eucalyptus leaves"
+  },
+  {
+    "word": "lighthouse",
+    "context": "The lighthouse beam guided ships safely past the rocky coast at night.",
+    "sense": "a tower with a bright light to guide ships"
+  },
+  {
+    "word": "mushroom",
+    "context": "She picked a mushroom growing in the damp forest soil.",
+    "sense": "a fungus with a stem and cap"
+  },
+  {
+    "word": "napkin",
+    "context": "He wiped his mouth with a paper napkin after dinner.",
+    "sense": "a cloth or paper used at meals to wipe the mouth and hands"
+  },
+  {
+    "word": "wave",
+    "context": "She gave a friendly wave as the train departed.",
+    "sense": "a ridge of water moving across the sea surface"
+  },
+  {
+    "word": "octopus",
+    "context": "The octopus wrapped its eight arms around the rock.",
+    "sense": "a sea animal with eight arms"
+  },
+  {
+    "word": "pyramid",
+    "context": "The ancient pyramid rose from the desert sand in Egypt.",
+    "sense": "a structure with a square base and triangular sides meeting at a point"
+  },
+  {
+    "word": "quilt",
+    "context": "Grandmother sewed a colorful quilt to keep the bed warm.",
+    "sense": "a warm bed covering made of stitched layers"
+  },
+  {
+    "word": "rainbow",
+    "context": "After the rain, a rainbow arched across the sky in bands of color.",
+    "sense": "an arc of colors in the sky caused by sunlight through rain"
+  },
+  {
+    "word": "scissors",
+    "context": "She cut the paper in half with sharp scissors.",
+    "sense": "a cutting tool with two pivoted blades"
+  },
+  {
+    "word": "turtle",
+    "context": "The turtle slowly crawled across the sand toward the sea.",
+    "sense": "a reptile with a hard shell covering its body"
+  },
+  {
+    "word": "light",
+    "context": "The light in the hallway was switched on all night.",
+    "sense": "not heavy; easy to lift"
+  },
+  {
+    "word": "unicorn",
+    "context": "In the story, a unicorn with a single horn appeared in the clearing.",
+    "sense": "a mythical horse-like animal with a single horn"
+  },
+  {
+    "word": "volcano",
+    "context": "Lava erupted from the volcano and flowed down its slopes.",
+    "sense": "a mountain with a crater through which lava erupts"
+  },
+  {
+    "word": "waterfall",
+    "context": "Water plunged over the cliff in a roaring waterfall.",
+    "sense": "water falling from a height over rocks or a cliff"
+  },
+  {
+    "word": "yogurt",
+    "context": "She ate a cup of yogurt with strawberries for breakfast.",
+    "sense": "a thick food made from fermented milk"
+  },
+  {
+    "word": "zipper",
+    "context": "He pulled up the zipper on his coat to close it.",
+    "sense": "a fastener with interlocking teeth opened and closed by a slider"
+  },
+  {
+    "word": "avocado",
+    "context": "She sliced the ripe avocado and spread its green flesh on toast.",
+    "sense": "a pear-shaped fruit with green flesh and a large seed"
+  },
+  {
+    "word": "balloon",
+    "context": "The red balloon floated up into the sky when he let go of its string.",
+    "sense": "a rubber bag inflated with air or gas"
+  },
+  {
+    "word": "carrot",
+    "context": "The rabbit nibbled the orange carrot pulled from the garden.",
+    "sense": "a long orange root vegetable"
+  },
+  {
+    "word": "daisy",
+    "context": "A white daisy with a yellow center bloomed in the meadow.",
+    "sense": "a small flower with white petals and a yellow center"
+  },
+  {
+    "word": "emerald",
+    "context": "The emerald in her necklace was a deep green gemstone.",
+    "sense": "a bright green precious stone"
+  },
+  {
+    "word": "falcon",
+    "context": "The falcon dove swiftly from the sky to catch its prey.",
+    "sense": "a bird of prey known for fast flight"
+  },
+  {
+    "word": "watch",
+    "context": "Watch carefully.",
+    "sense": "a small timepiece worn on the wrist"
+  },
+  {
+    "word": "grapes",
+    "context": "He ate a bunch of sweet purple grapes.",
+    "sense": "small round fruits growing in clusters on a vine"
+  },
+  {
+    "word": "helmet",
+    "context": "The cyclist wore a helmet to protect her head in a fall.",
+    "sense": "a hard protective covering for the head"
+  },
+  {
+    "word": "igloo",
+    "context": "They built an igloo from blocks of packed snow.",
+    "sense": "a dome-shaped shelter built from snow blocks"
+  },
+  {
+    "word": "jellyfish",
+    "context": "The jellyfish drifted in the sea, its tentacles trailing below.",
+    "sense": "a sea animal with a soft transparent body and stinging tentacles"
+  },
+  {
+    "word": "kangaroo",
+    "context": "The kangaroo hopped across the outback with a joey in its pouch.",
+    "sense": "an Australian marsupial that hops and carries young in a pouch"
+  },
+  {
+    "word": "lantern",
+    "context": "He carried a lantern to light the path through the dark woods.",
+    "sense": "a portable lamp with a protective case"
+  },
+  {
+    "word": "magnet",
+    "context": "The magnet attracted the iron nails across the table.",
+    "sense": "an object that attracts iron and steel"
+  },
+  {
+    "word": "nectar",
+    "context": "The hummingbird drank sweet nectar from the flower.",
+    "sense": "a sweet liquid produced by flowers"
+  },
+  {
+    "word": "park",
+    "context": "He had to park the car in the garage before dinner.",
+    "sense": "a public area of land for recreation"
+  },
+  {
+    "word": "ostrich",
+    "context": "The ostrich, the largest bird, ran across the plain on long legs.",
+    "sense": "a large flightless bird with a long neck"
+  },
+  {
+    "word": "peacock",
+    "context": "The peacock spread its tail feathers in a brilliant fan of blue and green.",
+    "sense": "a large bird whose male has a showy tail"
+  },
+  {
+    "word": "rocket",
+    "context": "The rocket blasted off toward the moon with a roar.",
+    "sense": "a vehicle propelled by ejected gases, used for space travel"
+  },
+  {
+    "word": "telescope",
+    "context": "Through the telescope, she could see the rings of Saturn.",
+    "sense": "an instrument for viewing distant objects, especially stars"
+  }
+]

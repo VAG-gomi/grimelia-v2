@@ -1,0 +1,602 @@
+[
+  {
+    "word": "rock",
+    "context": "A huge granite rock blocked the mountain path.",
+    "sense": "a hard stone or boulder",
+    "gold": "decide"
+  },
+  {
+    "word": "bound",
+    "context": "The prisoner was bound with ropes, tied so he could not move.",
+    "sense": "tied up or restrained",
+    "gold": "decide"
+  },
+  {
+    "word": "seal",
+    "context": "The official stamped the document with a wax seal bearing the crest.",
+    "sense": "an official stamp or emblem used to authenticate a document",
+    "gold": "decide"
+  },
+  {
+    "word": "letter",
+    "context": "She received a letter in the morning.",
+    "sense": "a character of the alphabet",
+    "gold": "hold"
+  },
+  {
+    "word": "screen",
+    "context": "A curtain screened the valuables, hiding them from view.",
+    "sense": "to conceal or hide from view",
+    "gold": "decide"
+  },
+  {
+    "word": "bank",
+    "context": "They sat on the grassy bank watching the river flow past.",
+    "sense": "a financial institution that holds deposits",
+    "gold": "hold"
+  },
+  {
+    "word": "date",
+    "context": "He checked the date before replying.",
+    "sense": "a sweet fruit from a palm tree",
+    "gold": "hold"
+  },
+  {
+    "word": "crane",
+    "context": "A crane stood motionless in the marsh, waiting for fish.",
+    "sense": "a machine for lifting heavy loads",
+    "gold": "hold"
+  },
+  {
+    "word": "bat",
+    "context": "A bat flew out of the cave at dusk, hunting insects.",
+    "sense": "a flying nocturnal mammal",
+    "gold": "decide"
+  },
+  {
+    "word": "fast",
+    "context": "The rope was held fast, stuck immovably to the post.",
+    "sense": "moving quickly",
+    "gold": "hold"
+  },
+  {
+    "word": "watch",
+    "context": "They watch the birds through binoculars at dawn.",
+    "sense": "to observe something carefully",
+    "gold": "decide"
+  },
+  {
+    "word": "bitter",
+    "context": "The bitter coffee, with no sugar, tasted harsh on his tongue.",
+    "sense": "having a sharp, unpleasant taste, as unsweetened coffee",
+    "gold": "decide"
+  },
+  {
+    "word": "fair",
+    "context": "The judge gave a fair ruling that treated both sides equally.",
+    "sense": "just and equitable, treating both sides equally",
+    "gold": "decide"
+  },
+  {
+    "word": "rock",
+    "context": "The band played rock music with electric guitars.",
+    "sense": "a hard stone or boulder",
+    "gold": "hold"
+  },
+  {
+    "word": "match",
+    "context": "They won the tennis match in straight sets.",
+    "sense": "a sporting contest",
+    "gold": "decide"
+  },
+  {
+    "word": "park",
+    "context": "He parked the car near the entrance.",
+    "sense": "a public green space with grass and trees",
+    "gold": "hold"
+  },
+  {
+    "word": "cleave",
+    "context": "She cleaved to her principles, refusing to abandon them under pressure.",
+    "sense": "to adhere or stick closely to",
+    "gold": "decide"
+  },
+  {
+    "word": "light",
+    "context": "The suitcase was light enough to lift with one hand.",
+    "sense": "not heavy, easy to lift",
+    "gold": "decide"
+  },
+  {
+    "word": "seed",
+    "context": "They seeded the lawn, sowing grass seed across the soil.",
+    "sense": "to remove the seeds from fruit",
+    "gold": "hold"
+  },
+  {
+    "word": "weather",
+    "context": "The rocks weathered over centuries, eroded by rain and wind.",
+    "sense": "to erode or wear away through exposure",
+    "gold": "decide"
+  },
+  {
+    "word": "bolt",
+    "context": "She bolted the door shut and locked it for the night.",
+    "sense": "to fasten or secure with a bolt",
+    "gold": "decide"
+  },
+  {
+    "word": "date",
+    "context": "She ate a handful of sweet dates, the dried fruit, after dinner.",
+    "sense": "a sweet fruit from a palm tree",
+    "gold": "decide"
+  },
+  {
+    "word": "bright",
+    "context": "The bright student solved the puzzle faster than anyone else.",
+    "sense": "emitting or reflecting much light",
+    "gold": "hold"
+  },
+  {
+    "word": "bitter",
+    "context": "Their bitter argument left both sides angry and resentful.",
+    "sense": "having a sharp, unpleasant taste, as unsweetened coffee",
+    "gold": "hold"
+  },
+  {
+    "word": "resign",
+    "context": "After negotiations, he agreed to resign the contract, signing it again for another year.",
+    "sense": "to sign a contract again for a further period",
+    "gold": "decide"
+  },
+  {
+    "word": "screen",
+    "context": "They screened the film for an audience at the cinema.",
+    "sense": "to conceal or hide from view",
+    "gold": "hold"
+  },
+  {
+    "word": "crane",
+    "context": "The crane lifted the steel beam to the top of the building site.",
+    "sense": "a machine for lifting heavy loads",
+    "gold": "decide"
+  },
+  {
+    "word": "wave",
+    "context": "She waved goodbye, moving her hand back and forth.",
+    "sense": "a gesture made by moving the hand",
+    "gold": "decide"
+  },
+  {
+    "word": "cleave",
+    "context": "He cleaved the log in two with an axe.",
+    "sense": "to adhere or stick closely to",
+    "gold": "hold"
+  },
+  {
+    "word": "warm",
+    "context": "The warm soup was steaming and hot to the touch.",
+    "sense": "moderately hot to the touch",
+    "gold": "decide"
+  },
+  {
+    "word": "novel",
+    "context": "His novel approach to the problem had never been tried before.",
+    "sense": "new and original, never done before",
+    "gold": "decide"
+  },
+  {
+    "word": "wave",
+    "context": "He saw the wave from the shore.",
+    "sense": "a gesture made by moving the hand",
+    "gold": "hold"
+  },
+  {
+    "word": "cold",
+    "context": "His colleagues gave him the cold shoulder and stopped inviting him.",
+    "sense": "low in temperature",
+    "gold": "hold"
+  },
+  {
+    "word": "drowned",
+    "context": "The swimmer drowned after being pulled under by the lake current.",
+    "sense": "submerged in water and died",
+    "gold": "decide"
+  },
+  {
+    "word": "heart",
+    "context": "The surgeon repaired a valve in the patient's heart.",
+    "sense": "the central or most important part",
+    "gold": "hold"
+  },
+  {
+    "word": "ring",
+    "context": "She wore a diamond ring on her finger.",
+    "sense": "a piece of jewellery worn on a finger",
+    "gold": "decide"
+  },
+  {
+    "word": "grasp",
+    "context": "He grasped the rope tightly with both hands to stop himself falling.",
+    "sense": "to hold something tightly with the hands",
+    "gold": "decide"
+  },
+  {
+    "word": "drowned",
+    "context": "She felt drowned in paperwork and unanswered emails.",
+    "sense": "submerged in water and died",
+    "gold": "hold"
+  },
+  {
+    "word": "trim",
+    "context": "He trimmed the hedge, cutting away the excess growth.",
+    "sense": "to decorate by adding ornaments",
+    "gold": "hold"
+  },
+  {
+    "word": "overlook",
+    "context": "The manager overlooks the whole team, supervising their daily work.",
+    "sense": "to supervise or watch over",
+    "gold": "decide"
+  },
+  {
+    "word": "warm",
+    "context": "They received a warm welcome from their hosts, full of friendliness.",
+    "sense": "moderately hot to the touch",
+    "gold": "hold"
+  },
+  {
+    "word": "ring",
+    "context": "The church bells ring out every Sunday morning.",
+    "sense": "a piece of jewellery worn on a finger",
+    "gold": "hold"
+  },
+  {
+    "word": "mole",
+    "context": "She mentioned the mole during the conversation.",
+    "sense": "a spy who has infiltrated an organisation",
+    "gold": "hold"
+  },
+  {
+    "word": "jam",
+    "context": "He spread strawberry jam, the fruit preserve, on his toast.",
+    "sense": "a fruit preserve spread on bread",
+    "gold": "decide"
+  },
+  {
+    "word": "arm",
+    "context": "The soldiers took up arms, rifles in hand, to defend the town.",
+    "sense": "weapons",
+    "gold": "decide"
+  },
+  {
+    "word": "club",
+    "context": "The chess club met every Friday, its members playing in the hall.",
+    "sense": "an association of people with a shared interest",
+    "gold": "decide"
+  },
+  {
+    "word": "dust",
+    "context": "She dusted the shelves, wiping away every speck of dirt.",
+    "sense": "to sprinkle with a fine powder",
+    "gold": "hold"
+  },
+  {
+    "word": "bright",
+    "context": "The bright lamp illuminated the whole desk.",
+    "sense": "emitting or reflecting much light",
+    "gold": "decide"
+  },
+  {
+    "word": "fair",
+    "context": "The children rode the Ferris wheel at the county fair.",
+    "sense": "just and equitable, treating both sides equally",
+    "gold": "hold"
+  },
+  {
+    "word": "trim",
+    "context": "They trimmed the tree with ribbons and ornaments for the festival.",
+    "sense": "to decorate by adding ornaments",
+    "gold": "decide"
+  },
+  {
+    "word": "light",
+    "context": "The light from the lamp was bright enough to read by.",
+    "sense": "not heavy, easy to lift",
+    "gold": "hold"
+  },
+  {
+    "word": "trunk",
+    "context": "He opened the trunk and looked inside.",
+    "sense": "the main stem of a tree",
+    "gold": "hold"
+  },
+  {
+    "word": "match",
+    "context": "He struck a match to light the candle.",
+    "sense": "a sporting contest",
+    "gold": "hold"
+  },
+  {
+    "word": "cold",
+    "context": "The cold ice water numbed her fingers within seconds.",
+    "sense": "low in temperature",
+    "gold": "decide"
+  },
+  {
+    "word": "point",
+    "context": "The point of the needle was sharp enough to pierce the cloth.",
+    "sense": "the purpose or reason for something",
+    "gold": "hold"
+  },
+  {
+    "word": "dust",
+    "context": "He dusted the cake with powdered sugar, sprinkling it over the top.",
+    "sense": "to sprinkle with a fine powder",
+    "gold": "decide"
+  },
+  {
+    "word": "seal",
+    "context": "She mentioned the seal yesterday.",
+    "sense": "a marine mammal with flippers",
+    "gold": "hold"
+  },
+  {
+    "word": "pitcher",
+    "context": "She poured water from the pitcher into the glasses.",
+    "sense": "a container with a spout for pouring liquids",
+    "gold": "decide"
+  },
+  {
+    "word": "sanction",
+    "context": "The committee sanctioned the proposal, giving it official approval to proceed.",
+    "sense": "to penalize or impose punitive measures on",
+    "gold": "hold"
+  },
+  {
+    "word": "watch",
+    "context": "He checked his watch and saw it was noon.",
+    "sense": "to observe something carefully",
+    "gold": "hold"
+  },
+  {
+    "word": "left",
+    "context": "He left the building an hour ago and went home.",
+    "sense": "remaining, not yet used or gone",
+    "gold": "hold"
+  },
+  {
+    "word": "sweet",
+    "context": "The honey was sweet on her tongue, full of sugar.",
+    "sense": "having a sugary taste",
+    "gold": "decide"
+  },
+  {
+    "word": "palm",
+    "context": "She looked at her palm closely.",
+    "sense": "a tropical tree with large fronds",
+    "gold": "hold"
+  },
+  {
+    "word": "park",
+    "context": "Children played on the grass among the trees in the park.",
+    "sense": "a public green space with grass and trees",
+    "gold": "decide"
+  },
+  {
+    "word": "jam",
+    "context": "They were stuck in a jam for an hour.",
+    "sense": "a fruit preserve spread on bread",
+    "gold": "hold"
+  },
+  {
+    "word": "sweet",
+    "context": "Winning the championship after years of effort was a sweet victory.",
+    "sense": "having a sugary taste",
+    "gold": "hold"
+  },
+  {
+    "word": "mole",
+    "context": "The mole inside the agency had been leaking secrets to a foreign power for years.",
+    "sense": "a spy who has infiltrated an organisation",
+    "gold": "decide"
+  },
+  {
+    "word": "bat",
+    "context": "He swung the bat and hit the baseball into the outfield.",
+    "sense": "a flying nocturnal mammal",
+    "gold": "hold"
+  },
+  {
+    "word": "pupil",
+    "context": "The teacher spoke to the pupil after class.",
+    "sense": "the dark opening in the centre of the eye",
+    "gold": "hold"
+  },
+  {
+    "word": "broken",
+    "context": "The X-ray showed a broken arm fractured in two places.",
+    "sense": "physically fractured, as a bone",
+    "gold": "decide"
+  },
+  {
+    "word": "heavy",
+    "context": "A heavy silence fell over the room after the bad news.",
+    "sense": "having great weight",
+    "gold": "hold"
+  },
+  {
+    "word": "flooded",
+    "context": "Her inbox was flooded with hundreds of unread emails.",
+    "sense": "covered with water",
+    "gold": "hold"
+  },
+  {
+    "word": "heart",
+    "context": "At the heart of the problem was a lack of trust.",
+    "sense": "the central or most important part",
+    "gold": "decide"
+  },
+  {
+    "word": "overlook",
+    "context": "She overlooked the error in the report and failed to notice it.",
+    "sense": "to supervise or watch over",
+    "gold": "hold"
+  },
+  {
+    "word": "fast",
+    "context": "He ran fast, covering the hundred metres in eleven seconds.",
+    "sense": "moving quickly",
+    "gold": "decide"
+  },
+  {
+    "word": "broken",
+    "context": "After the breakup, his broken heart took months to mend emotionally.",
+    "sense": "physically fractured, as a bone",
+    "gold": "hold"
+  },
+  {
+    "word": "flooded",
+    "context": "The streets were flooded with river water after the dam burst.",
+    "sense": "covered with water",
+    "gold": "decide"
+  },
+  {
+    "word": "left",
+    "context": "Only two tickets are left, all the others have been sold.",
+    "sense": "remaining, not yet used or gone",
+    "gold": "decide"
+  },
+  {
+    "word": "run",
+    "context": "She runs a small bakery business with twelve employees.",
+    "sense": "to move rapidly on foot",
+    "gold": "hold"
+  },
+  {
+    "word": "heavy",
+    "context": "The heavy crate weighed eighty kilograms and needed two people to lift it.",
+    "sense": "having great weight",
+    "gold": "decide"
+  },
+  {
+    "word": "sharp",
+    "context": "The sharp knife blade sliced cleanly through the rope.",
+    "sense": "having a keen cutting edge",
+    "gold": "decide"
+  },
+  {
+    "word": "grasp",
+    "context": "She finally grasped the idea after the teacher explained it twice.",
+    "sense": "to hold something tightly with the hands",
+    "gold": "hold"
+  },
+  {
+    "word": "trunk",
+    "context": "The elephant raised its trunk to spray water over its back.",
+    "sense": "an elephant's long nose",
+    "gold": "decide"
+  },
+  {
+    "word": "weather",
+    "context": "The ship weathered the storm and survived with little damage.",
+    "sense": "to erode or wear away through exposure",
+    "gold": "hold"
+  },
+  {
+    "word": "sanction",
+    "context": "The government imposed sanctions, with trade bans and fines, on the regime.",
+    "sense": "to penalize or impose punitive measures on",
+    "gold": "decide"
+  },
+  {
+    "word": "spring",
+    "context": "In spring, the orchard trees blossomed in April.",
+    "sense": "the season after winter when plants begin to grow",
+    "gold": "decide"
+  },
+  {
+    "word": "arm",
+    "context": "She raised her arm above her head.",
+    "sense": "a weapon",
+    "gold": "hold"
+  },
+  {
+    "word": "novel",
+    "context": "She finished reading the novel about a sea voyage.",
+    "sense": "new and original, never done before",
+    "gold": "hold"
+  },
+  {
+    "word": "spring",
+    "context": "The metal spring in the mattress had snapped.",
+    "sense": "the season after winter when plants begin to grow",
+    "gold": "hold"
+  },
+  {
+    "word": "fly",
+    "context": "He realised his fly, the zip opening of his trousers, was undone.",
+    "sense": "the zip opening at the front of trousers",
+    "gold": "decide"
+  },
+  {
+    "word": "bound",
+    "context": "The train is bound for Paris, heading there this evening.",
+    "sense": "tied up or restrained",
+    "gold": "hold"
+  },
+  {
+    "word": "sharp",
+    "context": "Her sharp mind quickly spotted the flaw in the argument.",
+    "sense": "having a keen cutting edge",
+    "gold": "hold"
+  },
+  {
+    "word": "letter",
+    "context": "The letter B is the second character of the alphabet.",
+    "sense": "a character of the alphabet",
+    "gold": "decide"
+  },
+  {
+    "word": "resign",
+    "context": "She resigned from her job and handed in her notice.",
+    "sense": "to sign a contract again for a further period",
+    "gold": "hold"
+  },
+  {
+    "word": "palm",
+    "context": "Palm trees with broad fronds swayed along the beach.",
+    "sense": "a tropical tree with large fronds",
+    "gold": "decide"
+  },
+  {
+    "word": "point",
+    "context": "The point of the meeting was to choose a date for the launch.",
+    "sense": "the purpose or reason for something",
+    "gold": "decide"
+  },
+  {
+    "word": "pupil",
+    "context": "In the dim light, her pupil dilated to let in more light.",
+    "sense": "the dark opening in the centre of the eye",
+    "gold": "decide"
+  },
+  {
+    "word": "bolt",
+    "context": "The horse bolted from the stable and galloped away.",
+    "sense": "to fasten or secure with a bolt",
+    "gold": "hold"
+  },
+  {
+    "word": "bark",
+    "context": "The rough bark of the oak tree was covered in moss.",
+    "sense": "the sound a dog makes",
+    "gold": "hold"
+  },
+  {
+    "word": "bank",
+    "context": "She deposited her paycheck at the bank before it closed.",
+    "sense": "a financial institution that holds deposits",
+    "gold": "decide"
+  }
+]

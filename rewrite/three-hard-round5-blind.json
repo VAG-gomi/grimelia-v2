@@ -1,0 +1,502 @@
+[
+  {
+    "word": "heart",
+    "context": "Their apartment is in the heart of the city, surrounded by shops and theaters.",
+    "sense": "the figurative center of a place"
+  },
+  {
+    "word": "content",
+    "context": "She was content with the result and smiled with satisfaction.",
+    "sense": "satisfied and at ease"
+  },
+  {
+    "word": "seal",
+    "context": "He saw the seal.",
+    "sense": "a marine mammal with flippers"
+  },
+  {
+    "word": "mole",
+    "context": "The mole dug a network of tunnels under the garden.",
+    "sense": "a small burrowing mammal"
+  },
+  {
+    "word": "right",
+    "context": "He mentioned the word right.",
+    "sense": "the direction opposite to left"
+  },
+  {
+    "word": "tear",
+    "context": "There was a tear in the fabric where it had caught on a nail.",
+    "sense": "a rip in material"
+  },
+  {
+    "word": "bitter",
+    "context": "The unsweetened coffee tasted bitter.",
+    "sense": "resentful and angry about past treatment"
+  },
+  {
+    "word": "match",
+    "context": "He struck a match to light the candle.",
+    "sense": "a sporting contest"
+  },
+  {
+    "word": "spring",
+    "context": "A broken spring poked through the old mattress.",
+    "sense": "the season between winter and summer"
+  },
+  {
+    "word": "heavy",
+    "context": "The heavy suitcase weighed thirty kilograms.",
+    "sense": "serious and emotionally weighty"
+  },
+  {
+    "word": "seal",
+    "context": "The seal swam through the harbor and climbed onto a rock.",
+    "sense": "a marine mammal with flippers"
+  },
+  {
+    "word": "sweet",
+    "context": "Their sweet neighbor brought soup when they were ill.",
+    "sense": "kind and considerate"
+  },
+  {
+    "word": "wind",
+    "context": "He mentioned wind during the conversation.",
+    "sense": "twist or coil something around"
+  },
+  {
+    "word": "bank",
+    "context": "She deposited her paycheck at the bank and checked her account balance.",
+    "sense": "a financial institution where money is kept"
+  },
+  {
+    "word": "fair",
+    "context": "The judge gave a fair ruling that treated both sides equally.",
+    "sense": "just and impartial"
+  },
+  {
+    "word": "park",
+    "context": "Children played on the swings in the park.",
+    "sense": "a public recreational area with grass and trees"
+  },
+  {
+    "word": "crane",
+    "context": "A crane waded through the marsh on its long legs.",
+    "sense": "a tall wading bird"
+  },
+  {
+    "word": "lead",
+    "context": "He mentioned the lead.",
+    "sense": "a heavy soft metal"
+  },
+  {
+    "word": "screen",
+    "context": "The theater will screen the film on Friday night.",
+    "sense": "show or display to an audience"
+  },
+  {
+    "word": "bright",
+    "context": "The bright student solved the puzzle faster than anyone else in class.",
+    "sense": "intelligent and quick to learn"
+  },
+  {
+    "word": "flood",
+    "context": "A flood of emails arrived after the announcement.",
+    "sense": "an inundation of land by water"
+  },
+  {
+    "word": "bound",
+    "context": "The prisoner was bound with rope so he could not move.",
+    "sense": "heading toward a destination"
+  },
+  {
+    "word": "cleave",
+    "context": "She cleaved to her principles despite pressure to compromise.",
+    "sense": "split apart"
+  },
+  {
+    "word": "warm",
+    "context": "The warm soup steamed in the bowl.",
+    "sense": "friendly and affectionate"
+  },
+  {
+    "word": "watch",
+    "context": "They sat quietly to watch the birds through binoculars.",
+    "sense": "observe attentively"
+  },
+  {
+    "word": "crane",
+    "context": "She saw the crane.",
+    "sense": "a tall wading bird"
+  },
+  {
+    "word": "well",
+    "context": "They drew buckets of water from the well.",
+    "sense": "a shaft dug to reach underground water"
+  },
+  {
+    "word": "pitch",
+    "context": "He mentioned the pitch during the conversation.",
+    "sense": "a black tar-like substance"
+  },
+  {
+    "word": "bark",
+    "context": "The rough bark of the oak protected the trunk beneath it.",
+    "sense": "the outer covering of a tree trunk"
+  },
+  {
+    "word": "pupil",
+    "context": "He noticed the pupil.",
+    "sense": "a student in a school"
+  },
+  {
+    "word": "bolt",
+    "context": "Bolt the door shut before you go to sleep.",
+    "sense": "fasten securely with a sliding bar"
+  },
+  {
+    "word": "sharp",
+    "context": "The sharp knife sliced cleanly through the tomato.",
+    "sense": "clever and perceptive"
+  },
+  {
+    "word": "clip",
+    "context": "Clip the papers together so they do not get separated.",
+    "sense": "attach together with a fastener"
+  },
+  {
+    "word": "point",
+    "context": "The point of the needle pricked her finger.",
+    "sense": "a sharp tapered tip"
+  },
+  {
+    "word": "trim",
+    "context": "The dress was trimmed with lace along the hem.",
+    "sense": "cut away excess"
+  },
+  {
+    "word": "heavy",
+    "context": "They had a heavy conversation about grief and loss that left both in tears.",
+    "sense": "serious and emotionally weighty"
+  },
+  {
+    "word": "clip",
+    "context": "She clipped the coupon out of the newspaper.",
+    "sense": "attach together with a fastener"
+  },
+  {
+    "word": "light",
+    "context": "Morning light streamed through the window.",
+    "sense": "not demanding or difficult"
+  },
+  {
+    "word": "right",
+    "context": "That is the right answer to the question.",
+    "sense": "correct"
+  },
+  {
+    "word": "trunk",
+    "context": "The trunk of the oak was thick and covered in rough bark.",
+    "sense": "the main stem of a tree"
+  },
+  {
+    "word": "bridge",
+    "context": "Music became a bridge between the two cultures, helping them understand each other.",
+    "sense": "a physical structure spanning a river or gap"
+  },
+  {
+    "word": "consult",
+    "context": "Patients consult Dr. Lee for advice about their symptoms.",
+    "sense": "give advice as an expert"
+  },
+  {
+    "word": "charge",
+    "context": "The hotel added a charge for the minibar to the final bill.",
+    "sense": "formally accuse someone of a crime"
+  },
+  {
+    "word": "row",
+    "context": "A row of chairs faced the stage.",
+    "sense": "a line of things arranged side by side"
+  },
+  {
+    "word": "dust",
+    "context": "Dust the cake with powdered sugar before serving.",
+    "sense": "remove dust particles from a surface"
+  },
+  {
+    "word": "weather",
+    "context": "The old house weathered the storm and remained intact.",
+    "sense": "withstand and survive undamaged"
+  },
+  {
+    "word": "fair",
+    "context": "Children rode the Ferris wheel at the county fair.",
+    "sense": "just and impartial"
+  },
+  {
+    "word": "heart",
+    "context": "She took heart from the encouragement and tried again.",
+    "sense": "the muscular organ that pumps blood"
+  },
+  {
+    "word": "ring",
+    "context": "She mentioned the ring.",
+    "sense": "a circular band worn as jewelry"
+  },
+  {
+    "word": "bark",
+    "context": "The dog gave a loud bark at the mail carrier.",
+    "sense": "the outer covering of a tree trunk"
+  },
+  {
+    "word": "heart",
+    "context": "The surgeon repaired a valve in the patient's heart to restore blood flow.",
+    "sense": "the muscular organ that pumps blood"
+  },
+  {
+    "word": "trim",
+    "context": "He trimmed the hedge, cutting back the overgrown branches.",
+    "sense": "cut away excess"
+  },
+  {
+    "word": "bitter",
+    "context": "Years later, he was still bitter about the betrayal.",
+    "sense": "resentful and angry about past treatment"
+  },
+  {
+    "word": "cold",
+    "context": "His cold reply ended the conversation abruptly.",
+    "sense": "low in temperature"
+  },
+  {
+    "word": "charge",
+    "context": "Police charged the man with theft after reviewing the security footage.",
+    "sense": "formally accuse someone of a crime"
+  },
+  {
+    "word": "dark",
+    "context": "The dark room had no windows and no lamp.",
+    "sense": "gloomy in feeling"
+  },
+  {
+    "word": "kind",
+    "context": "She mentioned the word kind.",
+    "sense": "generous and compassionate"
+  },
+  {
+    "word": "cleave",
+    "context": "The axe cleaved the log in two with one blow.",
+    "sense": "split apart"
+  },
+  {
+    "word": "wave",
+    "context": "She raised her hand to wave goodbye as the train left.",
+    "sense": "move a hand in greeting or farewell"
+  },
+  {
+    "word": "cold",
+    "context": "The cold water numbed her hands within seconds.",
+    "sense": "low in temperature"
+  },
+  {
+    "word": "well",
+    "context": "She mentioned the word well.",
+    "sense": "a shaft dug to reach underground water"
+  },
+  {
+    "word": "present",
+    "context": "She mentioned the present.",
+    "sense": "a gift"
+  },
+  {
+    "word": "spring",
+    "context": "Flowers bloomed and the days grew warmer in spring.",
+    "sense": "the season between winter and summer"
+  },
+  {
+    "word": "seal",
+    "context": "Please seal the envelope before mailing it.",
+    "sense": "a marine mammal with flippers"
+  },
+  {
+    "word": "close",
+    "context": "Their house is close to the school, only a short walk away.",
+    "sense": "near in distance"
+  },
+  {
+    "word": "sanction",
+    "context": "The committee sanctioned the plan, officially approving it to proceed.",
+    "sense": "officially approve"
+  },
+  {
+    "word": "novel",
+    "context": "She finished the novel, all three hundred pages, in two days.",
+    "sense": "a long work of fiction in book form"
+  },
+  {
+    "word": "jam",
+    "context": "A traffic jam delayed the bus for an hour.",
+    "sense": "a sweet fruit preserve"
+  },
+  {
+    "word": "crane",
+    "context": "The crane lifted steel beams to the top of the building under construction.",
+    "sense": "a tall wading bird"
+  },
+  {
+    "word": "warm",
+    "context": "They gave the visitors a warm welcome and made them feel at home.",
+    "sense": "friendly and affectionate"
+  },
+  {
+    "word": "kind",
+    "context": "This kind of tree loses its leaves in winter.",
+    "sense": "a type or category"
+  },
+  {
+    "word": "fast",
+    "context": "The boat was stuck fast in the mud and could not move at all.",
+    "sense": "moving quickly"
+  },
+  {
+    "word": "sweet",
+    "context": "She added honey until the tea was sweet.",
+    "sense": "kind and considerate"
+  },
+  {
+    "word": "bat",
+    "context": "A bat flew out of the cave at dusk, navigating by echolocation.",
+    "sense": "a flying mammal"
+  },
+  {
+    "word": "sanction",
+    "context": "The council imposed sanctions on the country for violating the treaty.",
+    "sense": "officially approve"
+  },
+  {
+    "word": "sharp",
+    "context": "Her sharp mind spotted the flaw in the argument immediately.",
+    "sense": "clever and perceptive"
+  },
+  {
+    "word": "left",
+    "context": "She left the office early to catch her train.",
+    "sense": "remaining"
+  },
+  {
+    "word": "novel",
+    "context": "They tried a novel approach that no one had attempted before.",
+    "sense": "a long work of fiction in book form"
+  },
+  {
+    "word": "bank",
+    "context": "They sat on the grassy bank of the river and watched the water flow past.",
+    "sense": "a financial institution where money is kept"
+  },
+  {
+    "word": "bat",
+    "context": "He swung the bat and hit the baseball over the fence.",
+    "sense": "a flying mammal"
+  },
+  {
+    "word": "bridge",
+    "context": "Cars crossed the bridge over the river to reach the other bank.",
+    "sense": "a physical structure spanning a river or gap"
+  },
+  {
+    "word": "minute",
+    "context": "He mentioned the minute.",
+    "sense": "very small in size"
+  },
+  {
+    "word": "flood",
+    "context": "The flood submerged streets after the river overflowed its banks.",
+    "sense": "an inundation of land by water"
+  },
+  {
+    "word": "screen",
+    "context": "A tall hedge screens the porch from the street.",
+    "sense": "show or display to an audience"
+  },
+  {
+    "word": "fast",
+    "context": "The fast runner finished well ahead of the others.",
+    "sense": "moving quickly"
+  },
+  {
+    "word": "wave",
+    "context": "A huge wave crashed onto the shore and soaked their shoes.",
+    "sense": "move a hand in greeting or farewell"
+  },
+  {
+    "word": "weather",
+    "context": "The stone statue weathered over centuries, its features gradually wearing away.",
+    "sense": "withstand and survive undamaged"
+  },
+  {
+    "word": "oversight",
+    "context": "She has oversight of the project and monitors every stage of its progress.",
+    "sense": "supervision and monitoring"
+  },
+  {
+    "word": "dust",
+    "context": "He used a cloth to dust the shelves and remove the gray film.",
+    "sense": "remove dust particles from a surface"
+  },
+  {
+    "word": "date",
+    "context": "She mentioned a date.",
+    "sense": "the sweet fruit of the date palm"
+  },
+  {
+    "word": "desert",
+    "context": "The desert stretched for miles, all sand dunes and no rain.",
+    "sense": "an arid region with little rainfall"
+  },
+  {
+    "word": "light",
+    "context": "With only two small tasks, she had a light workload that day.",
+    "sense": "not demanding or difficult"
+  },
+  {
+    "word": "dark",
+    "context": "A dark mood settled over him after he heard the bad news.",
+    "sense": "gloomy in feeling"
+  },
+  {
+    "word": "bright",
+    "context": "The bright lamp lit up the whole desk.",
+    "sense": "intelligent and quick to learn"
+  },
+  {
+    "word": "left",
+    "context": "Only two tickets are left, so buy them now before they sell out.",
+    "sense": "remaining"
+  },
+  {
+    "word": "oversight",
+    "context": "A clerical oversight left the signature line blank.",
+    "sense": "supervision and monitoring"
+  },
+  {
+    "word": "match",
+    "context": "The tennis match lasted three sets before she won.",
+    "sense": "a sporting contest"
+  },
+  {
+    "word": "bound",
+    "context": "This train is bound for Chicago and will arrive by evening.",
+    "sense": "heading toward a destination"
+  },
+  {
+    "word": "bolt",
+    "context": "The horse bolted from the stable and galloped across the field.",
+    "sense": "fasten securely with a sliding bar"
+  },
+  {
+    "word": "jam",
+    "context": "She spread strawberry jam on her toast.",
+    "sense": "a sweet fruit preserve"
+  }
+]

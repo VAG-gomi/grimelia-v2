@@ -1,0 +1,502 @@
+[
+  {
+    "word": "bank",
+    "context": "She deposited her paycheck at the bank downtown before noon.",
+    "sense": "financial institution that holds money"
+  },
+  {
+    "word": "bat",
+    "context": "He swung the bat and hit the baseball over the fence.",
+    "sense": "wooden club used to hit a baseball"
+  },
+  {
+    "word": "crane",
+    "context": "A crane waded through the shallow marsh searching for fish.",
+    "sense": "tall bird with long legs and a long neck"
+  },
+  {
+    "word": "spring",
+    "context": "The metal spring in the mattress squeaked when he sat down.",
+    "sense": "season after winter"
+  },
+  {
+    "word": "match",
+    "context": "The tennis match lasted three sets under the stadium lights.",
+    "sense": "sporting contest"
+  },
+  {
+    "word": "light",
+    "context": "The light suitcase was easy to carry up the stairs.",
+    "sense": "low in weight"
+  },
+  {
+    "word": "bark",
+    "context": "Rough bark covered the trunk of the old oak tree.",
+    "sense": "outer covering of a tree"
+  },
+  {
+    "word": "park",
+    "context": "Children played on the swings in the park near the lake.",
+    "sense": "public green area for recreation"
+  },
+  {
+    "word": "watch",
+    "context": "We will watch the documentary about oceans tonight.",
+    "sense": "observe attentively"
+  },
+  {
+    "word": "ring",
+    "context": "She wore a gold ring on her left hand.",
+    "sense": "circular band worn on a finger"
+  },
+  {
+    "word": "date",
+    "context": "He ate a dried date, the sweet fruit, after dinner.",
+    "sense": "sweet fruit of the date palm"
+  },
+  {
+    "word": "jam",
+    "context": "She spread strawberry jam on her toast.",
+    "sense": "fruit preserve used as a spread"
+  },
+  {
+    "word": "wave",
+    "context": "A large wave crashed onto the sandy beach.",
+    "sense": "ocean swell moving toward the shore"
+  },
+  {
+    "word": "fair",
+    "context": "The judge gave both sides a fair hearing.",
+    "sense": "just and impartial"
+  },
+  {
+    "word": "novel",
+    "context": "She read a novel about a sailor crossing the Atlantic.",
+    "sense": "long fictional story in book form"
+  },
+  {
+    "word": "point",
+    "context": "The point of the needle pricked her finger.",
+    "sense": "sharp tip"
+  },
+  {
+    "word": "letter",
+    "context": "He mentioned the letter during lunch.",
+    "sense": "written message sent to someone"
+  },
+  {
+    "word": "seal",
+    "context": "A seal with flippers balanced a ball at the aquarium.",
+    "sense": "marine mammal with flippers"
+  },
+  {
+    "word": "pupil",
+    "context": "The pupil raised her hand to answer the teacher.",
+    "sense": "student"
+  },
+  {
+    "word": "arm",
+    "context": "He broke his arm falling off the bicycle.",
+    "sense": "upper limb of the body"
+  },
+  {
+    "word": "back",
+    "context": "She carried the backpack on her back during the hike.",
+    "sense": "rear part of the body"
+  },
+  {
+    "word": "band",
+    "context": "The band played jazz at the wedding reception.",
+    "sense": "group of musicians"
+  },
+  {
+    "word": "bill",
+    "context": "The duck dipped its bill into the pond water.",
+    "sense": "paper money"
+  },
+  {
+    "word": "bit",
+    "context": "A bit of cheese fell onto the plate.",
+    "sense": "small piece or amount"
+  },
+  {
+    "word": "block",
+    "context": "He carved a block of wood into a toy horse.",
+    "sense": "solid chunk of material"
+  },
+  {
+    "word": "blow",
+    "context": "She will blow out the birthday candles.",
+    "sense": "move air from the mouth"
+  },
+  {
+    "word": "board",
+    "context": "He nailed a board across the broken fence.",
+    "sense": "flat piece of wood"
+  },
+  {
+    "word": "bolt",
+    "context": "Tighten the bolt with a wrench to secure the wheel.",
+    "sense": "threaded metal fastener"
+  },
+  {
+    "word": "book",
+    "context": "Please book a table for two at the restaurant tonight.",
+    "sense": "reserve in advance"
+  },
+  {
+    "word": "bow",
+    "context": "The archer drew his bow and aimed an arrow at the target.",
+    "sense": "weapon for shooting arrows"
+  },
+  {
+    "word": "box",
+    "context": "She packed the dishes into a cardboard box.",
+    "sense": "container with sides and a lid"
+  },
+  {
+    "word": "break",
+    "context": "Do not break the glass vase by dropping it.",
+    "sense": "cause to fracture or split apart"
+  },
+  {
+    "word": "bridge",
+    "context": "Cars crossed the bridge over the wide river.",
+    "sense": "structure spanning a river or gap"
+  },
+  {
+    "word": "brush",
+    "context": "Dip the brush in blue paint before stroking the canvas.",
+    "sense": "tool for applying paint"
+  },
+  {
+    "word": "burn",
+    "context": "Touching the hot stove can burn your hand.",
+    "sense": "injure by fire or heat"
+  },
+  {
+    "word": "can",
+    "context": "Open a can of tomatoes for the sauce.",
+    "sense": "metal container for food"
+  },
+  {
+    "word": "cap",
+    "context": "He wore a baseball cap to shade his eyes.",
+    "sense": "hat with a brim"
+  },
+  {
+    "word": "case",
+    "context": "She put her violin in its case before leaving.",
+    "sense": "protective container for carrying something"
+  },
+  {
+    "word": "charge",
+    "context": "They discussed the charge yesterday afternoon.",
+    "sense": "fee or amount to pay"
+  },
+  {
+    "word": "check",
+    "context": "Please check the spelling in this report before sending it.",
+    "sense": "examine for accuracy"
+  },
+  {
+    "word": "chest",
+    "context": "He felt a pain in his chest after running.",
+    "sense": "upper front part of the torso"
+  },
+  {
+    "word": "chip",
+    "context": "A chip of paint flaked off the door.",
+    "sense": "small fragment broken off"
+  },
+  {
+    "word": "club",
+    "context": "The caveman carried a wooden club for hunting.",
+    "sense": "heavy stick used as a weapon"
+  },
+  {
+    "word": "coat",
+    "context": "She wore a warm coat in the snow.",
+    "sense": "outer garment worn for warmth"
+  },
+  {
+    "word": "coin",
+    "context": "He flipped a coin to decide who goes first.",
+    "sense": "metal piece of money"
+  },
+  {
+    "word": "cold",
+    "context": "The cold wind made her shiver outdoors.",
+    "sense": "low in temperature"
+  },
+  {
+    "word": "comb",
+    "context": "Use a comb to untangle your wet hair.",
+    "sense": "toothed tool for arranging hair"
+  },
+  {
+    "word": "court",
+    "context": "They played basketball on the outdoor court until sunset.",
+    "sense": "place where legal trials are held"
+  },
+  {
+    "word": "crack",
+    "context": "A crack ran across the windshield after the stone hit it.",
+    "sense": "narrow split or opening"
+  },
+  {
+    "word": "crown",
+    "context": "The queen wore a jeweled crown at the ceremony.",
+    "sense": "ornamental headpiece worn by a monarch"
+  },
+  {
+    "word": "current",
+    "context": "The river current carried the boat downstream quickly.",
+    "sense": "flow of water"
+  },
+  {
+    "word": "cycle",
+    "context": "They cycle to work along the bike path each morning.",
+    "sense": "ride a bicycle"
+  },
+  {
+    "word": "deck",
+    "context": "Passengers stood on the deck of the ship watching the ocean.",
+    "sense": "floor or platform of a ship"
+  },
+  {
+    "word": "degree",
+    "context": "The thermometer showed one degree below zero outside this morning.",
+    "sense": "unit for measuring temperature"
+  },
+  {
+    "word": "deposit",
+    "context": "She will deposit her salary into her savings account.",
+    "sense": "place money in a bank account"
+  },
+  {
+    "word": "desert",
+    "context": "Camels crossed the hot desert with little water.",
+    "sense": "dry sandy region"
+  },
+  {
+    "word": "diamond",
+    "context": "Her necklace held a sparkling diamond pendant.",
+    "sense": "precious gemstone"
+  },
+  {
+    "word": "die",
+    "context": "Roll the die and move your token six spaces.",
+    "sense": "numbered cube used in games"
+  },
+  {
+    "word": "digest",
+    "context": "Your stomach helps digest the food you eat.",
+    "sense": "break down food in the body"
+  },
+  {
+    "word": "drill",
+    "context": "Use a drill to make a hole in the wall.",
+    "sense": "tool for making holes"
+  },
+  {
+    "word": "duck",
+    "context": "She pointed and said duck.",
+    "sense": "water bird with a flat bill"
+  },
+  {
+    "word": "ear",
+    "context": "He cupped his ear to hear the whisper.",
+    "sense": "body part used for hearing"
+  },
+  {
+    "word": "fan",
+    "context": "Turn on the fan to cool the hot room.",
+    "sense": "device that moves air to cool"
+  },
+  {
+    "word": "file",
+    "context": "Put the signed paper contract in the file in the cabinet drawer.",
+    "sense": "folder for keeping documents"
+  },
+  {
+    "word": "firm",
+    "context": "The firm mattress supported his back while he slept.",
+    "sense": "solid and not soft"
+  },
+  {
+    "word": "fish",
+    "context": "A fish swam in the aquarium tank.",
+    "sense": "aquatic animal with fins"
+  },
+  {
+    "word": "fit",
+    "context": "These shoes fit my feet perfectly.",
+    "sense": "be the correct size or shape"
+  },
+  {
+    "word": "fly",
+    "context": "A fly landed on the ripe banana.",
+    "sense": "small winged insect"
+  },
+  {
+    "word": "foot",
+    "context": "She stubbed her foot on the table leg.",
+    "sense": "body part below the ankle"
+  },
+  {
+    "word": "glass",
+    "context": "He drank a glass of orange juice at breakfast.",
+    "sense": "transparent material used in windows"
+  },
+  {
+    "word": "grave",
+    "context": "Flowers were placed on the grave in the cemetery.",
+    "sense": "burial site"
+  },
+  {
+    "word": "handle",
+    "context": "Turn the handle to open the door.",
+    "sense": "part used to grip or open something"
+  },
+  {
+    "word": "hard",
+    "context": "The hard math problem took an hour to solve.",
+    "sense": "difficult to do"
+  },
+  {
+    "word": "head",
+    "context": "He wore a helmet on his head while cycling.",
+    "sense": "top part of the body"
+  },
+  {
+    "word": "hide",
+    "context": "The drum was covered with stretched animal hide.",
+    "sense": "animal skin"
+  },
+  {
+    "word": "hit",
+    "context": "The boxer will hit the punching bag during training.",
+    "sense": "strike with force"
+  },
+  {
+    "word": "horn",
+    "context": "The goat's horn curved backward from its head.",
+    "sense": "pointed growth on an animal's head"
+  },
+  {
+    "word": "iron",
+    "context": "She used a hot iron to press her shirt.",
+    "sense": "heated appliance for smoothing clothes"
+  },
+  {
+    "word": "jar",
+    "context": "Store the pickles in a sealed jar in the fridge.",
+    "sense": "container with a lid for food"
+  },
+  {
+    "word": "jump",
+    "context": "The cat can jump onto the high shelf.",
+    "sense": "leap into the air"
+  },
+  {
+    "word": "key",
+    "context": "Insert the key into the lock and turn it.",
+    "sense": "device for opening a lock"
+  },
+  {
+    "word": "kind",
+    "context": "What kind of tree grows in this forest?",
+    "sense": "type or category"
+  },
+  {
+    "word": "last",
+    "context": "She was the last runner to cross the finish line.",
+    "sense": "coming after all others"
+  },
+  {
+    "word": "lead",
+    "context": "They talked about the lead in the meeting.",
+    "sense": "heavy metal element"
+  },
+  {
+    "word": "lean",
+    "context": "Do not lean against the wet paint on the wall.",
+    "sense": "rest against something at an angle"
+  },
+  {
+    "word": "left",
+    "context": "Turn left at the traffic light to reach the school.",
+    "sense": "direction opposite to right"
+  },
+  {
+    "word": "lie",
+    "context": "Please lie on the bed and rest your legs.",
+    "sense": "recline horizontally"
+  },
+  {
+    "word": "lock",
+    "context": "Close the lock on the gate so the dog cannot escape.",
+    "sense": "fastening device for a door or gate"
+  },
+  {
+    "word": "mine",
+    "context": "That red bicycle by the fence is mine, not yours.",
+    "sense": "excavation for extracting minerals"
+  },
+  {
+    "word": "miss",
+    "context": "Hurry or you will miss the bus to school.",
+    "sense": "fail to catch or arrive too late for"
+  },
+  {
+    "word": "mold",
+    "context": "Green mold grew on the old bread in the pantry.",
+    "sense": "fungus that grows on damp food"
+  },
+  {
+    "word": "nail",
+    "context": "Hammer a nail into the wooden plank.",
+    "sense": "metal spike for joining wood"
+  },
+  {
+    "word": "note",
+    "context": "She left a note on the fridge saying she would return at six.",
+    "sense": "brief written message"
+  },
+  {
+    "word": "organ",
+    "context": "The church organ played hymns during the service.",
+    "sense": "large keyboard musical instrument"
+  },
+  {
+    "word": "palm",
+    "context": "He held the coin in the palm of his hand.",
+    "sense": "inner surface of the hand"
+  },
+  {
+    "word": "pitch",
+    "context": "The pitcher will pitch the ball toward the batter.",
+    "sense": "throw a baseball toward the batter"
+  },
+  {
+    "word": "race",
+    "context": "She mentioned the race after dinner.",
+    "sense": "contest of speed"
+  },
+  {
+    "word": "rock",
+    "context": "He threw a rock into the lake and it sank.",
+    "sense": "piece of stone"
+  },
+  {
+    "word": "roll",
+    "context": "The ball will roll down the hill toward the fence.",
+    "sense": "move by rotating over and over"
+  },
+  {
+    "word": "ruler",
+    "context": "Use a ruler to measure the line in centimeters.",
+    "sense": "straight tool for measuring length"
+  }
+]

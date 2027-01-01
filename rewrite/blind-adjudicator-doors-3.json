@@ -1,0 +1,702 @@
+[
+  {
+    "word": "row",
+    "context": "We row the boat across the calm lake.",
+    "sense": "propel with oars",
+    "relation": "category-shift",
+    "gold": "decide"
+  },
+  {
+    "word": "seal",
+    "context": "Press the wax seal onto the envelope flap.",
+    "sense": "stamp impression",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "row",
+    "context": "Chairs stood in a neat row along the wall.",
+    "sense": "line",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "wound",
+    "context": "She wound the yarn into a tight ball.",
+    "sense": "past of wind, coiled",
+    "relation": "category-shift",
+    "gold": "decide"
+  },
+  {
+    "word": "crane",
+    "context": "The crane lifted steel beams to the top of the building.",
+    "sense": "lifting machine",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "train",
+    "context": "The train arrived at the station ten minutes late.",
+    "sense": "railway vehicle",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "lead",
+    "context": "A good captain will lead the team by example.",
+    "sense": "guide",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "light",
+    "context": "This suitcase is light enough to carry upstairs easily.",
+    "sense": "not heavy",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "trunk",
+    "context": "Put the suitcases in the trunk of the car.",
+    "sense": "car luggage compartment",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "current",
+    "context": "The current manager started work last month.",
+    "sense": "present",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "bat",
+    "context": "He swung the wooden bat and hit a home run.",
+    "sense": "baseball club",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "trunk",
+    "context": "The elephant sprayed water with its trunk.",
+    "sense": "elephant nose",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "court",
+    "context": "They played doubles on the clay tennis court.",
+    "sense": "sports ground",
+    "relation": "metonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "duck",
+    "context": "Duck your head to avoid the low beam.",
+    "sense": "lower quickly",
+    "relation": "category-shift",
+    "gold": "decide"
+  },
+  {
+    "word": "charge",
+    "context": "The cavalry began its charge across the field.",
+    "sense": "attack rush",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "bank",
+    "context": "She deposited her wages at the bank before noon.",
+    "sense": "financial institution",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "bank",
+    "context": "Alex mentioned the bank yesterday.",
+    "sense": "unresolved: financial institution / river edge",
+    "relation": "unresolved-ambiguity",
+    "gold": "hold"
+  },
+  {
+    "word": "watch",
+    "context": "They watch the sunset from the hill every evening.",
+    "sense": "observe",
+    "relation": "category-shift",
+    "gold": "decide"
+  },
+  {
+    "word": "court",
+    "context": "Musicians entertained the royal court at the palace.",
+    "sense": "royal household",
+    "relation": "metonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "bat",
+    "context": "At dusk a bat fluttered out of the cave.",
+    "sense": "flying mammal",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "ring",
+    "context": "She wore a gold ring on her finger.",
+    "sense": "finger jewelry",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "palm",
+    "context": "He held the coin in the palm of his hand.",
+    "sense": "inner hand",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "current",
+    "context": "The river current carried the raft downstream.",
+    "sense": "water flow",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "date",
+    "context": "She ate a sweet dried date with her tea.",
+    "sense": "fruit",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "spring",
+    "context": "Flowers bloom in spring after the winter thaw.",
+    "sense": "season",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "park",
+    "context": "Please park the car beside the curb.",
+    "sense": "leave a vehicle",
+    "relation": "category-shift",
+    "gold": "decide"
+  },
+  {
+    "word": "court",
+    "context": "The judge called the court to order for the trial.",
+    "sense": "legal tribunal",
+    "relation": "metonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "watch",
+    "context": "His wrist watch showed ten minutes past three.",
+    "sense": "timepiece",
+    "relation": "category-shift",
+    "gold": "decide"
+  },
+  {
+    "word": "nail",
+    "context": "She painted each fingernail, starting with the nail on her thumb.",
+    "sense": "fingernail",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "mole",
+    "context": "A mole dug tunnels under the garden lawn.",
+    "sense": "burrowing animal",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "rock",
+    "context": "He threw a smooth rock into the pond.",
+    "sense": "stone",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "point",
+    "context": "The needle's sharp point pricked her thumb.",
+    "sense": "tip",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "bark",
+    "context": "The rough bark protected the old oak tree.",
+    "sense": "tree covering",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "chest",
+    "context": "He felt a tight pain in his chest and called a doctor.",
+    "sense": "torso",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "nail",
+    "context": "He hammered a nail into the wooden board.",
+    "sense": "metal fastener",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "crane",
+    "context": "A tall crane waded through the marsh hunting fish.",
+    "sense": "wading bird",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "seal",
+    "context": "A seal balanced a ball on its nose at the aquarium.",
+    "sense": "marine mammal",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "crane",
+    "context": "It was near the crane.",
+    "sense": "unresolved: wading bird / lifting machine",
+    "relation": "unresolved-ambiguity",
+    "gold": "hold"
+  },
+  {
+    "word": "head",
+    "context": "He nodded his head in agreement.",
+    "sense": "body part",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "mole",
+    "context": "The doctor examined the dark mole on her shoulder.",
+    "sense": "skin mark",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "novel",
+    "context": "Scientists proposed a novel approach never tried before.",
+    "sense": "new and original",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "pitch",
+    "context": "Her sales pitch convinced investors to fund the startup.",
+    "sense": "persuasive presentation",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "wave",
+    "context": "She gave a friendly wave as the train departed.",
+    "sense": "hand gesture",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "trunk",
+    "context": "Robin noticed the trunk.",
+    "sense": "unresolved: tree stem / elephant nose / storage box / car compartment",
+    "relation": "unresolved-ambiguity",
+    "gold": "hold"
+  },
+  {
+    "word": "bow",
+    "context": "The archer drew his bow and aimed at the target.",
+    "sense": "archery weapon",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "palm",
+    "context": "A tall palm shaded the beach hut.",
+    "sense": "tropical tree",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "spring",
+    "context": "Clear water bubbled from the spring among the rocks.",
+    "sense": "water source",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "chest",
+    "context": "Old maps were stored in a wooden chest in the attic.",
+    "sense": "storage box",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "foot",
+    "context": "She hurt her foot while running barefoot on gravel.",
+    "sense": "body part",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "park",
+    "context": "Children played on the swings in the park.",
+    "sense": "recreation ground",
+    "relation": "category-shift",
+    "gold": "decide"
+  },
+  {
+    "word": "bat",
+    "context": "Sam picked up the bat.",
+    "sense": "unresolved: flying mammal / baseball club",
+    "relation": "unresolved-ambiguity",
+    "gold": "hold"
+  },
+  {
+    "word": "roll",
+    "context": "She buttered a warm roll for breakfast.",
+    "sense": "bread bun",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "match",
+    "context": "The match was over quickly.",
+    "sense": "unresolved: contest / fire-lighting stick",
+    "relation": "unresolved-ambiguity",
+    "gold": "hold"
+  },
+  {
+    "word": "row",
+    "context": "They had a loud row about money last night.",
+    "sense": "argument",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "trunk",
+    "context": "Ants climbed the thick trunk of the pine tree.",
+    "sense": "tree stem",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "letter",
+    "context": "He mailed a letter to his sister overseas.",
+    "sense": "written message",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "tie",
+    "context": "He wore a striped tie with his suit.",
+    "sense": "necktie",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "head",
+    "context": "The head of the department approved the budget.",
+    "sense": "leader",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "saw",
+    "context": "He cut the plank with a hand saw.",
+    "sense": "cutting tool",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "charge",
+    "context": "The battery holds an electric charge.",
+    "sense": "electrical quantity",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "date",
+    "context": "Write today's date at the top of the form.",
+    "sense": "calendar day",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "arm",
+    "context": "She raised her arm to ask a question.",
+    "sense": "limb",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "spring",
+    "context": "The mattress spring squeaked when he sat down.",
+    "sense": "metal coil",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "bow",
+    "context": "Actors bow to the audience after the play.",
+    "sense": "bend in respect",
+    "relation": "category-shift",
+    "gold": "decide"
+  },
+  {
+    "word": "train",
+    "context": "Coaches train athletes for the marathon.",
+    "sense": "teach and practice",
+    "relation": "category-shift",
+    "gold": "decide"
+  },
+  {
+    "word": "key",
+    "context": "Timing is the key factor in this experiment.",
+    "sense": "crucial",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "light",
+    "context": "Morning light streamed through the kitchen window.",
+    "sense": "illumination",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "fair",
+    "context": "We rode the Ferris wheel at the county fair.",
+    "sense": "carnival",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "point",
+    "context": "Please point to the country on the map.",
+    "sense": "indicate with finger",
+    "relation": "category-shift",
+    "gold": "decide"
+  },
+  {
+    "word": "seal",
+    "context": "Jordan saw the seal.",
+    "sense": "unresolved: marine mammal / stamp impression",
+    "relation": "unresolved-ambiguity",
+    "gold": "hold"
+  },
+  {
+    "word": "match",
+    "context": "Our team won the football match by two goals.",
+    "sense": "contest",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "bow",
+    "context": "She tied a red bow in her hair.",
+    "sense": "ribbon knot",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "novel",
+    "context": "She finished reading the novel in one weekend.",
+    "sense": "long fiction book",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "arm",
+    "context": "The guards will arm themselves before the patrol.",
+    "sense": "equip with weapons",
+    "relation": "category-shift",
+    "gold": "decide"
+  },
+  {
+    "word": "fair",
+    "context": "The judge gave both sides a fair hearing.",
+    "sense": "just",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "pitch",
+    "context": "Hot pitch was used to waterproof the boat hull.",
+    "sense": "tar substance",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "match",
+    "context": "She struck a match to light the candle.",
+    "sense": "fire-lighting stick",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "charge",
+    "context": "The charge surprised everyone.",
+    "sense": "unresolved: fee / attack rush / electrical quantity",
+    "relation": "unresolved-ambiguity",
+    "gold": "hold"
+  },
+  {
+    "word": "tie",
+    "context": "The game ended in a tie at two goals each.",
+    "sense": "equal score",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "wave",
+    "context": "A huge wave crashed onto the sandy shore.",
+    "sense": "ocean swell",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "letter",
+    "context": "The letter B comes after A in the alphabet.",
+    "sense": "alphabet character",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "ring",
+    "context": "We heard the ring of the church bell at noon.",
+    "sense": "bell sound",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "palm",
+    "context": "Taylor pointed at the palm.",
+    "sense": "unresolved: inner hand / tropical tree",
+    "relation": "unresolved-ambiguity",
+    "gold": "hold"
+  },
+  {
+    "word": "pitch",
+    "context": "The pitcher will pitch the ball over home plate.",
+    "sense": "throw in baseball",
+    "relation": "category-shift",
+    "gold": "decide"
+  },
+  {
+    "word": "duck",
+    "context": "A duck swam across the pond with her ducklings.",
+    "sense": "water bird",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "mole",
+    "context": "The agency discovered a mole leaking secrets to rivals.",
+    "sense": "spy",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "spring",
+    "context": "The spring was impressive.",
+    "sense": "unresolved: season / metal coil / water source",
+    "relation": "unresolved-ambiguity",
+    "gold": "hold"
+  },
+  {
+    "word": "key",
+    "context": "Turn the key to unlock the front door.",
+    "sense": "lock opener",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "date",
+    "context": "Casey talked about the date.",
+    "sense": "unresolved: calendar day / fruit / romantic meeting",
+    "relation": "unresolved-ambiguity",
+    "gold": "hold"
+  },
+  {
+    "word": "roll",
+    "context": "The ball will roll down the steep hill.",
+    "sense": "rotate while moving",
+    "relation": "category-shift",
+    "gold": "decide"
+  },
+  {
+    "word": "bark",
+    "context": "The dog gave a loud bark at the mail carrier.",
+    "sense": "dog sound",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "saw",
+    "context": "Yesterday I saw a comet in the night sky.",
+    "sense": "past of see",
+    "relation": "category-shift",
+    "gold": "decide"
+  },
+  {
+    "word": "foot",
+    "context": "The board is exactly one foot long.",
+    "sense": "unit of length",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "date",
+    "context": "Their first date was dinner and a movie.",
+    "sense": "romantic meeting",
+    "relation": "polysemy",
+    "gold": "decide"
+  },
+  {
+    "word": "bank",
+    "context": "We picnicked on the grassy bank above the slow river.",
+    "sense": "river edge",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "wound",
+    "context": "The nurse cleaned the wound on his leg.",
+    "sense": "injury",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "key",
+    "context": "He pressed the lowest key on the piano.",
+    "sense": "piano lever",
+    "relation": "metaphorical-extension",
+    "gold": "decide"
+  },
+  {
+    "word": "lead",
+    "context": "Old pipes were made of poisonous lead metal.",
+    "sense": "heavy metal",
+    "relation": "homonymy",
+    "gold": "decide"
+  },
+  {
+    "word": "rock",
+    "context": "The cradle will rock gently back and forth.",
+    "sense": "sway",
+    "relation": "category-shift",
+    "gold": "decide"
+  },
+  {
+    "word": "charge",
+    "context": "The hotel added a service charge to the bill.",
+    "sense": "fee",
+    "relation": "polysemy",
+    "gold": "decide"
+  }
+]

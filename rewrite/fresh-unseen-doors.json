@@ -1,0 +1,367 @@
+[
+  {
+    "word": "apple",
+    "context": "She ate a red apple fruit from the tree.",
+    "sense": "She ate a red apple fruit from the tree.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "bridge",
+    "context": "The bridge crossed the river for travellers.",
+    "sense": "The bridge crossed the river for travellers.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "candle",
+    "context": "The candle wax burned with a small flame.",
+    "sense": "The candle wax burned with a small flame.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "desert",
+    "context": "The desert sand was hot and dry.",
+    "sense": "The desert sand was hot and dry.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "engine",
+    "context": "The engine machine powered the train.",
+    "sense": "The engine machine powered the train.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "forest",
+    "context": "The forest trees grew thick and tall.",
+    "sense": "The forest trees grew thick and tall.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "garden",
+    "context": "Flowers grew in the garden soil.",
+    "sense": "Flowers grew in the garden soil.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "harbor",
+    "context": "Ships waited safely in the harbor port.",
+    "sense": "Ships waited safely in the harbor port.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "island",
+    "context": "The island land was surrounded by sea.",
+    "sense": "The island land was surrounded by sea.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "jacket",
+    "context": "He wore a warm jacket coat.",
+    "sense": "He wore a warm jacket coat.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "kitchen",
+    "context": "She cooked rice in the kitchen room.",
+    "sense": "She cooked rice in the kitchen room.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "ladder",
+    "context": "The ladder steps helped him climb.",
+    "sense": "The ladder steps helped him climb.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "market",
+    "context": "Traders sold goods in the market place.",
+    "sense": "Traders sold goods in the market place.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "needle",
+    "context": "The needle thread sewed the cloth.",
+    "sense": "The needle thread sewed the cloth.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "ocean",
+    "context": "The ocean sea waves hit the shore.",
+    "sense": "The ocean sea waves hit the shore.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "pencil",
+    "context": "He wrote notes with a pencil lead.",
+    "sense": "He wrote notes with a pencil lead.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "queen",
+    "context": "The queen ruled the kingdom palace.",
+    "sense": "The queen ruled the kingdom palace.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "river",
+    "context": "The river water flowed to the sea.",
+    "sense": "The river water flowed to the sea.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "stone",
+    "context": "The stone rock was hard and heavy.",
+    "sense": "The stone rock was hard and heavy.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "tiger",
+    "context": "The tiger animal hunted in jungle.",
+    "sense": "The tiger animal hunted in jungle.",
+    "relation": "definition",
+    "gold": "decide",
+    "modern_gloss": "large wild cat animal jungle stripes"
+  },
+  {
+    "word": "umbrella",
+    "context": "The umbrella shielded her from rain.",
+    "sense": "The umbrella shielded her from rain.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "village",
+    "context": "The village houses stood near fields.",
+    "sense": "The village houses stood near fields.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "window",
+    "context": "Light entered through the window glass.",
+    "sense": "Light entered through the window glass.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "yellow",
+    "context": "The yellow color shone like gold.",
+    "sense": "The yellow color shone like gold.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "zebra",
+    "context": "The zebra animal had black stripes.",
+    "sense": "The zebra animal had black stripes.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "anchor",
+    "context": "The anchor held the ship fast.",
+    "sense": "The anchor held the ship fast.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "basket",
+    "context": "Fruit filled the woven basket container.",
+    "sense": "Fruit filled the woven basket container.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "castle",
+    "context": "The castle fortress had tall towers.",
+    "sense": "The castle fortress had tall towers.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "diamond",
+    "context": "The diamond gem sparkled bright.",
+    "sense": "The diamond gem sparkled bright.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "eagle",
+    "context": "The eagle bird flew high.",
+    "sense": "The eagle bird flew high.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "feather",
+    "context": "A feather fell from the bird wing.",
+    "sense": "A feather fell from the bird wing.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "guitar",
+    "context": "He played music on the guitar strings.",
+    "sense": "He played music on the guitar strings.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "hammer",
+    "context": "The hammer tool drove the nail.",
+    "sense": "The hammer tool drove the nail.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "ink",
+    "context": "Ink fluid filled the pen.",
+    "sense": "Ink fluid filled the pen.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "jungle",
+    "context": "The jungle forest was dense with trees.",
+    "sense": "The jungle forest was dense with trees.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "kite",
+    "context": "The kite toy flew in wind.",
+    "sense": "The kite toy flew in wind.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "lemon",
+    "context": "The lemon fruit tasted sour.",
+    "sense": "The lemon fruit tasted sour.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "mirror",
+    "context": "The mirror glass reflected her face.",
+    "sense": "The mirror glass reflected her face.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "notebook",
+    "context": "She wrote lessons in the notebook pages.",
+    "sense": "She wrote lessons in the notebook pages.",
+    "relation": "definition",
+    "gold": "decide",
+    "modern_gloss": "book pages writing lessons notes"
+  },
+  {
+    "word": "orange",
+    "context": "The orange fruit was sweet and round.",
+    "sense": "The orange fruit was sweet and round.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "palace",
+    "context": "The palace royal house had guards.",
+    "sense": "The palace royal house had guards.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "quilt",
+    "context": "The quilt blanket kept her warm.",
+    "sense": "The quilt blanket kept her warm.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "rocket",
+    "context": "The rocket vehicle launched to space.",
+    "sense": "The rocket vehicle launched to space.",
+    "relation": "definition",
+    "gold": "decide",
+    "modern_gloss": "vehicle launched space propulsion"
+  },
+  {
+    "word": "sunset",
+    "context": "Sunset evening sky turned red.",
+    "sense": "Sunset evening sky turned red.",
+    "relation": "definition",
+    "gold": "decide",
+    "modern_gloss": "evening sky sun setting red"
+  },
+  {
+    "word": "temple",
+    "context": "People prayed inside the temple building.",
+    "sense": "People prayed inside the temple building.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "uncle",
+    "context": "His uncle brother of father visited.",
+    "sense": "His uncle brother of father visited.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "valley",
+    "context": "The valley land lay between hills.",
+    "sense": "The valley land lay between hills.",
+    "relation": "definition",
+    "gold": "decide"
+  },
+  {
+    "word": "walnut",
+    "context": "The walnut nut cracked open.",
+    "sense": "The walnut nut cracked open.",
+    "relation": "definition",
+    "gold": "decide",
+    "modern_gloss": "nut tree seed cracked shell"
+  },
+  {
+    "word": "xenon",
+    "context": "Xenon gas filled the lamp tube.",
+    "sense": "Xenon gas filled the lamp tube.",
+    "relation": "definition",
+    "gold": "decide",
+    "modern_gloss": "gas element lamp tube"
+  },
+  {
+    "word": "yogurt",
+    "context": "Yogurt milk food tasted tangy.",
+    "sense": "Yogurt milk food tasted tangy.",
+    "relation": "definition",
+    "gold": "decide",
+    "modern_gloss": "milk food cultured tangy"
+  },
+  {
+    "word": "zipper",
+    "context": "The zipper fastener closed the bag.",
+    "sense": "The zipper fastener closed the bag.",
+    "relation": "definition",
+    "gold": "decide",
+    "modern_gloss": "fastener closing bag teeth"
+  }
+]
