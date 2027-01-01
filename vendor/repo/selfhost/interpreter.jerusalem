@@ -1,0 +1,29 @@
+ASL [creator: interpreter in Jerusalem]
+GOAL [Jerusalem runs Jerusalem]
+HOLD [delete, spend, send]
+FN [fib n]
+WHEN [n < 2]
+RETURN [n]
+END
+RETURN [fib(n - 1) + fib(n - 2)]
+END
+LIST [ops = 1, 2, 3, 4]
+SET [total = 0]
+LOOP [i from 0 to len(ops) - 1]
+WHEN [get(ops, i) == 1]
+SET [total = 0]
+END
+WHEN [get(ops, i) == 2]
+LOOP [j from 1 to 100000]
+SET [total = total + j]
+END
+END
+WHEN [get(ops, i) == 3]
+PRINT [total]
+END
+WHEN [get(ops, i) == 4]
+PRINT [fib(20)]
+END
+END
+VERIFY [total == 5000050000]
+REPORT [ledger, proof]

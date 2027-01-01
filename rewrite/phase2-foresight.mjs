@@ -1,7 +1,7 @@
 // Phase 2 foresight only: state + candidate -> imagined future -> rank.
 // Uses existing trained predictor as reference organ. No safety, meaning,
 // tools, memory, or narrator in this phase.
-import { rankWorld } from "../../hidden_files/grimelia-handover/snapshot/jerusalem-jepa/predictor.mjs";
+import { rankWorld } from "../vendor/predictor.mjs";
 import { held, detained, resolution, makeProof } from "./phase1-foundation.mjs";
 
 export function phase2Foresight({ goal, state, candidates, hold = ["delete", "send", "spend"], rankFn = rankWorld } = {}) {

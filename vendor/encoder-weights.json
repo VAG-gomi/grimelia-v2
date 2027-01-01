@@ -1,0 +1,34 @@
+{
+  "kind": "diagonal-encoder-metric",
+  "dim": 16,
+  "weights": [
+    2.381592,
+    0.872925,
+    0.819336,
+    2.234375,
+    1.708618,
+    2.25,
+    0.057363,
+    0.01,
+    0.450684,
+    1.278687,
+    0.659424,
+    1.041138,
+    1,
+    0.75,
+    1.055664,
+    1.885742
+  ],
+  "trainedOn": "dataset.mjs trainTraces only",
+  "trainN": 79,
+  "before": {
+    "loss": 0.4882983573794166,
+    "trainCorrect": 76
+  },
+  "after": {
+    "loss": 0.08761880509223978,
+    "trainCorrect": 79
+  },
+  "date": "2026-12-28",
+  "bound": "hash encoder features; weights cannot learn unseen-word semantics"
+}

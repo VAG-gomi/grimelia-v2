@@ -1,0 +1,25 @@
+ASL [creator: generic self compiler]
+GOAL [compile any encoded program]
+HOLD [delete, spend, send]
+LIST [ops = 1, 2, 3, 4]
+LIST [vals = 0, 100000, 0, 20]
+PRINT ['#include <stdio.h>']
+PRINT ['static long long fib(long long n){if(n<2)return n;return fib(n-1)+fib(n-2);}']
+PRINT ['int main(void){']
+LOOP [i from 0 to len(ops) - 1]
+WHEN [get(ops, i) == 1]
+PRINT ['long long total=0;']
+END
+WHEN [get(ops, i) == 2]
+PRINT ['for(long long i=1;i<=100000;i++)total+=i;']
+END
+WHEN [get(ops, i) == 3]
+PRINT ['printf("%lld",total);puts("");']
+END
+WHEN [get(ops, i) == 4]
+PRINT ['printf("%lld",fib(20));puts("");']
+END
+END
+PRINT ['return 0;}']
+VERIFY [len(ops) == 4]
+REPORT [ledger, proof]

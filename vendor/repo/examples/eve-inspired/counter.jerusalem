@@ -1,0 +1,10 @@
+ASL [creator: sample]
+GOAL [counter reactive idea]
+HOLD [delete, spend, send]
+SET [count = 0]
+LOOP [i from 1 to 5]
+SET [count = count + 1]
+END
+PRINT [count]
+VERIFY [count == 5]
+REPORT [ledger, proof]

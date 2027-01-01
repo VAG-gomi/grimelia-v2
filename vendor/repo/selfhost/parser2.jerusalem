@@ -1,0 +1,55 @@
+ASL [creator: structural parser in Jerusalem]
+GOAL [validate encoded program structure]
+HOLD [delete, spend, send]
+LIST [heads = 2000, 2014, 2018, 2030, 2033, 2032, 2031, 2035, 2035, 2020, 2021]
+SET [valid = 1]
+SET [depth = 0]
+SET [seen_hold = 0]
+SET [blocks = 0]
+WHEN [get(heads, 0) != 2000]
+SET [valid = 0]
+END
+WHEN [get(heads, len(heads) - 1) != 2021]
+SET [valid = 0]
+END
+LOOP [i from 0 to len(heads) - 1]
+WHEN [get(heads, i) == 2018]
+SET [seen_hold = 1]
+END
+WHEN [get(heads, i) == 2016]
+WHEN [seen_hold == 0]
+SET [valid = 0]
+END
+END
+WHEN [get(heads, i) == 2032]
+SET [depth = depth + 1]
+SET [blocks = blocks + 1]
+END
+WHEN [get(heads, i) == 2033]
+SET [depth = depth + 1]
+SET [blocks = blocks + 1]
+END
+WHEN [get(heads, i) == 2034]
+SET [depth = depth + 1]
+SET [blocks = blocks + 1]
+END
+WHEN [get(heads, i) == 2035]
+SET [depth = depth - 1]
+END
+WHEN [depth < 0]
+SET [valid = 0]
+END
+WHEN [get(heads, i) < 2000]
+SET [valid = 0]
+END
+END
+WHEN [depth != 0]
+SET [valid = 0]
+END
+PRINT [valid]
+PRINT [depth]
+PRINT [blocks]
+VERIFY [valid == 1]
+VERIFY [depth == 0]
+VERIFY [blocks == 2]
+REPORT [ledger, proof]

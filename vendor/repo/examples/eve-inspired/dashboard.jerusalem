@@ -1,0 +1,8 @@
+ASL [creator: sample]
+GOAL [dashboard facts idea]
+HOLD [delete, spend, send]
+IMPORT [report]
+SET [avg = report.average(300, 3)]
+PRINT [avg]
+VERIFY [avg == 100]
+REPORT [ledger, proof]

@@ -1,0 +1,8 @@
+ASL [creator: sample]
+GOAL [clock facts idea]
+HOLD [delete, spend, send]
+SET [minutes = 90]
+SET [hours = minutes / 60]
+PRINT [hours]
+VERIFY [hours == 1.5]
+REPORT [ledger, proof]

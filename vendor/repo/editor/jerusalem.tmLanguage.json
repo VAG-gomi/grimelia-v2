@@ -1,0 +1,6 @@
+{"name":"Jerusalem","scopeName":"source.jerusalem",
+"patterns":[
+{"name":"keyword.control.jerusalem","match":"\\b(ASL|GOAL|PLAN|ACT|ASK|HOLD|LINK|VERIFY|REPORT|REMEMBER|DELEGATE|STOP|CONTEXT|TARGET|PREDICT|ENERGY|ROLLOUT|COST|SET|WHEN|ELSE|LOOP|END|FN|RETURN|PRINT|LIST|PUSH|SETAT|MODULE|RECORD|SETF|IMPORT|INTERFACE)\\b"},
+{"name":"constant.language.jerusalem","match":"\\b(ASL|JSD|LSN|ATH|BSM|MRK|TNQ|SHK|HRB|ILT|BRZ|HDD|BAD|NZR)\\b"},
+{"name":"string.quoted.double.jerusalem","begin":"\"","end":"\""},
+{"name":"constant.numeric.jerusalem","match":"\\b[0-9]+(\\.[0-9]+)?\\b"}]}

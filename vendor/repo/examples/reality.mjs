@@ -1,0 +1,14 @@
+import fs from "node:fs";import os from "node:os";import path from "node:path";
+import {createHttpHost,createFileDb,renderUi,trainLinear,runInWorker} from "../src/index.mjs";
+const prog="ASL [creator: reality]\nGOAL [serve]\nHOLD [delete, spend, send]\nSET [x = 40 + 2]\nPRINT [x]\nVERIFY [x == 42]\nREPORT [ledger, proof]";
+const host=createHttpHost({routes:{"/answer":prog}});
+const port=await host.listen();
+console.log("http",await (await fetch(`http://127.0.0.1:${port}/answer`)).json());
+await host.close();
+const db=createFileDb(path.join(fs.mkdtempSync(path.join(os.tmpdir(),"jer-")),"db.json"));
+db.insert("orders",{id:1,total:300});db.update("orders",{id:1},{total:320});
+console.log("db",db.find("orders",{id:1}));
+console.log("ui",renderUi({tag:"main",children:[{tag:"h1",text:"Jerusalem <live>"}]}));
+const model=trainLinear([1,2,3,4],[3,5,7,9]);
+console.log("ml predict(5)=",model.predict(5),"mse=",model.mse);
+console.log("worker",await runInWorker(prog));

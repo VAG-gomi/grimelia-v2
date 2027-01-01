@@ -1,0 +1,5 @@
+MODULE [mathlib]
+FN [triple n]
+RETURN [n * 3]
+END
+END

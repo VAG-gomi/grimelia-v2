@@ -1,0 +1,31 @@
+ASL [creator: parser in Jerusalem]
+GOAL [parse head codes]
+HOLD [delete, spend, send]
+LIST [heads = 2000, 2014, 2018, 2016, 2020, 2021]
+SET [valid = 1]
+LOOP [i from 0 to len(heads) - 1]
+WHEN [get(heads, i) == 2000]
+PRINT ['ASL source gate']
+END
+WHEN [get(heads, i) == 2014]
+PRINT ['GOAL']
+END
+WHEN [get(heads, i) == 2018]
+PRINT ['HOLD detention']
+END
+WHEN [get(heads, i) == 2016]
+PRINT ['ACT']
+END
+WHEN [get(heads, i) == 2020]
+PRINT ['VERIFY']
+END
+WHEN [get(heads, i) == 2021]
+PRINT ['REPORT proof']
+END
+WHEN [get(heads, i) < 2000]
+SET [valid = 0]
+END
+END
+PRINT [valid]
+VERIFY [valid == 1]
+REPORT [ledger, proof]

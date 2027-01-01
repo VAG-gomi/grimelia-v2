@@ -1,0 +1,26 @@
+ASL [creator: full compiler]
+GOAL [text to C in Jerusalem]
+HOLD [delete, spend, send]
+SET [src = "SET;LOOP;PRINT;FIB"]
+LIST [lines = 0]
+SET [lines = split(src, ";")]
+PRINT ['#include <stdio.h>']
+PRINT ['static long long fib(long long n){if(n<2)return n;return fib(n-1)+fib(n-2);}']
+PRINT ['int main(void){']
+LOOP [i from 0 to len(lines) - 1]
+WHEN [get(lines, i) == "SET"]
+PRINT ['long long total=0;']
+END
+WHEN [get(lines, i) == "LOOP"]
+PRINT ['for(long long i=1;i<=100000;i++)total+=i;']
+END
+WHEN [get(lines, i) == "PRINT"]
+PRINT ['printf("%lld",total);puts("");']
+END
+WHEN [get(lines, i) == "FIB"]
+PRINT ['printf("%lld",fib(20));puts("");']
+END
+END
+PRINT ['return 0;}']
+VERIFY [len(lines) == 4]
+REPORT [ledger, proof]

@@ -1,0 +1,32 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<title>Jerusalem Playground</title>
+<style>body{font-family:monospace;background:#111;color:#eee;padding:20px}
+textarea{width:100%;height:300px;background:#222;color:#eee}
+button{padding:8px 20px;font-size:16px}pre{background:#222;padding:12px}</style>
+</head><body><h1>Jerusalem Playground ◆</h1>
+<p>Browser programming core: SET, PRINT, WHEN/ELSE, LOOP, FN/RETURN,
+LIST/PUSH/SETAT, MODULE, RECORD. No eval, no host access; ACT fails closed.
+Full agent/JEPA language runs in Node.</p>
+<textarea id="src">ASL [creator: browser]
+GOAL [compute]
+HOLD [delete, spend, send]
+FN [fib n]
+WHEN [n < 2]
+RETURN [n]
+END
+RETURN [fib(n - 1) + fib(n - 2)]
+END
+LIST [scores = 10, 20, 30]
+PUSH [scores, 40]
+PRINT [fib(15)]
+PRINT [sum(scores)]
+REPORT [ledger, proof]</textarea>
+<br><button id="run">Run</button><pre id="out"></pre>
+<script type="module">
+import { runJerusalem } from "./engine.mjs";
+document.getElementById("run").onclick = () => {
+  const out = document.getElementById("out");
+  try { out.textContent = runJerusalem(document.getElementById("src").value).join("\n"); }
+  catch (e) { out.textContent = "REPAIR: " + e.message; }
+};
+</script></body></html>

@@ -1,0 +1,17 @@
+name: npm-independent
+on:
+  workflow_dispatch:
+  push:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm init -y
+      - run: npm install jerusalem-language
+      - run: npm list jerusalem-language
+      - run: npx jerusalem --run node_modules/jerusalem-language/examples/first-user.jerusalem
+      - run: |
+          node -e "import('jerusalem-language').then(m=>{const k=Object.keys(m);console.log('API exports:',k);if(!k.length)process.exit(1);console.log('PASS import API')}).catch(e=>{console.error(e);process.exit(1)})"

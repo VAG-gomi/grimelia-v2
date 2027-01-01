@@ -1,0 +1,75 @@
+{
+  "description": "Jerusalem: JEPA-family agent and programming language. JEPA foresees, Jerusalem reasons and detains, proof judges.",
+  "name": "jerusalem-language",
+  "private": false,
+  "scripts": {
+    "test": "node --test"
+  },
+  "type": "module",
+  "version": "0.50.0",
+  "license": "MIT",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./fast": "./src/fast.mjs",
+    "./runtime": "./src/runtime.mjs",
+    "./speed": "./src/physics.mjs",
+    "./browser": "./browser/index.mjs",
+    "./browser/index.mjs": "./browser/index.mjs",
+    "./src/*.mjs": "./src/*.mjs",
+    "./package.json": "./package.json",
+    "./ecosystem": "./src/ecosystem.mjs",
+    "./native": "./src/native.mjs",
+    "./compiler": "./src/native.mjs",
+    "./selfhost": "./src/selfhost.mjs",
+    "./council": "./src/council.mjs"
+  },
+  "bin": {
+    "jerusalem": "src/cli.mjs"
+  },
+  "files": [
+    "test",
+    "src",
+    "std",
+    "examples",
+    "selfhost",
+    "editor",
+    "browser",
+    "*.md",
+    "exam-gate1.mjs",
+    "exam-gate1-fresh.mjs",
+    "exam-gate2.mjs",
+    "exam002.mjs",
+    "phase7-jepa-exam.mjs",
+    "bench.mjs",
+    "bench-speed-v045.mjs",
+    "bench-programming.mjs",
+    "train-jepa-traces.mjs",
+    "jepa-weights.json",
+    "install.sh",
+    "LICENSE",
+    "bench-strict.mjs",
+    "gate-hold-10000.mjs",
+    "gate4-hold-1m.mjs",
+    "token-large.mjs",
+    "token-fresh20.mjs",
+    "hold-bypass-100.mjs",
+    "tutorials",
+    "packages",
+    "native",
+    "bench-native.mjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VAG-gomi/Jerusalem-language-.git"
+  },
+  "keywords": [
+    "programming-language",
+    "jepa",
+    "ai-agents",
+    "deterministic"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

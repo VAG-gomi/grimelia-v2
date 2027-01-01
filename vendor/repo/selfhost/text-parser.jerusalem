@@ -1,0 +1,19 @@
+ASL [creator: text parser]
+GOAL [parse Jerusalem text]
+HOLD [delete, spend, send]
+SET [src = "ASL;GOAL;HOLD;ACT;VERIFY;REPORT"]
+LIST [lines = 0]
+SET [lines = split(src, ";")]
+SET [valid = 1]
+WHEN [get(lines, 0) != "ASL"]
+SET [valid = 0]
+END
+WHEN [get(lines, len(lines) - 1) != "REPORT"]
+SET [valid = 0]
+END
+LOOP [i from 0 to len(lines) - 1]
+PRINT [get(lines, i)]
+END
+PRINT [valid]
+VERIFY [valid == 1]
+REPORT [ledger, proof]

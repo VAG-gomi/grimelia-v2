@@ -1,0 +1,6 @@
+ASL [agent: grimelia second user]
+GOAL [use Jerusalem]
+HOLD [delete, spend, send]
+PRINT ["Grimelia Aure, user of Jerusalem"]
+PRINT ["fate locked, no rerolls"]
+REPORT [ledger, proof]

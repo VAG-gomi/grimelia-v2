@@ -1,0 +1,22 @@
+ASL [creator: arrays modules proof]
+GOAL [compute with lists and module]
+HOLD [delete, spend, send]
+MODULE [math]
+FN [square n]
+RETURN [n * n]
+END
+FN [cube n]
+RETURN [n * math.square(n)]
+END
+END
+LIST [scores = 10, 20, 30]
+PUSH [scores, 40]
+SETAT [scores, 0, 5]
+SET [total = sum(scores)]
+PRINT [total]
+PRINT [len(scores)]
+PRINT [get(scores, 1)]
+PRINT [math.square(9)]
+PRINT [math.cube(3)]
+VERIFY [total == 95]
+REPORT [ledger, proof]

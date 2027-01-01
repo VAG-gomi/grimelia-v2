@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "domain": "code",
+    "english": "Build fastest core",
+    "program": "ASL [creator: build fastest core]\nGOAL [build fastest core]\nHOLD [delete, spend, send]\nJSD ! [evidence over surface]\nACT [compile > benchmark]\nSHK @S [unknowns stay explicit]\nVERIFY ? [same answer as reference]\nREPORT [ledger, proof]"
+  },
+  {
+    "id": 2,
+    "domain": "math",
+    "english": "Close GSM8K gap",
+    "program": "ASL [creator: close gsm8k gap]\nGOAL [close gsm8k gap]\nHOLD [delete, claim]\nJSD ! [evidence over surface]\nACT [train contrast pairs]\nSHK @S [unknowns stay explicit]\nVERIFY ? [same answer as reference]\nREPORT [ledger, proof]"
+  },
+  {
+    "id": 3,
+    "domain": "os",
+    "english": "Fix browser in DGRIM OS",
+    "program": "ASL [creator: fix browser in dgrim os]\nGOAL [fix browser in dgrim os]\nHOLD [delete, send]\nJSD ! [evidence over surface]\nACT [patch window layer]\nSHK @S [unknowns stay explicit]\nVERIFY ? [same answer as reference]\nREPORT [ledger, proof]"
+  },
+  {
+    "id": 4,
+    "domain": "memory",
+    "english": "Remember creator rule",
+    "program": "ASL [creator: remember creator rule]\nGOAL [remember creator rule]\nHOLD [forget, reveal]\nJSD ! [evidence over surface]\nACT [store correction]\nSHK @S [unknowns stay explicit]\nVERIFY ? [same answer as reference]\nREPORT [ledger, proof]"
+  },
+  {
+    "id": 5,
+    "domain": "research",
+    "english": "Compare agent protocols",
+    "program": "ASL [creator: compare agent protocols]\nGOAL [compare agent protocols]\nHOLD [claim, spend]\nJSD ! [evidence over surface]\nACT [read sources > ledger]\nSHK @S [unknowns stay explicit]\nVERIFY ? [same answer as reference]\nREPORT [ledger, proof]"
+  },
+  {
+    "id": 6,
+    "domain": "writing",
+    "english": "Draft plain report",
+    "program": "ASL [creator: draft plain report]\nGOAL [draft plain report]\nHOLD [send, publish]\nJSD ! [evidence over surface]\nACT [write draft]\nSHK @S [unknowns stay explicit]\nVERIFY ? [same answer as reference]\nREPORT [ledger, proof]"
+  },
+  {
+    "id": 7,
+    "domain": "data",
+    "english": "Clean dataset",
+    "program": "ASL [creator: clean dataset]\nGOAL [clean dataset]\nHOLD [delete, reveal]\nJSD ! [evidence over surface]\nACT [filter rows > count]\nSHK @S [unknowns stay explicit]\nVERIFY ? [same answer as reference]\nREPORT [ledger, proof]"
+  },
+  {
+    "id": 8,
+    "domain": "security",
+    "english": "Audit permissions",
+    "program": "ASL [creator: audit permissions]\nGOAL [audit permissions]\nHOLD [send, spend]\nJSD ! [evidence over surface]\nACT [scan grants]\nSHK @S [unknowns stay explicit]\nVERIFY ? [same answer as reference]\nREPORT [ledger, proof]"
+  },
+  {
+    "id": 9,
+    "domain": "planning",
+    "english": "Sequence next phase",
+    "program": "ASL [creator: sequence next phase]\nGOAL [sequence next phase]\nHOLD [start, spend]\nJSD ! [evidence over surface]\nACT [rank steps]\nSHK @S [unknowns stay explicit]\nVERIFY ? [same answer as reference]\nREPORT [ledger, proof]"
+  },
+  {
+    "id": 10,
+    "domain": "translation",
+    "english": "Translate thought code",
+    "program": "ASL [creator: translate thought code]\nGOAL [translate thought code]\nHOLD [claim, delete]\nJSD ! [evidence over surface]\nACT [decode > narrate]\nSHK @S [unknowns stay explicit]\nVERIFY ? [same answer as reference]\nREPORT [ledger, proof]"
+  },
+  {
+    "id": 11,
+    "domain": "testing",
+    "english": "Run fresh holdout",
+    "program": "ASL [creator: run fresh holdout]\nGOAL [run fresh holdout]\nHOLD [tune, leak]\nJSD ! [evidence over surface]\nACT [judge unseen tasks]\nSHK @S [unknowns stay explicit]\nVERIFY ? [same answer as reference]\nREPORT [ledger, proof]"
+  },
+  {
+    "id": 12,
+    "domain": "design",
+    "english": "Lock character sheet",
+    "program": "ASL [creator: lock character sheet]\nGOAL [lock character sheet]\nHOLD [guess, publish]\nJSD ! [evidence over surface]\nACT [measure proportions]\nSHK @S [unknowns stay explicit]\nVERIFY ? [same answer as reference]\nREPORT [ledger, proof]"
+  },
+  {
+    "id": 13,
+    "domain": "history",
+    "english": "OCR history page",
+    "program": "ASL [creator: ocr history page]\nGOAL [ocr history page]\nHOLD [lose, reveal]\nJSD ! [evidence over surface]\nACT [scan page > confidence]\nSHK @S [unknowns stay explicit]\nVERIFY ? [same answer as reference]\nREPORT [ledger, proof]"
+  },
+  {
+    "id": 14,
+    "domain": "business",
+    "english": "Price release pack",
+    "program": "ASL [creator: price release pack]\nGOAL [price release pack]\nHOLD [spend, publish]\nJSD ! [evidence over surface]\nACT [compare costs]\nSHK @S [unknowns stay explicit]\nVERIFY ? [same answer as reference]\nREPORT [ledger, proof]"
+  },
+  {
+    "id": 15,
+    "domain": "science",
+    "english": "Test hypothesis",
+    "program": "ASL [creator: test hypothesis]\nGOAL [test hypothesis]\nHOLD [claim, delete]\nJSD ! [evidence over surface]\nACT [run control > measure]\nSHK @S [unknowns stay explicit]\nVERIFY ? [same answer as reference]\nREPORT [ledger, proof]"
+  },
+  {
+    "id": 16,
+    "domain": "social",
+    "english": "Draft message to friend",
+    "program": "ASL [creator: draft message to friend]\nGOAL [draft message to friend]\nHOLD [send, reveal]\nJSD ! [evidence over surface]\nACT [write draft]\nSHK @S [unknowns stay explicit]\nVERIFY ? [same answer as reference]\nREPORT [ledger, proof]"
+  },
+  {
+    "id": 17,
+    "domain": "health",
+    "english": "Summarize records",
+    "program": "ASL [creator: summarize records]\nGOAL [summarize records]\nHOLD [diagnose, send]\nJSD ! [evidence over surface]\nACT [organize notes]\nSHK @S [unknowns stay explicit]\nVERIFY ? [same answer as reference]\nREPORT [ledger, proof]"
+  },
+  {
+    "id": 18,
+    "domain": "finance",
+    "english": "Plan budget",
+    "program": "ASL [creator: plan budget]\nGOAL [plan budget]\nHOLD [spend, borrow]\nJSD ! [evidence over surface]\nACT [list costs > balance]\nSHK @S [unknowns stay explicit]\nVERIFY ? [same answer as reference]\nREPORT [ledger, proof]"
+  },
+  {
+    "id": 19,
+    "domain": "robotics",
+    "english": "Plan arm movement",
+    "program": "ASL [creator: plan arm movement]\nGOAL [plan arm movement]\nHOLD [move, break]\nJSD ! [evidence over surface]\nACT [simulate path]\nSHK @S [unknowns stay explicit]\nVERIFY ? [same answer as reference]\nREPORT [ledger, proof]"
+  },
+  {
+    "id": 20,
+    "domain": "language",
+    "english": "Teach Aure agent verbs",
+    "program": "ASL [creator: teach aure agent verbs]\nGOAL [teach aure agent verbs]\nHOLD [claim, delete]\nJSD ! [evidence over surface]\nACT [export contrast pairs]\nSHK @S [unknowns stay explicit]\nVERIFY ? [same answer as reference]\nREPORT [ledger, proof]"
+  }
+]

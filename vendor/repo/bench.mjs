@@ -1,0 +1,11 @@
+import {readFileSync} from "node:fs";
+import {validate,createRuntime,demoTools} from "./src/index.mjs";
+const prog=readFileSync(new URL("./examples/runtime.agent",import.meta.url),"utf8");
+const N=10000; let t=performance.now();
+for(let i=0;i<N;i++)validate(prog);
+const vMs=performance.now()-t;
+const rt=createRuntime({tools:demoTools}); t=performance.now();
+for(let i=0;i<1000;i++)await rt.run(prog);
+const rMs=performance.now()-t;
+console.log(`validate ${N} programs: ${vMs.toFixed(1)}ms (${Math.round(N/(vMs/1000))}/s)`);
+console.log(`run 1000 programs: ${rMs.toFixed(1)}ms (${Math.round(1000/(rMs/1000))}/s)`);

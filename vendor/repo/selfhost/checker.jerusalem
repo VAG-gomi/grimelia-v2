@@ -1,0 +1,32 @@
+ASL [creator: self hosting]
+GOAL [Jerusalem checks Jerusalem]
+HOLD [delete, spend, send]
+FN [contains xs n target]
+LOOP [i from 0 to n - 1]
+WHEN [get(xs, i) == target]
+RETURN [1]
+END
+END
+RETURN [0]
+END
+FN [check heads n]
+WHEN [get(heads, 0) != 2000]
+RETURN [0]
+END
+WHEN [contains(heads, n, 2014) == 0]
+RETURN [0]
+END
+WHEN [contains(heads, n, 2018) == 0]
+RETURN [0]
+END
+WHEN [get(heads, n - 1) != 2021]
+RETURN [0]
+END
+RETURN [1]
+END
+LIST [good = 2000, 2014, 2018, 2016, 2020, 2021]
+LIST [bad = 2014, 2018, 2016, 2021]
+PRINT [check(good, len(good))]
+PRINT [check(bad, len(bad))]
+VERIFY [check(good, len(good)) == 1]
+REPORT [ledger, proof]

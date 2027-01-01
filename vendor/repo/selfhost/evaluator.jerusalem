@@ -1,0 +1,28 @@
+ASL [creator: self hosting evaluator]
+GOAL [Jerusalem evaluates encoded Jerusalem ops]
+HOLD [delete, spend, send]
+FN [eval ops vals n]
+SET [acc = 0]
+LOOP [i from 0 to n - 1]
+WHEN [get(ops, i) == 1]
+SET [acc = get(vals, i)]
+END
+WHEN [get(ops, i) == 2]
+SET [acc = acc + get(vals, i)]
+END
+WHEN [get(ops, i) == 3]
+SET [acc = acc * get(vals, i)]
+END
+WHEN [get(ops, i) == 4]
+WHEN [acc > get(vals, i)]
+SET [acc = acc - get(vals, i)]
+END
+END
+END
+RETURN [acc]
+END
+LIST [ops = 1, 2, 3, 4]
+LIST [vals = 10, 5, 2, 3]
+PRINT [eval(ops, vals, len(ops))]
+VERIFY [eval(ops, vals, len(ops)) == 27]
+REPORT [ledger, proof]

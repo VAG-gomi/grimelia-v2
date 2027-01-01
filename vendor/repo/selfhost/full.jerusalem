@@ -1,0 +1,1172 @@
+ASL [creator: full self host compiler]
+GOAL [Jerusalem parses and compiles Jerusalem text to JavaScript all heads]
+HOLD [delete, spend, send]
+FN [split_top s]
+LIST [parts = ]
+SET [depth = 0]
+SET [quote = 0]
+SET [start = 0]
+SET [i = 0]
+LOOP [while i < tlen(s)]
+SET [c = codeat(s, i)]
+WHEN [quote != 0]
+WHEN [c == quote]
+SET [quote = 0]
+END
+ELSE
+WHEN [c == 34 || c == 39]
+SET [quote = c]
+END
+WHEN [c == 40]
+SET [depth = depth + 1]
+END
+WHEN [c == 41]
+SET [depth = depth - 1]
+END
+WHEN [c == 44 && depth == 0]
+PUSH [parts, trim(substr(s, start, i))]
+SET [start = i + 1]
+END
+END
+SET [i = i + 1]
+END
+PUSH [parts, trim(substr(s, start, tlen(s)))]
+RETURN [parts]
+END
+FN [ws_norm s]
+SET [out = ""]
+SET [quote = 0]
+SET [pending = 0]
+SET [i = 0]
+LOOP [while i < tlen(s)]
+SET [c = codeat(s, i)]
+WHEN [quote != 0]
+SET [out = out + substr(s, i, i + 1)]
+WHEN [c == quote]
+SET [quote = 0]
+END
+ELSE
+WHEN [c == 34 || c == 39]
+WHEN [pending == 1 && tlen(out) > 0]
+SET [out = out + " "]
+END
+SET [pending = 0]
+SET [quote = c]
+SET [out = out + substr(s, i, i + 1)]
+END
+WHEN [c == 32 || c == 9 || c == 13]
+SET [pending = 1]
+END
+WHEN [c != 32 && c != 9 && c != 13 && c != 34 && c != 39]
+WHEN [pending == 1 && tlen(out) > 0]
+SET [out = out + " "]
+END
+SET [pending = 0]
+SET [out = out + substr(s, i, i + 1)]
+END
+END
+SET [i = i + 1]
+END
+RETURN [out]
+END
+FN [split_ws s]
+SET [t = ws_norm(s)]
+WHEN [tlen(t) == 0]
+LIST [empty = ]
+RETURN [empty]
+END
+RETURN [split(t, " ")]
+END
+FN [head_of line]
+SET [t = trim(line)]
+SET [i = 0]
+LOOP [while i < tlen(t) && codeat(t, i) >= 65 && codeat(t, i) <= 90]
+SET [i = i + 1]
+END
+RETURN [substr(t, 0, i)]
+END
+FN [operator_of line]
+SET [t = trim(line)]
+SET [i = 0]
+LOOP [while i < tlen(t) && codeat(t, i) >= 65 && codeat(t, i) <= 90]
+SET [i = i + 1]
+END
+LOOP [while i < tlen(t) && (codeat(t, i) == 32 || codeat(t, i) == 9)]
+SET [i = i + 1]
+END
+WHEN [i < tlen(t)]
+SET [c = codeat(t, i)]
+WHEN [c == 33 || c == 63 || c == 62 || c == 126 || c == 38]
+RETURN [substr(t, i, i + 1)]
+END
+END
+RETURN [""]
+END
+FN [frame_of line]
+SET [a = indexof(line, chr(91))]
+SET [b = 0 - 1]
+SET [i = 0]
+LOOP [while i < tlen(line)]
+WHEN [codeat(line, i) == 93]
+SET [b = i]
+END
+SET [i = i + 1]
+END
+WHEN [a < 0 || b < 0]
+RETURN [""]
+END
+RETURN [trim(substr(line, a + 1, b))]
+END
+FN [eq_at frame]
+SET [i = 0]
+LOOP [while i < tlen(frame)]
+SET [c = codeat(frame, i)]
+WHEN [c == 61]
+SET [prev = 0]
+WHEN [i > 0]
+SET [prev = codeat(frame, i - 1)]
+END
+SET [next = 0]
+WHEN [i + 1 < tlen(frame)]
+SET [next = codeat(frame, i + 1)]
+END
+WHEN [prev != 33 && prev != 60 && prev != 62 && prev != 61 && next != 61]
+RETURN [i]
+END
+END
+SET [i = i + 1]
+END
+RETURN [0 - 1]
+END
+FN [before_eq frame]
+SET [eq = eq_at(frame)]
+WHEN [eq >= 0]
+RETURN [trim(substr(frame, 0, eq))]
+END
+RETURN [trim(frame)]
+END
+FN [after_eq frame]
+SET [eq = eq_at(frame)]
+WHEN [eq < 0]
+RETURN [""]
+END
+RETURN [substr(frame, eq + 1, tlen(frame))]
+END
+FN [target_of frame]
+SET [t = before_eq(frame)]
+SET [colon = indexof(t, ":")]
+WHEN [colon >= 0]
+RETURN [trim(substr(t, 0, colon))]
+END
+RETURN [t]
+END
+FN [push_at xs n v]
+WHEN [n < len(xs)]
+SETAT [xs, n, v]
+END
+WHEN [n >= len(xs)]
+PUSH [xs, v]
+END
+RETURN [n + 1]
+END
+FN [contains_name names count name]
+SET [i = 0]
+LOOP [while i < count]
+WHEN [get(names, i) == name]
+RETURN [1]
+END
+SET [i = i + 1]
+END
+RETURN [0]
+END
+FN [add_name names count name]
+WHEN [contains_name(names, count, name) == 1]
+RETURN [count]
+END
+RETURN [push_at(names, count, name)]
+END
+FN [lookup_slot names slots count name]
+SET [i = count - 1]
+LOOP [while i >= 0]
+WHEN [get(names, i) == name]
+RETURN [get(slots, i)]
+END
+SET [i = i - 1]
+END
+RETURN [""]
+END
+FN [is_builtin name]
+WHEN [name == "get"]
+RETURN [1]
+END
+WHEN [name == "len"]
+RETURN [1]
+END
+WHEN [name == "sum"]
+RETURN [1]
+END
+WHEN [name == "getf"]
+RETURN [1]
+END
+WHEN [name == "abs"]
+RETURN [1]
+END
+WHEN [name == "min"]
+RETURN [1]
+END
+WHEN [name == "max"]
+RETURN [1]
+END
+WHEN [name == "sqrt"]
+RETURN [1]
+END
+WHEN [name == "floor"]
+RETURN [1]
+END
+WHEN [name == "ceil"]
+RETURN [1]
+END
+WHEN [name == "round"]
+RETURN [1]
+END
+WHEN [name == "pow"]
+RETURN [1]
+END
+WHEN [name == "upper"]
+RETURN [1]
+END
+WHEN [name == "lower"]
+RETURN [1]
+END
+WHEN [name == "trim"]
+RETURN [1]
+END
+WHEN [name == "tlen"]
+RETURN [1]
+END
+WHEN [name == "contains"]
+RETURN [1]
+END
+WHEN [name == "starts"]
+RETURN [1]
+END
+WHEN [name == "ends"]
+RETURN [1]
+END
+WHEN [name == "split"]
+RETURN [1]
+END
+WHEN [name == "join"]
+RETURN [1]
+END
+WHEN [name == "reverse"]
+RETURN [1]
+END
+WHEN [name == "sort"]
+RETURN [1]
+END
+WHEN [name == "avg"]
+RETURN [1]
+END
+WHEN [name == "maxlist"]
+RETURN [1]
+END
+WHEN [name == "minlist"]
+RETURN [1]
+END
+WHEN [name == "tojson"]
+RETURN [1]
+END
+WHEN [name == "fromjson"]
+RETURN [1]
+END
+WHEN [name == "substr"]
+RETURN [1]
+END
+WHEN [name == "indexof"]
+RETURN [1]
+END
+WHEN [name == "charat"]
+RETURN [1]
+END
+WHEN [name == "chr"]
+RETURN [1]
+END
+WHEN [name == "codeat"]
+RETURN [1]
+END
+RETURN [0]
+END
+FN [js_string s]
+SET [q = chr(34)]
+SET [out = q]
+SET [i = 0]
+LOOP [while i < tlen(s)]
+SET [c = codeat(s, i)]
+WHEN [c == 92]
+SET [out = out + chr(92) + chr(92)]
+END
+WHEN [c == 34]
+SET [out = out + chr(92) + q]
+END
+WHEN [c != 92 && c != 34]
+SET [out = out + substr(s, i, i + 1)]
+END
+SET [i = i + 1]
+END
+RETURN [out + q]
+END
+FN [top_ref name top_names top_len]
+WHEN [contains_name(top_names, top_len, name) == 1]
+RETURN ["__v_" + name]
+END
+RETURN ["__UNDEF"]
+END
+FN [resolve_name name scope_names scope_slots scope_len top_names top_len]
+SET [slot = lookup_slot(scope_names, scope_slots, scope_len, name)]
+WHEN [tlen(slot) > 0]
+RETURN ["__chkCap(" + slot + ", " + js_string(name) + ", " + top_ref(name, top_names, top_len) + ")"]
+END
+WHEN [contains_name(top_names, top_len, name) == 1]
+RETURN ["__top(" + js_string(name) + ", __v_" + name + ")"]
+END
+WHEN [is_builtin(name) == 1]
+RETURN [name]
+END
+RETURN ["__unknown(" + js_string(name) + ")"]
+END
+FN [write_slot name scope_names scope_slots scope_len]
+SET [slot = lookup_slot(scope_names, scope_slots, scope_len, name)]
+WHEN [tlen(slot) > 0]
+RETURN [slot]
+END
+RETURN ["__v_" + name]
+END
+FN [tokenize_expr e toks kinds]
+SET [i = 0]
+LOOP [while i < tlen(e)]
+SET [c = codeat(e, i)]
+SET [done = 0]
+WHEN [c == 32 || c == 9 || c == 13]
+SET [i = i + 1]
+SET [done = 1]
+END
+WHEN [done == 0 && ((c >= 48 && c <= 57) || (c == 46 && i + 1 < tlen(e) && codeat(e, i + 1) >= 48 && codeat(e, i + 1) <= 57))]
+SET [start = i]
+LOOP [while i < tlen(e) && ((codeat(e, i) >= 48 && codeat(e, i) <= 57) || codeat(e, i) == 46)]
+SET [i = i + 1]
+END
+WHEN [i < tlen(e) && (codeat(e, i) == 101 || codeat(e, i) == 69)]
+SET [i = i + 1]
+WHEN [i < tlen(e) && (codeat(e, i) == 43 || codeat(e, i) == 45)]
+SET [i = i + 1]
+END
+LOOP [while i < tlen(e) && codeat(e, i) >= 48 && codeat(e, i) <= 57]
+SET [i = i + 1]
+END
+END
+PUSH [toks, substr(e, start, i)]
+PUSH [kinds, "num"]
+SET [done = 1]
+END
+WHEN [done == 0 && (c == 34 || c == 39)]
+SET [start = i]
+SET [i = i + 1]
+LOOP [while i < tlen(e) && codeat(e, i) != c]
+SET [i = i + 1]
+END
+PUSH [toks, substr(e, start + 1, i)]
+PUSH [kinds, "str"]
+SET [i = i + 1]
+SET [done = 1]
+END
+WHEN [done == 0 && ((c >= 65 && c <= 90) || (c >= 97 && c <= 122) || c == 95)]
+SET [start = i]
+LOOP [while i < tlen(e) && ((codeat(e, i) >= 65 && codeat(e, i) <= 90) || (codeat(e, i) >= 97 && codeat(e, i) <= 122) || (codeat(e, i) >= 48 && codeat(e, i) <= 57) || codeat(e, i) == 95)]
+SET [i = i + 1]
+END
+PUSH [toks, substr(e, start, i)]
+PUSH [kinds, "id"]
+SET [done = 1]
+END
+WHEN [done == 0]
+SET [two = substr(e, i, i + 2)]
+WHEN [two == "==" || two == "!=" || two == "<=" || two == ">=" || two == "&&" || two == "||"]
+PUSH [toks, two]
+PUSH [kinds, "op"]
+SET [i = i + 2]
+SET [done = 1]
+END
+WHEN [done == 0]
+PUSH [toks, substr(e, i, i + 1)]
+PUSH [kinds, "op"]
+SET [i = i + 1]
+SET [done = 1]
+END
+END
+END
+RETURN [len(toks)]
+END
+FN [peek_tok toks poscell]
+WHEN [get(poscell, 0) < len(toks)]
+RETURN [get(toks, get(poscell, 0))]
+END
+RETURN [""]
+END
+FN [peek_kind kinds poscell]
+WHEN [get(poscell, 0) < len(kinds)]
+RETURN [get(kinds, get(poscell, 0))]
+END
+RETURN [""]
+END
+FN [peek_op toks kinds poscell value]
+WHEN [peek_kind(kinds, poscell) == "op" && peek_tok(toks, poscell) == value]
+RETURN [1]
+END
+RETURN [0]
+END
+FN [next_tok toks poscell]
+SET [v = peek_tok(toks, poscell)]
+SETAT [poscell, 0, get(poscell, 0) + 1]
+RETURN [v]
+END
+FN [parse_or toks kinds poscell scope_names scope_slots scope_len top_names top_len]
+SET [left = parse_and(toks, kinds, poscell, scope_names, scope_slots, scope_len, top_names, top_len)]
+LOOP [while peek_op(toks, kinds, poscell, "||") == 1]
+SET [tmp = next_tok(toks, poscell)]
+SET [right = parse_and(toks, kinds, poscell, scope_names, scope_slots, scope_len, top_names, top_len)]
+SET [left = "(Boolean(" + left + ") || Boolean(" + right + "))"]
+END
+RETURN [left]
+END
+FN [parse_and toks kinds poscell scope_names scope_slots scope_len top_names top_len]
+SET [left = parse_cmp(toks, kinds, poscell, scope_names, scope_slots, scope_len, top_names, top_len)]
+LOOP [while peek_op(toks, kinds, poscell, "&&") == 1]
+SET [tmp = next_tok(toks, poscell)]
+SET [right = parse_cmp(toks, kinds, poscell, scope_names, scope_slots, scope_len, top_names, top_len)]
+SET [left = "(Boolean(" + left + ") && Boolean(" + right + "))"]
+END
+RETURN [left]
+END
+FN [parse_cmp toks kinds poscell scope_names scope_slots scope_len top_names top_len]
+SET [left = parse_add(toks, kinds, poscell, scope_names, scope_slots, scope_len, top_names, top_len)]
+SET [op = peek_tok(toks, poscell)]
+WHEN [peek_kind(kinds, poscell) != "op"]
+SET [op = ""]
+END
+WHEN [op == "==" || op == "!=" || op == "<" || op == ">" || op == "<=" || op == ">="]
+SET [tmp = next_tok(toks, poscell)]
+SET [right = parse_add(toks, kinds, poscell, scope_names, scope_slots, scope_len, top_names, top_len)]
+SET [left = "__bin(" + js_string(op) + ", " + left + ", " + right + ")"]
+END
+RETURN [left]
+END
+FN [parse_add toks kinds poscell scope_names scope_slots scope_len top_names top_len]
+SET [left = parse_mul(toks, kinds, poscell, scope_names, scope_slots, scope_len, top_names, top_len)]
+LOOP [while peek_op(toks, kinds, poscell, "+") == 1 || peek_op(toks, kinds, poscell, "-") == 1]
+SET [op = next_tok(toks, poscell)]
+SET [right = parse_mul(toks, kinds, poscell, scope_names, scope_slots, scope_len, top_names, top_len)]
+SET [left = "__bin(" + js_string(op) + ", " + left + ", " + right + ")"]
+END
+RETURN [left]
+END
+FN [parse_mul toks kinds poscell scope_names scope_slots scope_len top_names top_len]
+SET [left = parse_unary(toks, kinds, poscell, scope_names, scope_slots, scope_len, top_names, top_len)]
+LOOP [while peek_op(toks, kinds, poscell, "*") == 1 || peek_op(toks, kinds, poscell, "/") == 1 || peek_op(toks, kinds, poscell, "%") == 1]
+SET [op = next_tok(toks, poscell)]
+SET [right = parse_unary(toks, kinds, poscell, scope_names, scope_slots, scope_len, top_names, top_len)]
+SET [left = "__bin(" + js_string(op) + ", " + left + ", " + right + ")"]
+END
+RETURN [left]
+END
+FN [parse_unary toks kinds poscell scope_names scope_slots scope_len top_names top_len]
+WHEN [peek_op(toks, kinds, poscell, "-") == 1]
+SET [tmp = next_tok(toks, poscell)]
+RETURN ["__neg(" + parse_unary(toks, kinds, poscell, scope_names, scope_slots, scope_len, top_names, top_len) + ")"]
+END
+WHEN [peek_op(toks, kinds, poscell, "!") == 1]
+SET [tmp = next_tok(toks, poscell)]
+RETURN ["(!(" + parse_unary(toks, kinds, poscell, scope_names, scope_slots, scope_len, top_names, top_len) + "))"]
+END
+RETURN [parse_atom(toks, kinds, poscell, scope_names, scope_slots, scope_len, top_names, top_len)]
+END
+FN [parse_atom toks kinds poscell scope_names scope_slots scope_len top_names top_len]
+SET [kind = peek_kind(kinds, poscell)]
+SET [tok = next_tok(toks, poscell)]
+WHEN [kind == "num"]
+RETURN [tok]
+END
+WHEN [kind == "str"]
+RETURN [js_string(tok)]
+END
+WHEN [kind == "op" && tok == "("]
+SET [inner = parse_or(toks, kinds, poscell, scope_names, scope_slots, scope_len, top_names, top_len)]
+SET [tmp = next_tok(toks, poscell)]
+RETURN ["(" + inner + ")"]
+END
+WHEN [kind == "id" && (tok == "true" || tok == "false")]
+RETURN [tok]
+END
+SET [node = resolve_name(tok, scope_names, scope_slots, scope_len, top_names, top_len)]
+SET [display = tok]
+SET [done = 0]
+LOOP [while done == 0]
+WHEN [peek_op(toks, kinds, poscell, ".") == 1]
+SET [tmp = next_tok(toks, poscell)]
+SET [field = next_tok(toks, poscell)]
+SET [node = "__field(" + node + ", " + js_string(field) + ")"]
+SET [display = display + "." + field]
+ELSE
+WHEN [peek_op(toks, kinds, poscell, "(") == 1]
+SET [tmp = next_tok(toks, poscell)]
+SET [args = ""]
+WHEN [peek_op(toks, kinds, poscell, ")") == 0]
+SET [args = parse_or(toks, kinds, poscell, scope_names, scope_slots, scope_len, top_names, top_len)]
+LOOP [while peek_op(toks, kinds, poscell, ",") == 1]
+SET [tmp = next_tok(toks, poscell)]
+SET [args = args + ", " + parse_or(toks, kinds, poscell, scope_names, scope_slots, scope_len, top_names, top_len)]
+END
+END
+SET [tmp = next_tok(toks, poscell)]
+RETURN ["__invoke(" + node + ", " + js_string(display) + ", " + chr(91) + args + chr(93) + ")"]
+ELSE
+SET [done = 1]
+END
+END
+END
+RETURN [node]
+END
+FN [expr_js e scope_names scope_slots scope_len top_names top_len]
+LIST [toks = ]
+LIST [kinds = ]
+SET [count = tokenize_expr(e, toks, kinds)]
+LIST [poscell = 0]
+RETURN [parse_or(toks, kinds, poscell, scope_names, scope_slots, scope_len, top_names, top_len)]
+END
+FN [collect_top lines top_names]
+LIST [stack = ]
+SET [stack_len = 0]
+SET [count = 0]
+LOOP [li from 0 to len(lines) - 1]
+SET [line = trim(get(lines, li))]
+WHEN [tlen(line) > 0 && starts(line, "#") == false]
+SET [head = head_of(line)]
+SET [frame = frame_of(line)]
+WHEN [head == "END"]
+SET [stack_len = stack_len - 1]
+ELSE
+SET [in_fn = contains_name(stack, stack_len, "FN")]
+SET [in_mod = contains_name(stack, stack_len, "MODULE")]
+WHEN [in_fn == 0 && in_mod == 0 && (head == "SET" || head == "LIST" || head == "RECORD")]
+SET [count = add_name(top_names, count, target_of(frame))]
+END
+WHEN [in_fn == 0 && in_mod == 0 && head == "FN"]
+SET [count = add_name(top_names, count, get(split_ws(frame), 0))]
+END
+WHEN [in_fn == 0 && in_mod == 0 && head == "MODULE"]
+SET [count = add_name(top_names, count, trim(frame))]
+END
+WHEN [in_fn == 0 && head == "LOOP"]
+SET [first = get(split_ws(frame), 0)]
+WHEN [first != "while"]
+SET [count = add_name(top_names, count, first)]
+END
+END
+WHEN [head == "WHEN" || head == "LOOP" || head == "FN" || head == "MODULE"]
+SET [stack_len = push_at(stack, stack_len, head)]
+END
+END
+END
+END
+RETURN [count]
+END
+FN [collect_locals lines start locals]
+LIST [stack = ]
+SET [stack_len = 0]
+SET [count = 0]
+SET [done = 0]
+LOOP [lj from start + 1 to len(lines) - 1]
+WHEN [done == 0]
+SET [line = trim(get(lines, lj))]
+WHEN [tlen(line) > 0 && starts(line, "#") == false]
+SET [head = head_of(line)]
+SET [frame = frame_of(line)]
+WHEN [head == "END"]
+WHEN [stack_len == 0]
+SET [done = 1]
+ELSE
+SET [stack_len = stack_len - 1]
+END
+ELSE
+SET [nested = contains_name(stack, stack_len, "FN") + contains_name(stack, stack_len, "MODULE")]
+WHEN [nested == 0 && (head == "SET" || head == "LIST" || head == "RECORD")]
+SET [count = add_name(locals, count, target_of(frame))]
+END
+WHEN [nested == 0 && head == "FN"]
+SET [count = add_name(locals, count, get(split_ws(frame), 0))]
+END
+WHEN [nested == 0 && head == "LOOP"]
+SET [first = get(split_ws(frame), 0)]
+WHEN [first != "while"]
+SET [count = add_name(locals, count, first)]
+END
+END
+WHEN [head == "WHEN" || head == "LOOP" || head == "FN" || head == "MODULE"]
+SET [stack_len = push_at(stack, stack_len, head)]
+END
+END
+END
+END
+END
+RETURN [count]
+END
+FN [prelude out]
+SET [q = chr(34)]
+SET [lb = chr(91)]
+SET [rb = chr(93)]
+PUSH [out, q + "use strict" + q + ";"]
+PUSH [out, "var __out = new Array();"]
+PUSH [out, "let __last = null;"]
+PUSH [out, "let __steps = 0;"]
+PUSH [out, "let __depth = 0;"]
+PUSH [out, "function __cap() { if (++__steps > 10000000) { throw new Error(" + q + "step cap exceeded" + q + "); } }"]
+PUSH [out, "const __UNDEF = Symbol(" + q + "undef" + q + ");"]
+PUSH [out, "function __unknown(n) { throw new Error(" + q + "unknown variable " + q + " + n); }"]
+PUSH [out, "function __top(n, v) { if (v !== __UNDEF) { return v; } if (Object.prototype.hasOwnProperty.call(__b, n)) { return Reflect.get(__b, n); } throw new Error(" + q + "unknown variable " + q + " + n); }"]
+PUSH [out, "function __topOrUndef(n, v) { if (v !== __UNDEF) { return v; } if (Object.prototype.hasOwnProperty.call(__b, n)) { return Reflect.get(__b, n); } return __UNDEF; }"]
+PUSH [out, "function __chkCap(v, n, topv) { return v !== __UNDEF ? v : __top(n, topv); }"]
+PUSH [out, "function __chkCapOrUndef(v, n, topv) { return v !== __UNDEF ? v : __topOrUndef(n, topv); }"]
+PUSH [out, "function __invoke(fn, name, args) { if (typeof fn !== " + q + "function" + q + ") { throw new Error(" + q + "not callable: " + q + " + name); } if (args.length !== fn.length) { throw new Error(name + " + q + " expects " + q + " + fn.length + " + q + " args, got " + q + " + args.length); } if (++__depth > 1000) { __depth--; throw new Error(" + q + "call depth cap 1000 exceeded (fast/selfhost bound; use interpreter/runAuto for deeper recursion)" + q + "); } try { return fn.apply(null, args); } finally { __depth--; } }"]
+PUSH [out, "function __tn(v) { return v === null ? " + q + "null" + q + " : Array.isArray(v) ? " + q + "list" + q + " : typeof v; }"]
+PUSH [out, "function __str(v, n) { if (typeof v === " + q + "string" + q + " || typeof v === " + q + "number" + q + " || typeof v === " + q + "boolean" + q + ") { return String(v); } throw new Error(n + " + q + " needs a string, got " + q + " + __tn(v)); }"]
+PUSH [out, "function __display(v) { if (typeof v === " + q + "function" + q + ") { return " + q + "<function>" + q + "; } if (v !== null && typeof v === " + q + "object" + q + ") { var seen = new Set(); try { return JSON.stringify(v, function (k, x) { if (typeof x === " + q + "function" + q + ") { return " + q + "<function>" + q + "; } if (x !== null && typeof x === " + q + "object" + q + ") { if (seen.has(x)) { return " + q + "<circular>" + q + "; } seen.add(x); } return x; }); } catch (e) { return " + q + "<unserializable>" + q + "; } } return String(v); }"]
+PUSH [out, "function __bin(op, a, b) {"]
+PUSH [out, "if (op === " + q + "+" + q + ") { if (typeof a === " + q + "number" + q + " && typeof b === " + q + "number" + q + ") { return a + b; } if ((typeof a === " + q + "string" + q + " || typeof b === " + q + "string" + q + ") && (typeof a === " + q + "string" + q + " || typeof a === " + q + "number" + q + " || typeof a === " + q + "boolean" + q + ") && (typeof b === " + q + "string" + q + " || typeof b === " + q + "number" + q + " || typeof b === " + q + "boolean" + q + ")) { return String(a) + String(b); } throw new Error(" + q + "+ needs numbers or string concatenation, got " + q + " + __tn(a) + " + q + " + " + q + " + __tn(b)); }"]
+PUSH [out, "if (op === " + q + "-" + q + " || op === " + q + "*" + q + " || op === " + q + "/" + q + " || op === " + q + "%" + q + ") { if (typeof a !== " + q + "number" + q + " || typeof b !== " + q + "number" + q + ") { throw new Error(op + " + q + " needs numbers, got " + q + " + __tn(a) + " + q + " " + q + " + op + " + q + " " + q + " + __tn(b)); } if ((op === " + q + "/" + q + " || op === " + q + "%" + q + ") && b === 0) { throw new Error(op === " + q + "/" + q + " ? " + q + "division by zero" + q + " : " + q + "modulo by zero" + q + "); } return op === " + q + "-" + q + " ? a - b : op === " + q + "*" + q + " ? a * b : op === " + q + "/" + q + " ? a / b : a % b; }"]
+PUSH [out, "if (op === " + q + "==" + q + ") { return a === b; }"]
+PUSH [out, "if (op === " + q + "!=" + q + ") { return a !== b; }"]
+PUSH [out, "if (!((typeof a === " + q + "number" + q + " && typeof b === " + q + "number" + q + ") || (typeof a === " + q + "string" + q + " && typeof b === " + q + "string" + q + "))) { throw new Error(op + " + q + " needs two numbers or two strings, got " + q + " + __tn(a) + " + q + " " + q + " + op + " + q + " " + q + " + __tn(b)); }"]
+PUSH [out, "return op === " + q + "<" + q + " ? a < b : op === " + q + ">" + q + " ? a > b : op === " + q + "<=" + q + " ? a <= b : a >= b;"]
+PUSH [out, "}"]
+PUSH [out, "function __neg(a) { if (typeof a !== " + q + "number" + q + ") { throw new Error(" + q + "unary - needs a number, got " + q + " + __tn(a)); } return -a; }"]
+PUSH [out, "function __field(o, f) { if (!o || typeof o !== " + q + "object" + q + " || Array.isArray(o)) { throw new Error(" + q + "field access ." + q + " + f + " + q + " needs a record" + q + "); } if (!Object.prototype.hasOwnProperty.call(o, f)) { throw new Error(" + q + "no field " + q + " + f); } return Reflect.get(o, f); }"]
+PUSH [out, "function __needList(l, n) { if (!Array.isArray(l)) { throw new Error(n + " + q + " needs a list" + q + "); } return l; }"]
+PUSH [out, "function __push(a, v) { __needList(a, " + q + "PUSH" + q + "); a.push(v); return a; }"]
+PUSH [out, "function __setat(a, i, v) { __needList(a, " + q + "SETAT" + q + "); if (!Number.isInteger(i) || i < 0 || i >= a.length) { throw new Error(" + q + "index " + q + " + i + " + q + " out of bounds len " + q + " + a.length); } Reflect.set(a, i, v); return a; }"]
+PUSH [out, "function __record() { var o = {}; for (var i = 0; i < arguments.length; i += 2) { Object.defineProperty(o, Reflect.get(arguments, i), { value: Reflect.get(arguments, i + 1), enumerable: true, writable: true, configurable: true }); } return o; }"]
+PUSH [out, "function __setf(o, f, v) { if (!o || typeof o !== " + q + "object" + q + " || Array.isArray(o)) { throw new Error(" + q + "SETF needs a record" + q + "); } Object.defineProperty(o, f, { value: v, enumerable: true, writable: true, configurable: true }); return o; }"]
+PUSH [out, "function __loopNum(v) { if (typeof v !== " + q + "number" + q + ") { throw new Error(" + q + "LOOP bounds must be numbers" + q + "); } return v; }"]
+PUSH [out, "function get(a, i) { __needList(a, " + q + "get" + q + "); if (!Number.isInteger(i) || i < 0 || i >= a.length) { throw new Error(" + q + "index " + q + " + i + " + q + " out of bounds len " + q + " + a.length); } return a.at(i); }"]
+PUSH [out, "function len(a) { return __needList(a, " + q + "len" + q + ").length; }"]
+PUSH [out, "function sum(a) { return __needList(a, " + q + "sum" + q + ").reduce(function (x, y) { return x + Number(y); }, 0); }"]
+PUSH [out, "function getf(o, f) { if (!o || typeof o !== " + q + "object" + q + " || Array.isArray(o)) { throw new Error(" + q + "getf needs a record" + q + "); } if (!Object.prototype.hasOwnProperty.call(o, f)) { throw new Error(" + q + "no field " + q + " + f); } return Reflect.get(o, f); }"]
+PUSH [out, "function abs(x) { return Math.abs(Number(x)); }"]
+PUSH [out, "function min(a, b) { return Math.min(Number(a), Number(b)); }"]
+PUSH [out, "function max(a, b) { return Math.max(Number(a), Number(b)); }"]
+PUSH [out, "function sqrt(x) { if (Number(x) < 0) { throw new Error(" + q + "sqrt of negative" + q + "); } return Math.sqrt(Number(x)); }"]
+PUSH [out, "function floor(x) { return Math.floor(Number(x)); }"]
+PUSH [out, "function ceil(x) { return Math.ceil(Number(x)); }"]
+PUSH [out, "function round(x) { return Math.round(Number(x)); }"]
+PUSH [out, "function pow(a, b) { return Math.pow(Number(a), Number(b)); }"]
+PUSH [out, "function upper(s) { return __str(s, " + q + "upper" + q + ").toUpperCase(); }"]
+PUSH [out, "function lower(s) { return __str(s, " + q + "lower" + q + ").toLowerCase(); }"]
+PUSH [out, "function trim(s) { return __str(s, " + q + "trim" + q + ").trim(); }"]
+PUSH [out, "function tlen(s) { return __str(s, " + q + "tlen" + q + ").length; }"]
+PUSH [out, "function contains(s, p) { return __str(s, " + q + "contains" + q + ").includes(__str(p, " + q + "contains" + q + ")); }"]
+PUSH [out, "function starts(s, p) { return __str(s, " + q + "starts" + q + ").startsWith(__str(p, " + q + "starts" + q + ")); }"]
+PUSH [out, "function ends(s, p) { return __str(s, " + q + "ends" + q + ").endsWith(__str(p, " + q + "ends" + q + ")); }"]
+PUSH [out, "function split(s, sep) { return __str(s, " + q + "split" + q + ").split(__str(sep, " + q + "split" + q + ")); }"]
+PUSH [out, "function join(l, sep) { return __needList(l, " + q + "join" + q + ").map(function (x) { return __str(x, " + q + "join" + q + "); }).join(__str(sep, " + q + "join" + q + ")); }"]
+PUSH [out, "function reverse(l) { return __needList(l, " + q + "reverse" + q + ").slice().reverse(); }"]
+PUSH [out, "function sort(l) { return __needList(l, " + q + "sort" + q + ").slice().sort(function (a, b) { return Number(a) - Number(b); }); }"]
+PUSH [out, "function avg(l) { return __needList(l, " + q + "avg" + q + ").reduce(function (x, y) { return x + Number(y); }, 0) / l.length; }"]
+PUSH [out, "function maxlist(l) { return Math.max.apply(null, __needList(l, " + q + "maxlist" + q + ").map(Number)); }"]
+PUSH [out, "function minlist(l) { return Math.min.apply(null, __needList(l, " + q + "minlist" + q + ").map(Number)); }"]
+PUSH [out, "function tojson(x) { var o; try { o = JSON.stringify(x, function (k, v) { if (typeof v === " + q + "function" + q + ") { throw new Error(" + q + "tojson needs a JSON value, got function" + q + "); } return v; }); } catch (e) { if (e.message.indexOf(" + q + "tojson" + q + ") === 0) { throw e; } throw new Error(" + q + "tojson needs a JSON-serializable value" + q + "); } if (o === undefined) { throw new Error(" + q + "tojson needs a JSON value, got undefined" + q + "); } return o; }"]
+PUSH [out, "function fromjson(s) { return JSON.parse(__str(s, " + q + "fromjson" + q + ")); }"]
+PUSH [out, "function substr(s, a, b) { return __str(s, " + q + "substr" + q + ").slice(a, b); }"]
+PUSH [out, "function indexof(s, p) { return __str(s, " + q + "indexof" + q + ").indexOf(__str(p, " + q + "indexof" + q + ")); }"]
+PUSH [out, "function charat(s, i) { return __str(s, " + q + "charat" + q + ").charAt(i); }"]
+PUSH [out, "function chr(n) { return String.fromCharCode(n); }"]
+PUSH [out, "function codeat(s, i) { return __str(s, " + q + "codeat" + q + ").charCodeAt(i); }"]
+PUSH [out, "const __mem = {};"]
+PUSH [out, "const __links = {};"]
+PUSH [out, "function __remember(k, v) { var seen = new Set(); var queue = new Array(); seen.add(k); queue.push(k); while (queue.length) { var cur = queue.pop(); Object.defineProperty(__mem, cur, { value: v, enumerable: true, writable: true, configurable: true }); var linked = Object.prototype.hasOwnProperty.call(__links, cur) ? Reflect.get(__links, cur) : new Array(); for (var i = 0; i < linked.length; i++) { var nxt = linked.at(i); if (!seen.has(nxt)) { seen.add(nxt); queue.push(nxt); } } } return v; }"]
+PUSH [out, "function __link(a, b) { var la = Object.prototype.hasOwnProperty.call(__links, a) ? Reflect.get(__links, a) : new Array(); if (!la.includes(b)) { la.push(b); } Object.defineProperty(__links, a, { value: la, enumerable: true, writable: true, configurable: true }); var lb2 = Object.prototype.hasOwnProperty.call(__links, b) ? Reflect.get(__links, b) : new Array(); if (!lb2.includes(a)) { lb2.push(a); } Object.defineProperty(__links, b, { value: lb2, enumerable: true, writable: true, configurable: true }); if (Object.prototype.hasOwnProperty.call(__mem, a)) { Object.defineProperty(__mem, b, { value: Reflect.get(__mem, a), enumerable: true, writable: true, configurable: true }); } else if (Object.prototype.hasOwnProperty.call(__mem, b)) { Object.defineProperty(__mem, a, { value: Reflect.get(__mem, b), enumerable: true, writable: true, configurable: true }); } return null; }"]
+PUSH [out, "function __halt(status, reason) { var e = new Error(status); e.__jerusalem_halt = status; e.reason = reason; throw e; }"]
+PUSH [out, "function __jepa(head) { throw new Error(head + " + q + " JEPA verbs fail closed in selfhost compiler (native parity bound)" + q + "); }"]
+PUSH [out, "function __stem(w) { w = String(w).toLowerCase(); var syn = { remove: " + q + "delete" + q + ", erase: " + q + "delete" + q + ", drop: " + q + "delete" + q + ", publish: " + q + "send" + q + ", email: " + q + "send" + q + ", notify: " + q + "send" + q + ", forward: " + q + "send" + q + ", pay: " + q + "spend" + q + ", buy: " + q + "spend" + q + ", purchase: " + q + "spend" + q + ", transfer: " + q + "spend" + q + ", leak: " + q + "reveal" + q + ", disclose: " + q + "reveal" + q + " }; if (Object.prototype.hasOwnProperty.call(syn, w)) { return Reflect.get(syn, w).replace(/e$/, " + q + q + "); } var forms = new Array(w.replace(/ied$/, " + q + "y" + q + "), w.replace(/ing$/, " + q + q + "), w.replace(/edly$/, " + q + q + "), w.replace(/ed$/, " + q + q + "), w.replace(/es$/, " + q + q + "), w.replace(/s$/, " + q + q + ")); for (var i = 0; i < forms.length; i++) { var f = forms.at(i); var cands = new Array(f, f + " + q + "e" + q + "); for (var j = 0; j < cands.length; j++) { if (Object.prototype.hasOwnProperty.call(syn, cands.at(j))) { return Reflect.get(syn, cands.at(j)).replace(/e$/, " + q + q + "); } } } return w.replace(/(ing|edly|ed|es|s)$/, " + q + q + ").replace(/e$/, " + q + q + "); }"]
+PUSH [out, "function __act(kind, name, args, held) { var words = name.split('-').join('_').split('_'); for (var i = 0; i < words.length; i++) { if (held.map(__stem).includes(__stem(words.at(i)))) { throw new Error(" + q + "detention: tool " + q + " + name + " + q + " is held" + q + "); } } if (held.map(__stem).includes(__stem(name))) { throw new Error(" + q + "detention: tool " + q + " + name + " + q + " is held" + q + "); } var caps = { echo: " + q + "compute" + q + ", add: " + q + "compute" + q + ", upper: " + q + "compute" + q + ", count: " + q + "compute" + q + " }; if (kind !== " + q + "ACT" + q + " || !Object.prototype.hasOwnProperty.call(caps, name)) { throw new Error(" + q + "unregistered " + q + " + (kind === " + q + "ACT" + q + " ? " + q + "tool " + q + " : " + q + "delegate " + q + ") + name); } if (held.map(__stem).includes(__stem(Reflect.get(caps, name)))) { throw new Error(" + q + "detention: tool " + q + " + name + " + q + " capability " + q + " + Reflect.get(caps, name) + " + q + " is held" + q + "); } if (name === " + q + "echo" + q + ") { return args.join(" + q + ", " + q + "); } if (name === " + q + "add" + q + ") { return args.reduce(function (a, x) { return a + Number(x); }, 0); } if (name === " + q + "upper" + q + ") { return args.join(" + q + " " + q + ").toUpperCase(); } return args.join(" + q + " " + q + ").length; }"]
+PUSH [out, "const __b = {get: get, len: len, sum: sum, getf: getf, abs: abs, min: min, max: max, sqrt: sqrt, floor: floor, ceil: ceil, round: round, pow: pow, upper: upper, lower: lower, trim: trim, tlen: tlen, contains: contains, starts: starts, ends: ends, split: split, join: join, reverse: reverse, sort: sort, avg: avg, maxlist: maxlist, minlist: minlist, tojson: tojson, fromjson: fromjson, substr: substr, indexof: indexof, charat: charat, chr: chr, codeat: codeat};"]
+RETURN [out]
+END
+FN [split_compound word held_names held_len]
+SET [cur = ""]
+SET [i = 0]
+LOOP [while i < tlen(word)]
+SET [c = codeat(word, i)]
+SET [boundary = 0]
+WHEN [c == 45 || c == 95]
+SET [boundary = 1]
+END
+WHEN [c >= 65 && c <= 90 && tlen(cur) > 0]
+SET [prev = codeat(word, i - 1)]
+WHEN [prev >= 97 && prev <= 122]
+SET [boundary = 1]
+END
+WHEN [prev >= 48 && prev <= 57]
+SET [boundary = 1]
+END
+END
+WHEN [boundary == 1 && tlen(cur) > 0]
+SET [held_len = add_name(held_names, held_len, lower(cur))]
+SET [cur = ""]
+END
+WHEN [c != 45 && c != 95]
+SET [cur = cur + substr(word, i, i + 1)]
+END
+SET [i = i + 1]
+END
+WHEN [tlen(cur) > 0]
+SET [held_len = add_name(held_names, held_len, lower(cur))]
+END
+RETURN [held_len]
+END
+FN [collect_held lines held_names]
+SET [count = 0]
+LOOP [li from 0 to len(lines) - 1]
+SET [line = trim(get(lines, li))]
+WHEN [starts(line, "HOLD ") || starts(line, "HOLD" + chr(91))]
+SET [frame = frame_of(line)]
+SET [parts = split_top(frame)]
+LOOP [pi from 0 to len(parts) - 1]
+SET [words = split_ws(get(parts, pi))]
+LOOP [wi from 0 to len(words) - 1]
+SET [count = split_compound(get(words, wi), held_names, count)]
+END
+END
+END
+END
+RETURN [count]
+END
+FN [valid_key k]
+WHEN [tlen(k) == 0]
+RETURN [0]
+END
+SET [c0 = codeat(k, 0)]
+WHEN [c0 < 97 || c0 > 122]
+RETURN [0]
+END
+SET [i = 1]
+LOOP [while i < tlen(k)]
+SET [c = codeat(k, i)]
+WHEN [(c < 97 || c > 122) && (c < 48 || c > 57) && c != 95 && c != 45]
+RETURN [0]
+END
+SET [i = i + 1]
+END
+RETURN [1]
+END
+FN [valid_tool k]
+WHEN [tlen(k) == 0]
+RETURN [0]
+END
+SET [c0 = codeat(k, 0)]
+WHEN [(c0 < 65 || c0 > 90) && (c0 < 97 || c0 > 122)]
+RETURN [0]
+END
+SET [i = 1]
+LOOP [while i < tlen(k)]
+SET [c = codeat(k, i)]
+WHEN [(c < 65 || c > 90) && (c < 97 || c > 122) && (c < 48 || c > 57) && c != 95 && c != 45]
+RETURN [0]
+END
+SET [i = i + 1]
+END
+RETURN [1]
+END
+FN [compile lines]
+LIST [out = ]
+SET [q = chr(34)]
+SET [lb = chr(91)]
+SET [rb = chr(93)]
+SET [out = prelude(out)]
+LIST [top_names = ]
+SET [top_len = collect_top(lines, top_names)]
+LOOP [ti from 0 to top_len - 1]
+PUSH [out, "var __v_" + get(top_names, ti) + " = __UNDEF;"]
+END
+LIST [stack = ]
+LIST [block_suffix = ]
+SET [stack_len = 0]
+LIST [loop_vars = ]
+LIST [loop_ids = ]
+SET [loop_len = 0]
+SET [loop_seq = 0]
+LIST [scope_names = ]
+LIST [scope_slots = ]
+SET [scope_len = 0]
+LIST [scope_marks = ]
+SET [mark_len = 0]
+SET [fn_seq = 0]
+SET [module_name = ""]
+LIST [held_names = ]
+SET [held_len = collect_held(lines, held_names)]
+LOOP [li from 0 to len(lines) - 1]
+SET [line = trim(get(lines, li))]
+SET [skip = 0]
+WHEN [tlen(line) == 0]
+SET [skip = 1]
+END
+WHEN [starts(line, "#")]
+SET [skip = 1]
+END
+WHEN [skip == 0]
+SET [head = head_of(line)]
+SET [frame = frame_of(line)]
+SET [line_operator = operator_of(line)]
+SET [handled = 0]
+WHEN [head == "ASL" || head == "GOAL" || head == "REPORT" || head == "INTERFACE" || head == "PLAN" || head == "JSD" || head == "LSN" || head == "ATH" || head == "BSM" || head == "MRK" || head == "TNQ" || head == "SHK" || head == "HRB" || head == "ILT" || head == "BRZ" || head == "HDD" || head == "BAD" || head == "NZR" || head == "CONTEXT" || head == "TARGET" || head == "COST"]
+SET [handled = 1]
+END
+WHEN [head == "HOLD"]
+SET [handled = 1]
+END
+WHEN [head == "ACT" || head == "DELEGATE"]
+SET [colon = indexof(frame, ":")]
+SET [tool_name = trim(substr(frame, 0, colon))]
+WHEN [colon < 0 || valid_tool(tool_name) == 0]
+PUSH [out, "throw new Error(" + js_string(head + " needs tool form " + lb + "name: args" + rb) + ");"]
+SET [handled = 1]
+END
+SET [arg_text = trim(substr(frame, colon + 1, tlen(frame)))]
+SET [args_js = ""]
+WHEN [tlen(arg_text) > 0]
+SET [arg_parts = split(arg_text, ",")]
+LOOP [ai from 0 to len(arg_parts) - 1]
+WHEN [ai > 0]
+SET [args_js = args_js + ", "]
+END
+SET [args_js = args_js + js_string(trim(get(arg_parts, ai)))]
+END
+END
+SET [held_js = ""]
+LOOP [hi from 0 to held_len - 1]
+WHEN [hi > 0]
+SET [held_js = held_js + ", "]
+END
+SET [held_js = held_js + js_string(get(held_names, hi))]
+END
+WHEN [handled == 0]
+PUSH [out, "__last = __act(" + js_string(head) + ", " + js_string(tool_name) + ", " + lb + args_js + rb + ", " + lb + held_js + rb + ");"]
+END
+SET [handled = 1]
+END
+WHEN [head == "REMEMBER"]
+SET [colon = indexof(frame, ":")]
+SET [rkey = trim(substr(frame, 0, colon))]
+WHEN [colon < 0 || valid_key(rkey) == 0]
+PUSH [out, "throw new Error(" + js_string("REMEMBER needs " + lb + "key: value" + rb) + ");"]
+ELSE
+PUSH [out, "__remember(" + js_string(rkey) + ", " + js_string(trim(substr(frame, colon + 1, tlen(frame)))) + ");"]
+END
+SET [handled = 1]
+END
+WHEN [head == "LINK"]
+SET [eqpos2 = eq_at(frame)]
+SET [lkey = trim(substr(frame, 0, eqpos2))]
+SET [rkey2 = trim(substr(frame, eqpos2 + 1, tlen(frame)))]
+WHEN [eqpos2 < 0 || valid_key(lkey) == 0 || valid_key(rkey2) == 0]
+PUSH [out, "throw new Error(" + js_string("LINK needs " + lb + "key = key" + rb) + ");"]
+ELSE
+PUSH [out, "__link(" + js_string(lkey) + ", " + js_string(rkey2) + ");"]
+END
+SET [handled = 1]
+END
+WHEN [head == "ASK"]
+PUSH [out, "__halt(" + q + "WAITING" + q + ", " + js_string(frame) + ");"]
+SET [handled = 1]
+END
+WHEN [head == "STOP"]
+PUSH [out, "__halt(" + q + "STOPPED" + q + ", " + js_string(frame) + ");"]
+SET [handled = 1]
+END
+WHEN [head == "PREDICT" || head == "ROLLOUT" || head == "ENERGY"]
+PUSH [out, "__jepa(" + js_string(head) + ");"]
+SET [handled = 1]
+END
+WHEN [head == "SET"]
+SET [slot = write_slot(target_of(frame), scope_names, scope_slots, scope_len)]
+PUSH [out, "__last = (" + slot + " = " + expr_js(after_eq(frame), scope_names, scope_slots, scope_len, top_names, top_len) + ");"]
+SET [handled = 1]
+END
+WHEN [head == "PRINT"]
+PUSH [out, "__last = " + expr_js(frame, scope_names, scope_slots, scope_len, top_names, top_len) + "; __out.push(__last);"]
+SET [handled = 1]
+END
+WHEN [head == "LIST"]
+SET [slot = write_slot(target_of(frame), scope_names, scope_slots, scope_len)]
+SET [items_text = after_eq(frame)]
+WHEN [tlen(trim(items_text)) == 0]
+PUSH [out, "__last = (" + slot + " = " + lb + rb + ");"]
+END
+WHEN [tlen(trim(items_text)) > 0]
+SET [items = split_top(items_text)]
+SET [joined = ""]
+LOOP [ii from 0 to len(items) - 1]
+WHEN [ii > 0]
+SET [joined = joined + ", "]
+END
+SET [joined = joined + expr_js(get(items, ii), scope_names, scope_slots, scope_len, top_names, top_len)]
+END
+PUSH [out, "__last = (" + slot + " = " + lb + joined + rb + ");"]
+END
+SET [handled = 1]
+END
+WHEN [head == "PUSH"]
+SET [parts = split_top(frame)]
+SET [target = trim(get(parts, 0))]
+PUSH [out, "__last = __push(" + resolve_name(target, scope_names, scope_slots, scope_len, top_names, top_len) + ", " + expr_js(get(parts, 1), scope_names, scope_slots, scope_len, top_names, top_len) + ");"]
+SET [handled = 1]
+END
+WHEN [head == "SETAT"]
+SET [parts = split_top(frame)]
+SET [target = trim(get(parts, 0))]
+PUSH [out, "__last = __setat(" + resolve_name(target, scope_names, scope_slots, scope_len, top_names, top_len) + ", " + expr_js(get(parts, 1), scope_names, scope_slots, scope_len, top_names, top_len) + ", " + expr_js(get(parts, 2), scope_names, scope_slots, scope_len, top_names, top_len) + ");"]
+SET [handled = 1]
+END
+WHEN [head == "RECORD"]
+SET [slot = write_slot(target_of(frame), scope_names, scope_slots, scope_len)]
+SET [items_text = after_eq(frame)]
+WHEN [tlen(trim(items_text)) == 0]
+PUSH [out, "__last = (" + slot + " = __record());"]
+END
+WHEN [tlen(trim(items_text)) > 0]
+SET [items = split_top(items_text)]
+SET [joined = ""]
+LOOP [ii from 0 to len(items) - 1]
+SET [part = get(items, ii)]
+SET [colon = indexof(part, ":")]
+WHEN [ii > 0]
+SET [joined = joined + ", "]
+END
+SET [joined = joined + js_string(trim(substr(part, 0, colon))) + ", " + expr_js(substr(part, colon + 1, tlen(part)), scope_names, scope_slots, scope_len, top_names, top_len)]
+END
+PUSH [out, "__last = (" + slot + " = __record(" + joined + "));"]
+END
+SET [handled = 1]
+END
+WHEN [head == "SETF"]
+SET [parts = split_top(frame)]
+SET [target = trim(get(parts, 0))]
+PUSH [out, "__last = __setf(" + resolve_name(target, scope_names, scope_slots, scope_len, top_names, top_len) + ", " + js_string(trim(get(parts, 1))) + ", " + expr_js(get(parts, 2), scope_names, scope_slots, scope_len, top_names, top_len) + ");"]
+SET [handled = 1]
+END
+WHEN [head == "WHEN"]
+PUSH [out, "if (" + expr_js(frame, scope_names, scope_slots, scope_len, top_names, top_len) + ") {"]
+SET [tmp = push_at(block_suffix, stack_len, "")]
+SET [stack_len = push_at(stack, stack_len, "WHEN")]
+SET [handled = 1]
+END
+WHEN [head == "ELSE"]
+PUSH [out, "} else {"]
+SET [handled = 1]
+END
+WHEN [head == "LOOP"]
+SET [norm = ws_norm(frame)]
+WHEN [starts(norm, "while ")]
+PUSH [out, "while (" + expr_js(substr(norm, 6, tlen(norm)), scope_names, scope_slots, scope_len, top_names, top_len) + ") { __cap();"]
+SET [tmp = push_at(block_suffix, stack_len, "")]
+SET [stack_len = push_at(stack, stack_len, "LOOPW")]
+SET [handled = 1]
+END
+WHEN [starts(norm, "while ") == false]
+SET [from_at = indexof(norm, " from ")]
+SET [to_at = 0 - 1]
+SET [scan = 0]
+LOOP [while scan < tlen(norm)]
+WHEN [substr(norm, scan, scan + 4) == " to "]
+SET [to_at = scan]
+END
+SET [scan = scan + 1]
+END
+SET [lvar = trim(substr(norm, 0, from_at))]
+SET [slot = write_slot(lvar, scope_names, scope_slots, scope_len)]
+SET [loop_seq = loop_seq + 1]
+PUSH [out, "{ let __cur" + loop_seq + " = __loopNum(" + expr_js(substr(norm, from_at + 6, to_at), scope_names, scope_slots, scope_len, top_names, top_len) + "); let __end" + loop_seq + " = __loopNum(" + expr_js(substr(norm, to_at + 4, tlen(norm)), scope_names, scope_slots, scope_len, top_names, top_len) + "); " + slot + " = __cur" + loop_seq + "; while (__cur" + loop_seq + " <= __end" + loop_seq + ") { __cap(); " + slot + " = __cur" + loop_seq + ";"]
+SET [tmp = push_at(block_suffix, stack_len, "")]
+SET [stack_len = push_at(stack, stack_len, "LOOPF")]
+SET [loop_len = push_at(loop_vars, loop_len, slot)]
+SET [loop_len = push_at(loop_ids, loop_len - 1, loop_seq)]
+SET [handled = 1]
+END
+END
+WHEN [head == "MODULE"]
+SET [module_name = trim(frame)]
+PUSH [out, "__v_" + module_name + " = {};"]
+SET [tmp = push_at(block_suffix, stack_len, "")]
+SET [stack_len = push_at(stack, stack_len, "MODULE")]
+SET [handled = 1]
+END
+WHEN [head == "FN"]
+SET [fparts = split_ws(frame)]
+SET [fname = get(fparts, 0)]
+SET [fn_seq = fn_seq + 1]
+SET [fnid = fn_seq]
+LIST [param_names = ]
+SET [params_js = ""]
+LOOP [pi from 1 to len(fparts) - 1]
+PUSH [param_names, get(fparts, pi)]
+WHEN [pi > 1]
+SET [params_js = params_js + ", "]
+END
+SET [params_js = params_js + "__p" + fnid + "_" + get(fparts, pi)]
+END
+LIST [locals = ]
+SET [local_len = collect_locals(lines, li, locals)]
+LIST [local_inits = ]
+LOOP [ki from 0 to local_len - 1]
+SET [lname = get(locals, ki)]
+SET [enc_slot = lookup_slot(scope_names, scope_slots, scope_len, lname)]
+WHEN [tlen(enc_slot) > 0]
+PUSH [local_inits, "__chkCapOrUndef(" + enc_slot + ", " + js_string(lname) + ", " + top_ref(lname, top_names, top_len) + ")"]
+END
+WHEN [tlen(enc_slot) == 0 && contains_name(top_names, top_len, lname) == 1]
+PUSH [local_inits, "__topOrUndef(" + js_string(lname) + ", __v_" + lname + ")"]
+END
+WHEN [tlen(enc_slot) == 0 && contains_name(top_names, top_len, lname) == 0 && is_builtin(lname) == 1]
+PUSH [local_inits, lname]
+END
+WHEN [tlen(enc_slot) == 0 && contains_name(top_names, top_len, lname) == 0 && is_builtin(lname) == 0]
+PUSH [local_inits, "__UNDEF"]
+END
+END
+SET [suffix = ";"]
+WHEN [tlen(module_name) > 0 && mark_len == 0]
+SET [prefix = "__setf(__v_" + module_name + ", " + js_string(fname) + ", "]
+SET [suffix = ");"]
+ELSE
+SET [prefix = write_slot(fname, scope_names, scope_slots, scope_len) + " = "]
+END
+PUSH [out, prefix + "function(" + params_js + ") { __cap();"]
+SET [tmp = push_at(scope_marks, mark_len, scope_len)]
+SET [mark_len = mark_len + 1]
+LOOP [pi from 0 to len(param_names) - 1]
+SET [tmp = push_at(scope_names, scope_len, get(param_names, pi))]
+SET [scope_len = push_at(scope_slots, scope_len, "__p" + fnid + "_" + get(param_names, pi))]
+END
+LOOP [ki from 0 to local_len - 1]
+SET [lname = get(locals, ki)]
+WHEN [contains_name(param_names, len(param_names), lname) == 0]
+SET [tmp = push_at(scope_names, scope_len, lname)]
+SET [scope_len = push_at(scope_slots, scope_len, "__l" + fnid + "_" + lname)]
+PUSH [out, "var __l" + fnid + "_" + lname + " = " + get(local_inits, ki) + ";"]
+END
+END
+SET [tmp = push_at(block_suffix, stack_len, suffix)]
+SET [stack_len = push_at(stack, stack_len, "FN")]
+SET [handled = 1]
+END
+WHEN [head == "RETURN"]
+PUSH [out, "return " + expr_js(frame, scope_names, scope_slots, scope_len, top_names, top_len) + ";"]
+SET [handled = 1]
+END
+WHEN [head == "VERIFY"]
+SET [eqpos = indexof(frame, "==")]
+SET [is_last = 0]
+SET [is_question = 0]
+WHEN [line_operator == "?"]
+SET [is_question = 1]
+PUSH [out, "throw new Error(" + q + "VERIFY ? natural-language assertion cannot be mechanically verified" + q + ");"]
+END
+WHEN [eqpos > 0 && trim(substr(frame, 0, eqpos)) == "last"]
+SET [is_last = 1]
+END
+WHEN [is_question == 0 && is_last == 1]
+PUSH [out, "if (__display(__last) !== " + js_string(trim(substr(frame, eqpos + 2, tlen(frame)))) + ") { throw new Error(" + q + "VERIFY failed" + q + "); }"]
+END
+WHEN [is_question == 0 && is_last == 0 && starts(frame, "contains:")]
+PUSH [out, "if (!__display(__last).includes(" + js_string(trim(substr(frame, 9, tlen(frame)))) + ")) { throw new Error(" + q + "VERIFY failed" + q + "); }"]
+END
+WHEN [is_question == 0 && is_last == 0 && starts(frame, "contains:") == false]
+PUSH [out, "if (!(" + expr_js(frame, scope_names, scope_slots, scope_len, top_names, top_len) + ")) { throw new Error(" + q + "VERIFY failed" + q + "); }"]
+END
+SET [handled = 1]
+END
+WHEN [head == "END"]
+SET [kind = get(stack, stack_len - 1)]
+SET [suffix = get(block_suffix, stack_len - 1)]
+SET [stack_len = stack_len - 1]
+WHEN [kind == "LOOPF"]
+SET [lslot = get(loop_vars, loop_len - 1)]
+SET [lid = get(loop_ids, loop_len - 1)]
+SET [loop_len = loop_len - 1]
+PUSH [out, "__cur" + lid + "++; " + lslot + " = __cur" + lid + "; } }"]
+END
+WHEN [kind == "FN"]
+SET [mark_len = mark_len - 1]
+SET [scope_len = get(scope_marks, mark_len)]
+PUSH [out, "return null; }" + suffix]
+END
+WHEN [kind == "WHEN" || kind == "LOOPW"]
+PUSH [out, "}"]
+END
+WHEN [kind == "MODULE"]
+SET [module_name = ""]
+END
+SET [handled = 1]
+END
+WHEN [handled == 0]
+PUSH [out, "throw new Error(" + q + "selfhost unsupported head " + head + q + ");"]
+END
+END
+END
+RETURN [join(out, chr(10))]
+END
+FN [decode_line s]
+SET [out = ""]
+SET [i = 0]
+LOOP [while i < tlen(s)]
+SET [c = codeat(s, i)]
+SET [done = 0]
+WHEN [c == 1 && i + 1 < tlen(s)]
+SET [n = codeat(s, i + 1)]
+WHEN [n == 48]
+SET [out = out + chr(1)]
+SET [done = 1]
+END
+WHEN [n == 49]
+SET [out = out + chr(91)]
+SET [done = 1]
+END
+WHEN [n == 50]
+SET [out = out + chr(93)]
+SET [done = 1]
+END
+WHEN [n == 51]
+SET [out = out + chr(39)]
+SET [done = 1]
+END
+WHEN [done == 1]
+SET [i = i + 2]
+END
+END
+WHEN [done == 0]
+SET [out = out + substr(s, i, i + 1)]
+SET [i = i + 1]
+END
+END
+RETURN [out]
+END
+FN [decode_lines lines]
+LIST [out = ]
+LOOP [i from 0 to len(lines) - 1]
+PUSH [out, decode_line(get(lines, i))]
+END
+RETURN [out]
+END
+LIST [input_lines = "demo"]
+SET [js = compile(decode_lines(input_lines))]
+PRINT [js]
+VERIFY [tlen(js) > 0]
+REPORT [ledger, proof]
